@@ -37,7 +37,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-28T14:14:26+00:00"
+      "stats_date": "2026-11-28T19:32:38+00:00"
     },
     {
       "date": "2026-11-25T22:59:07+00:00",
@@ -59,7 +59,7 @@
         "likes": 25,
         "comments": 0
       },
-      "stats_date": "2026-11-28T14:14:26+00:00"
+      "stats_date": "2026-11-28T19:32:38+00:00"
     },
     {
       "date": "2026-11-26T01:25:57+00:00",
@@ -105,7 +105,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-28T14:14:26+00:00"
+      "stats_date": "2026-11-28T19:32:38+00:00"
     },
     {
       "date": "2026-11-26T14:44:42+00:00",
@@ -151,7 +151,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-28T14:14:26+00:00"
+      "stats_date": "2026-11-28T19:32:38+00:00"
     },
     {
       "date": "2026-11-26T19:55:23+00:00",
@@ -193,11 +193,11 @@
       "description": "A farmhouse in nineteen fifty five Kentucky was allegedly besieged by silver humanoids. Explore this classic American cryptid encounter.",
       "fiction": false,
       "stats": {
-        "views": 356,
+        "views": 357,
         "likes": 9,
         "comments": 0
       },
-      "stats_date": "2026-11-28T14:14:26+00:00"
+      "stats_date": "2026-11-28T19:32:38+00:00"
     },
     {
       "date": "2026-11-27T00:23:00+00:00",
@@ -238,7 +238,7 @@
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-11-28T14:14:26+00:00"
+      "stats_date": "2026-11-28T19:32:38+00:00"
     },
     {
       "date": "2026-11-27T14:32:58+00:00",
@@ -280,11 +280,11 @@
       "description": "Deep within the Brazilian rainforest, legends speak of the Mapinguari, a terrifying giant with backwards feet. Explore the eerie folklore of South America's most mysterious jungle creature.",
       "fiction": false,
       "stats": {
-        "views": 15,
+        "views": 17,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-28T14:14:26+00:00"
+      "stats_date": "2026-11-28T19:32:38+00:00"
     },
     {
       "date": "2026-11-27T19:46:13+00:00",
@@ -355,7 +355,7 @@
         "likes": 2,
         "comments": 2
       },
-      "stats_date": "2026-11-28T14:14:26+00:00"
+      "stats_date": "2026-11-28T19:32:38+00:00"
     },
     {
       "date": "2026-11-28T00:15:20+00:00",
@@ -416,7 +416,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-11-28T14:14:26+00:00"
+      "stats_date": "2026-11-28T19:32:38+00:00"
     },
     {
       "date": "2026-11-28T14:21:06+00:00",
@@ -491,6 +491,77 @@
         }
       ],
       "description": "Explore the eerie legend of Dering Woods in Kent, England, where disembodied shrieks echo after dark. Would you dare to enter?",
+      "fiction": false,
+      "stats": {
+        "views": 1,
+        "likes": 0,
+        "comments": 0
+      },
+      "stats_date": "2026-11-28T19:32:38+00:00"
+    },
+    {
+      "date": "2026-11-28T19:37:17+00:00",
+      "series": "unexplained_history",
+      "subject": "The Solway Firth Spaceman",
+      "title": "The Solway Firth Spaceman Mystery",
+      "duration": 45.7,
+      "video_id": "gg3VEsLqLJQ",
+      "privacy": "public",
+      "footage_ids": [
+        "pixabay:199787",
+        "pixabay:55903",
+        "pixabay:110723",
+        "pixabay:387818",
+        "pixabay:385593"
+      ],
+      "scenes": [
+        {
+          "narration": "A figure in a white spacesuit stood proudly behind the little girl on the lonely marsh.",
+          "footage_query": "marshland in cumbria",
+          "footage_queries": [
+            "marshland in cumbria",
+            "foggy english marsh",
+            "lonely grass field"
+          ]
+        },
+        {
+          "narration": "Jim Templeton took the photograph in nineteen sixty four near the Solway Firth in England, wanting only a quiet family memory.",
+          "footage_query": "vintage camera lens",
+          "footage_queries": [
+            "vintage camera lens",
+            "old photo negative",
+            "grainy retro film"
+          ]
+        },
+        {
+          "narration": "When the film was developed, the strange helmeted entity appeared clearly over the child's shoulder, defying easy explanation.",
+          "footage_query": "mysterious figure silhouette",
+          "footage_queries": [
+            "mysterious figure silhouette",
+            "strange white shape",
+            "foggy landscape distant"
+          ]
+        },
+        {
+          "narration": "Yet the father insisted they were entirely alone on the vast expanse, with no other soul for miles.",
+          "footage_query": "empty marsh horizon",
+          "footage_queries": [
+            "empty marsh horizon",
+            "vast open field",
+            "overcast sky landscape"
+          ]
+        },
+        {
+          "narration": "Experts at the time examined the negative and reported it had not been tampered with, leaving a chilling trace of something unknown in the quiet English air. Who do you think was standing behind her?",
+          "footage_query": "eerie fog rolling in",
+          "footage_queries": [
+            "eerie fog rolling in",
+            "misty horizon view",
+            "dark moody landscape"
+          ]
+        }
+      ],
+      "description": "A father photographing his daughter in nineteen sixty four captured a clear image of a white suited figure standing behind her. What could it have been?",
       "fiction": false
     }
   ]
