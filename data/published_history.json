@@ -37,7 +37,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-28T19:32:38+00:00"
+      "stats_date": "2026-11-29T00:05:11+00:00"
     },
     {
       "date": "2026-11-25T22:59:07+00:00",
@@ -59,7 +59,7 @@
         "likes": 25,
         "comments": 0
       },
-      "stats_date": "2026-11-28T19:32:38+00:00"
+      "stats_date": "2026-11-29T00:05:11+00:00"
     },
     {
       "date": "2026-11-26T01:25:57+00:00",
@@ -105,7 +105,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-28T19:32:38+00:00"
+      "stats_date": "2026-11-29T00:05:11+00:00"
     },
     {
       "date": "2026-11-26T14:44:42+00:00",
@@ -151,7 +151,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-28T19:32:38+00:00"
+      "stats_date": "2026-11-29T00:05:11+00:00"
     },
     {
       "date": "2026-11-26T19:55:23+00:00",
@@ -193,11 +193,11 @@
       "description": "A farmhouse in nineteen fifty five Kentucky was allegedly besieged by silver humanoids. Explore this classic American cryptid encounter.",
       "fiction": false,
       "stats": {
-        "views": 357,
+        "views": 354,
         "likes": 9,
         "comments": 0
       },
-      "stats_date": "2026-11-28T19:32:38+00:00"
+      "stats_date": "2026-11-29T00:05:11+00:00"
     },
     {
       "date": "2026-11-27T00:23:00+00:00",
@@ -234,11 +234,11 @@
       "description": "Deep within Romania lies Hoia Baciu, a forest famous for crooked trees and lost time. Explore the eerie legends surrounding Transylvania's most haunted woods.",
       "fiction": false,
       "stats": {
-        "views": 126,
+        "views": 128,
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-11-28T19:32:38+00:00"
+      "stats_date": "2026-11-29T00:05:11+00:00"
     },
     {
       "date": "2026-11-27T14:32:58+00:00",
@@ -280,11 +280,11 @@
       "description": "Deep within the Brazilian rainforest, legends speak of the Mapinguari, a terrifying giant with backwards feet. Explore the eerie folklore of South America's most mysterious jungle creature.",
       "fiction": false,
       "stats": {
-        "views": 17,
+        "views": 18,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-28T19:32:38+00:00"
+      "stats_date": "2026-11-29T00:05:11+00:00"
     },
     {
       "date": "2026-11-27T19:46:13+00:00",
@@ -355,7 +355,7 @@
         "likes": 2,
         "comments": 2
       },
-      "stats_date": "2026-11-28T19:32:38+00:00"
+      "stats_date": "2026-11-29T00:05:11+00:00"
     },
     {
       "date": "2026-11-28T00:15:20+00:00",
@@ -416,7 +416,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-11-28T19:32:38+00:00"
+      "stats_date": "2026-11-29T00:05:11+00:00"
     },
     {
       "date": "2026-11-28T14:21:06+00:00",
@@ -497,7 +497,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-28T19:32:38+00:00"
+      "stats_date": "2026-11-29T00:05:11+00:00"
     },
     {
       "date": "2026-11-28T19:37:17+00:00",
@@ -562,6 +562,87 @@
         }
       ],
       "description": "A father photographing his daughter in nineteen sixty four captured a clear image of a white suited figure standing behind her. What could it have been?",
+      "fiction": false,
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "stats_date": "2026-11-29T00:05:11+00:00"
+    },
+    {
+      "date": "2026-11-29T00:10:55+00:00",
+      "series": "appalachian",
+      "subject": "The Sensabaugh Tunnel",
+      "title": "The Haunted Sensabaugh Tunnel of Tennessee",
+      "duration": 58.2,
+      "video_id": "oVC3O5VPOrQ",
+      "privacy": "public",
+      "footage_ids": [
+        "pixabay:2106",
+        "pixabay:249876",
+        "pixabay:8943",
+        "pixabay:11722",
+        "pixabay:243119",
+        "pixabay:237281"
+      ],
+      "scenes": [
+        {
+          "narration": "Never turn off your car inside the Sensabaugh Tunnel. Tucked away near Kingsport, Tennessee, this narrow concrete passage holds a heavy silence that makes visitors uneasy.",
+          "footage_query": "dark concrete tunnel night",
+          "footage_queries": [
+            "dark concrete tunnel night",
+            "narrow road tunnel",
+            "creepy dark road"
+          ]
+        },
+        {
+          "narration": "According to local legend, a terrible tragedy occurred near the tunnel decades ago, leaving a restless spirit trapped beneath the dark archway.",
+          "footage_query": "old concrete tunnel entrance",
+          "footage_queries": [
+            "old concrete tunnel entrance",
+            "foggy appalachian woods night",
+            "dark misty forest"
+          ]
+        },
+        {
+          "narration": "Witnesses claim that if you drive into the pitch black and kill your engine, the air inside instantly turns freezing cold.",
+          "footage_query": "car interior dark night",
+          "footage_queries": [
+            "car interior dark night",
+            "car headlights in dark",
+            "dark road night"
+          ]
+        },
+        {
+          "narration": "Stories say the faint sound of an infant crying soon echoes through the damp shadows, drifting closer until tiny handprints appear on foggy windows.",
+          "footage_query": "foggy car window night",
+          "footage_queries": [
+            "foggy car window night",
+            "condensation on glass night",
+            "dark shadowy tunnel"
+          ]
+        },
+        {
+          "narration": "According to the tale, when you frantically turn the key, your car engine inexplicably refuses to restart.",
+          "footage_query": "car dashboard night dark",
+          "footage_queries": [
+            "car dashboard night dark",
+            "headlights flickering night",
+            "dark tunnel interior"
+          ]
+        },
+        {
+          "narration": "Drivers fear being left trapped in the absolute dark with whatever is weeping in the quiet. Would you turn off your engine here?",
+          "footage_query": "spooky tunnel entrance night",
+          "footage_queries": [
+            "spooky tunnel entrance night",
+            "foggy road at night",
+            "dark forest night"
+          ]
+        }
+      ],
+      "description": "Deep in Kingsport, Tennessee, the Sensabaugh Tunnel hides a chilling Appalachian legend. Locals say turning off your car engine inside reveals terrifying ghost stories.",
       "fiction": false
     }
   ]
