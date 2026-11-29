@@ -37,7 +37,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-29T17:28:34+00:00"
+      "stats_date": "2026-11-29T19:36:15+00:00"
     },
     {
       "date": "2026-11-25T22:59:07+00:00",
@@ -55,11 +55,11 @@
         "pixabay:1623"
       ],
       "stats": {
-        "views": 1188,
+        "views": 1187,
         "likes": 25,
         "comments": 0
       },
-      "stats_date": "2026-11-29T17:28:34+00:00"
+      "stats_date": "2026-11-29T19:36:15+00:00"
     },
     {
       "date": "2026-11-26T01:25:57+00:00",
@@ -105,7 +105,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-29T17:28:34+00:00"
+      "stats_date": "2026-11-29T19:36:15+00:00"
     },
     {
       "date": "2026-11-26T14:44:42+00:00",
@@ -151,7 +151,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-29T17:28:34+00:00"
+      "stats_date": "2026-11-29T19:36:15+00:00"
     },
     {
       "date": "2026-11-26T19:55:23+00:00",
@@ -197,7 +197,7 @@
         "likes": 9,
         "comments": 0
       },
-      "stats_date": "2026-11-29T17:28:34+00:00"
+      "stats_date": "2026-11-29T19:36:15+00:00"
     },
     {
       "date": "2026-11-27T00:23:00+00:00",
@@ -238,7 +238,7 @@
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-11-29T17:28:34+00:00"
+      "stats_date": "2026-11-29T19:36:15+00:00"
     },
     {
       "date": "2026-11-27T14:32:58+00:00",
@@ -284,7 +284,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-29T17:28:34+00:00"
+      "stats_date": "2026-11-29T19:36:15+00:00"
     },
     {
       "date": "2026-11-27T19:46:13+00:00",
@@ -355,7 +355,7 @@
         "likes": 2,
         "comments": 2
       },
-      "stats_date": "2026-11-29T17:28:34+00:00"
+      "stats_date": "2026-11-29T19:36:15+00:00"
     },
     {
       "date": "2026-11-28T00:15:20+00:00",
@@ -416,7 +416,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-11-29T17:28:34+00:00"
+      "stats_date": "2026-11-29T19:36:15+00:00"
     },
     {
       "date": "2026-11-28T14:21:06+00:00",
@@ -497,7 +497,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-29T17:28:34+00:00"
+      "stats_date": "2026-11-29T19:36:15+00:00"
     },
     {
       "date": "2026-11-28T19:37:17+00:00",
@@ -564,11 +564,11 @@
       "description": "A father photographing his daughter in nineteen sixty four captured a clear image of a white suited figure standing behind her. What could it have been?",
       "fiction": false,
       "stats": {
-        "views": 3,
+        "views": 4,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-29T17:28:34+00:00"
+      "stats_date": "2026-11-29T19:36:15+00:00"
     },
     {
       "date": "2026-11-29T00:10:55+00:00",
@@ -649,7 +649,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-29T17:28:34+00:00"
+      "stats_date": "2026-11-29T19:36:15+00:00"
     },
     {
       "date": "2026-11-29T14:24:10+00:00",
@@ -720,7 +720,62 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-29T17:28:34+00:00"
+      "stats_date": "2026-11-29T19:36:15+00:00"
+    },
+    {
+      "date": "2026-11-29T19:43:03+00:00",
+      "series": "campfire_tales",
+      "subject": "The Extra Mile Marker",
+      "title": "The Extra Mile Marker in the Pine Barrens",
+      "duration": 51.8,
+      "video_id": "JgwM892ZVS8",
+      "privacy": "public",
+      "footage_ids": [
+        "pixabay:235692",
+        "pixabay:384657",
+        "pixabay:325502",
+        "pixabay:266206"
+      ],
+      "scenes": [
+        {
+          "narration": "I was on mile marker fifty of a ten mile road. Thick fog clung to the pines, and my headlights barely pierced the blackness as I kept driving deeper into the Jersey woods.",
+          "footage_queries": [
+            "foggy pine forest road night",
+            "car headlights dark road",
+            "night forest drive"
+          ],
+          "footage_query": "foggy pine forest road night"
+        },
+        {
+          "narration": "I knew this quiet stretch ended at the marsh, but the green highway signs just kept passing through the mist. Mile fifty-one, mile fifty-two, each post dripping with cold moisture in the dark.",
+          "footage_queries": [
+            "road sign in fog night",
+            "misty forest highway night",
+            "foggy night road"
+          ],
+          "footage_query": "road sign in fog night"
+        },
+        {
+          "narration": "My radio spat out low static, so I finally pulled off the pavement to touch the next marker. The rusted metal was freezing to the touch, and the white paint smelled like fresh wet earth.",
+          "footage_queries": [
+            "car pulled over night forest",
+            "dark road in woods",
+            "creepy night woods"
+          ],
+          "footage_query": "car pulled over night forest"
+        },
+        {
+          "narration": "Then I looked down into the beam of my headlights and saw dozens of fresh footprints leading into the trees, and every single print matched my own boots. Would you follow your own tracks into the dark?",
+          "footage_queries": [
+            "footprints in mud night",
+            "headlights shining on ground",
+            "dark woods night"
+          ],
+          "footage_query": "footprints in mud night"
+        }
+      ],
+      "description": "A late-night drive through the New Jersey Pine Barrens takes an unsettling turn when the mile markers refuse to stop counting. Sometimes a wrong turn leads somewhere you can never leave.",
+      "fiction": true
     }
   ],
   "compilations": [
