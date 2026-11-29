@@ -139,9 +139,14 @@ MOOD_GOOD = {"night", "dark", "darkness", "fog", "foggy", "mist", "misty", "moon
              "woods", "cave", "ruins", "lantern", "silhouette", "clouds", "dusk", "twilight", "gloomy", "haunted",
              "mystery", "eerie", "creepy", "spooky", "cemetery", "grave", "church", "cabin", "barn", "lighthouse",
              "waves", "sea", "ocean", "mountain", "mountains", "road", "night sky", "stars", "fire", "flame"}
+# Clips with one of these tags are dropped completely (unless the story itself mentions the word):
+# bright, cheerful, touristy or off-topic looks break the eerie mood.
 MOOD_BAD = {"sunny", "summer", "beach", "umbrella", "parasol", "flower", "flowers", "blossom", "blooming", "colorful",
             "happy", "smile", "smiling", "party", "holiday", "tropical", "vacation", "sunshine", "picnic", "wedding",
-            "fashion", "food", "business", "office", "shopping", "sport", "fitness", "yoga", "christmas", "toy"}
+            "fashion", "food", "business", "office", "shopping", "sport", "fitness", "yoga", "christmas", "toy",
+            "sunlight", "sunset", "sunrise", "daylight", "sunbeam", "sunbeams", "rays", "pumpkin",
+            "pumpkins", "halloween", "ski", "skiing", "lift", "garden", "pasture", "tourist", "tourism", "camera",
+            "lens", "drone", "traffic", "bokeh", "seaview", "baltic", "spring"}
 PEOPLE = {"woman", "man", "girl", "boy", "people", "child", "children", "person", "couple", "family",
           "portrait", "model", "face", "selfie", "lady", "kid"}
 ANIMALS = {"bird", "birds", "kingfisher", "cat", "dog", "horse", "cow", "insect", "butterfly", "bee", "fish",
@@ -159,8 +164,9 @@ def _score(candidate, query, narration):
     overlap = len(tags & wanted)
     if overlap == 0:
         return None  # nothing in common with what the scene asked for
+    if tags & MOOD_BAD - story:
+        return None  # bright / cheerful / off-topic look -> never use
     score = 3 * overlap + len(tags & MOOD_GOOD)
-    score -= 4 * len(tags & MOOD_BAD - story)
     score -= 3 * len(tags & PEOPLE - story)
     score -= 3 * len(tags & ANIMALS - story - wanted)   # a kingfisher in a ghost-ship story -> out
     return score

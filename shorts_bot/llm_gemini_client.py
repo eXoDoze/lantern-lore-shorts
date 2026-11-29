@@ -18,6 +18,26 @@ EXCLUDED_WORDS = ("image", "tts", "audio", "live", "embedding", "vision", "robot
 _cached_models = None
 _exhausted = set()   # models that failed (quota, timeout, error) during this run -> skipped afterwards
 _working = None      # last model that answered -> tried first next time (saves minutes per run)
+STATE_FILE = __import__("pathlib").Path(__file__).resolve().parent.parent / "data" / "bot_state.json"
+
+
+def _remembered_model():
+    """Model that worked in the previous run (stored in data/bot_state.json)."""
+    try:
+        return json.loads(STATE_FILE.read_text(encoding="utf-8")).get("llm_working_model")
+    except (OSError, ValueError):
+        return None
+
+
+def _remember_model(model):
+    try:
+        state = json.loads(STATE_FILE.read_text(encoding="utf-8")) if STATE_FILE.exists() else {}
+        if state.get("llm_working_model") != model:
+            state["llm_working_model"] = model
+            STATE_FILE.parent.mkdir(parents=True, exist_ok=True)
+            STATE_FILE.write_text(json.dumps(state, indent=2), encoding="utf-8")
+    except (OSError, ValueError):
+        pass
 
 
 def _api_key():
@@ -104,6 +124,8 @@ def generate_json(prompt, system=None, temperature=0.9):
 
     global _working
     last_error = None
+    if _working is None:
+        _working = _remembered_model()
     ordered = list_candidate_models()
     if _working and _working in ordered:
         ordered = [_working] + [m for m in ordered if m != _working]
@@ -144,6 +166,8 @@ def generate_json(prompt, system=None, temperature=0.9):
                 text = "".join(p.get("text", "") for p in parts if not p.get("thought"))
                 result = _extract_json(text)
                 print(f"[llm] {model} answered in {time.time() - started:.0f}s")
+                if _working != model:
+                    _remember_model(model)
                 _working = model
                 return result
             except (KeyError, IndexError, json.JSONDecodeError) as exc:
