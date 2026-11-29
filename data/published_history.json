@@ -37,7 +37,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-29T00:05:11+00:00"
+      "stats_date": "2026-11-29T14:16:40+00:00"
     },
     {
       "date": "2026-11-25T22:59:07+00:00",
@@ -59,7 +59,7 @@
         "likes": 25,
         "comments": 0
       },
-      "stats_date": "2026-11-29T00:05:11+00:00"
+      "stats_date": "2026-11-29T14:16:40+00:00"
     },
     {
       "date": "2026-11-26T01:25:57+00:00",
@@ -105,7 +105,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-29T00:05:11+00:00"
+      "stats_date": "2026-11-29T14:16:40+00:00"
     },
     {
       "date": "2026-11-26T14:44:42+00:00",
@@ -151,7 +151,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-29T00:05:11+00:00"
+      "stats_date": "2026-11-29T14:16:40+00:00"
     },
     {
       "date": "2026-11-26T19:55:23+00:00",
@@ -193,11 +193,11 @@
       "description": "A farmhouse in nineteen fifty five Kentucky was allegedly besieged by silver humanoids. Explore this classic American cryptid encounter.",
       "fiction": false,
       "stats": {
-        "views": 354,
+        "views": 355,
         "likes": 9,
         "comments": 0
       },
-      "stats_date": "2026-11-29T00:05:11+00:00"
+      "stats_date": "2026-11-29T14:16:40+00:00"
     },
     {
       "date": "2026-11-27T00:23:00+00:00",
@@ -238,7 +238,7 @@
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-11-29T00:05:11+00:00"
+      "stats_date": "2026-11-29T14:16:40+00:00"
     },
     {
       "date": "2026-11-27T14:32:58+00:00",
@@ -280,11 +280,11 @@
       "description": "Deep within the Brazilian rainforest, legends speak of the Mapinguari, a terrifying giant with backwards feet. Explore the eerie folklore of South America's most mysterious jungle creature.",
       "fiction": false,
       "stats": {
-        "views": 18,
+        "views": 23,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-29T00:05:11+00:00"
+      "stats_date": "2026-11-29T14:16:40+00:00"
     },
     {
       "date": "2026-11-27T19:46:13+00:00",
@@ -355,7 +355,7 @@
         "likes": 2,
         "comments": 2
       },
-      "stats_date": "2026-11-29T00:05:11+00:00"
+      "stats_date": "2026-11-29T14:16:40+00:00"
     },
     {
       "date": "2026-11-28T00:15:20+00:00",
@@ -412,11 +412,11 @@
       "description": "Explore the eerie Appalachian legend of the Wampus Cat, a creature said to cry like a weeping traveler in the dark woods of East Tennessee. Learn why old-timers warn never to follow a voice off the trail at night.",
       "fiction": false,
       "stats": {
-        "views": 48,
+        "views": 49,
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-11-29T00:05:11+00:00"
+      "stats_date": "2026-11-29T14:16:40+00:00"
     },
     {
       "date": "2026-11-28T14:21:06+00:00",
@@ -497,7 +497,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-29T00:05:11+00:00"
+      "stats_date": "2026-11-29T14:16:40+00:00"
     },
     {
       "date": "2026-11-28T19:37:17+00:00",
@@ -564,11 +564,11 @@
       "description": "A father photographing his daughter in nineteen sixty four captured a clear image of a white suited figure standing behind her. What could it have been?",
       "fiction": false,
       "stats": {
-        "views": 0,
+        "views": 3,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-29T00:05:11+00:00"
+      "stats_date": "2026-11-29T14:16:40+00:00"
     },
     {
       "date": "2026-11-29T00:10:55+00:00",
@@ -643,6 +643,77 @@
         }
       ],
       "description": "Deep in Kingsport, Tennessee, the Sensabaugh Tunnel hides a chilling Appalachian legend. Locals say turning off your car engine inside reveals terrifying ghost stories.",
+      "fiction": false,
+      "stats": {
+        "views": 4,
+        "likes": 0,
+        "comments": 0
+      },
+      "stats_date": "2026-11-29T14:16:40+00:00"
+    },
+    {
+      "date": "2026-11-29T14:24:10+00:00",
+      "series": "old_superstitions",
+      "subject": "The Witch Bottles of Greenwich",
+      "title": "The Witch Bottles of Greenwich",
+      "duration": 51.0,
+      "video_id": "RiHkJq7xRAA",
+      "privacy": "public",
+      "footage_ids": [
+        "pixabay:20837",
+        "pixabay:63747",
+        "pixabay:49338",
+        "pixabay:203978",
+        "pixabay:34608"
+      ],
+      "scenes": [
+        {
+          "narration": "Workers beneath a rotting old London floorboard unearthed a heavy ceramic bottle packed tight with human hair and bent iron pins.",
+          "footage_query": "dark floorboards shadows",
+          "footage_queries": [
+            "dark floorboards shadows",
+            "dusty old room",
+            "dim indoor lighting"
+          ]
+        },
+        {
+          "narration": "According to old English folklore, these strange and heavy vessels were known as witch bottles, and they served a defensive purpose in traditional magic.",
+          "footage_query": "antique glass bottle",
+          "footage_queries": [
+            "antique glass bottle",
+            "old glass jar",
+            "vintage glassware"
+          ]
+        },
+        {
+          "narration": "People believed that if a malicious curse was sent their way, they could trap the hex inside by sealing it with items like pins and nails.",
+          "footage_query": "dark liquid pouring",
+          "footage_queries": [
+            "dark liquid pouring",
+            "rusty metal pins",
+            "old dark room"
+          ]
+        },
+        {
+          "narration": "According to the old beliefs, the source of the curse would be drawn to the contents, becoming trapped and neutralized within the earthenware walls.",
+          "footage_query": "shadows on wall",
+          "footage_queries": [
+            "shadows on wall",
+            "dark eerie hallway",
+            "mysterious fog"
+          ]
+        },
+        {
+          "narration": "Historians note that many of these grim artifacts still rest quietly beneath ancient British floors, leaving us to wonder what secrets lie under our feet.",
+          "footage_query": "old english house",
+          "footage_queries": [
+            "old english house",
+            "historic London street",
+            "gloomy night cityscape"
+          ]
+        }
+      ],
+      "description": "Discover the centuries-old witch bottles hidden beneath English floorboards to trap curses. What secrets are hiding under your floor?",
       "fiction": false
     }
   ]
