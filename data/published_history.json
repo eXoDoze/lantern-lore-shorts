@@ -37,7 +37,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-29T19:36:15+00:00"
+      "stats_date": "2026-11-30T00:09:21+00:00"
     },
     {
       "date": "2026-11-25T22:59:07+00:00",
@@ -55,11 +55,11 @@
         "pixabay:1623"
       ],
       "stats": {
-        "views": 1187,
+        "views": 1188,
         "likes": 25,
         "comments": 0
       },
-      "stats_date": "2026-11-29T19:36:15+00:00"
+      "stats_date": "2026-11-30T00:09:21+00:00"
     },
     {
       "date": "2026-11-26T01:25:57+00:00",
@@ -101,11 +101,11 @@
       "description": "Explore the eerie Chilean legend of El Caleuche, a glowing phantom ship that haunts the waters of Chiloé with spectral music.",
       "fiction": false,
       "stats": {
-        "views": 51,
+        "views": 49,
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-29T19:36:15+00:00"
+      "stats_date": "2026-11-30T00:09:21+00:00"
     },
     {
       "date": "2026-11-26T14:44:42+00:00",
@@ -151,7 +151,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-29T19:36:15+00:00"
+      "stats_date": "2026-11-30T00:09:21+00:00"
     },
     {
       "date": "2026-11-26T19:55:23+00:00",
@@ -197,7 +197,7 @@
         "likes": 9,
         "comments": 0
       },
-      "stats_date": "2026-11-29T19:36:15+00:00"
+      "stats_date": "2026-11-30T00:09:21+00:00"
     },
     {
       "date": "2026-11-27T00:23:00+00:00",
@@ -234,11 +234,11 @@
       "description": "Deep within Romania lies Hoia Baciu, a forest famous for crooked trees and lost time. Explore the eerie legends surrounding Transylvania's most haunted woods.",
       "fiction": false,
       "stats": {
-        "views": 128,
+        "views": 129,
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-11-29T19:36:15+00:00"
+      "stats_date": "2026-11-30T00:09:21+00:00"
     },
     {
       "date": "2026-11-27T14:32:58+00:00",
@@ -280,11 +280,11 @@
       "description": "Deep within the Brazilian rainforest, legends speak of the Mapinguari, a terrifying giant with backwards feet. Explore the eerie folklore of South America's most mysterious jungle creature.",
       "fiction": false,
       "stats": {
-        "views": 23,
+        "views": 24,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-29T19:36:15+00:00"
+      "stats_date": "2026-11-30T00:09:21+00:00"
     },
     {
       "date": "2026-11-27T19:46:13+00:00",
@@ -355,7 +355,7 @@
         "likes": 2,
         "comments": 2
       },
-      "stats_date": "2026-11-29T19:36:15+00:00"
+      "stats_date": "2026-11-30T00:09:21+00:00"
     },
     {
       "date": "2026-11-28T00:15:20+00:00",
@@ -416,7 +416,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-11-29T19:36:15+00:00"
+      "stats_date": "2026-11-30T00:09:21+00:00"
     },
     {
       "date": "2026-11-28T14:21:06+00:00",
@@ -493,11 +493,11 @@
       "description": "Explore the eerie legend of Dering Woods in Kent, England, where disembodied shrieks echo after dark. Would you dare to enter?",
       "fiction": false,
       "stats": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-29T19:36:15+00:00"
+      "stats_date": "2026-11-30T00:09:21+00:00"
     },
     {
       "date": "2026-11-28T19:37:17+00:00",
@@ -568,7 +568,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-29T19:36:15+00:00"
+      "stats_date": "2026-11-30T00:09:21+00:00"
     },
     {
       "date": "2026-11-29T00:10:55+00:00",
@@ -645,11 +645,11 @@
       "description": "Deep in Kingsport, Tennessee, the Sensabaugh Tunnel hides a chilling Appalachian legend. Locals say turning off your car engine inside reveals terrifying ghost stories.",
       "fiction": false,
       "stats": {
-        "views": 7,
+        "views": 9,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-29T19:36:15+00:00"
+      "stats_date": "2026-11-30T00:09:21+00:00"
     },
     {
       "date": "2026-11-29T14:24:10+00:00",
@@ -716,11 +716,11 @@
       "description": "Discover the centuries-old witch bottles hidden beneath English floorboards to trap curses. What secrets are hiding under your floor?",
       "fiction": false,
       "stats": {
-        "views": 1,
+        "views": 2,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-29T19:36:15+00:00"
+      "stats_date": "2026-11-30T00:09:21+00:00"
     },
     {
       "date": "2026-11-29T19:43:03+00:00",
@@ -775,7 +775,88 @@
         }
       ],
       "description": "A late-night drive through the New Jersey Pine Barrens takes an unsettling turn when the mile markers refuse to stop counting. Sometimes a wrong turn leads somewhere you can never leave.",
-      "fiction": true
+      "fiction": true,
+      "stats": {
+        "views": 3,
+        "likes": 0,
+        "comments": 0
+      },
+      "stats_date": "2026-11-30T00:09:21+00:00"
+    },
+    {
+      "date": "2026-11-30T00:12:42+00:00",
+      "series": "appalachian",
+      "subject": "The Blue Devil of Red River Gorge",
+      "title": "The Blue Devil of Red River Gorge",
+      "duration": 52.0,
+      "video_id": "0xTke7J09B0",
+      "privacy": "public",
+      "footage_ids": [
+        "pixabay:37697",
+        "pixabay:305660",
+        "pixabay:7102",
+        "pixabay:242443",
+        "pixabay:41946",
+        "pixabay:41071"
+      ],
+      "scenes": [
+        {
+          "narration": "Glowing blue eyes are said to wait in the silent shadows of Red River Gorge, with legends claiming it drags unsuspecting hikers off sheer cliffs.",
+          "footage_query": "kentucky canyon night",
+          "footage_queries": [
+            "kentucky canyon night",
+            "dark rocky cliff",
+            "gloomy forest night"
+          ]
+        },
+        {
+          "narration": "Deep within the twisting Kentucky canyons, old locals whisper cautious warnings about a terrifying entity known as the Blue Devil.",
+          "footage_query": "deep wooded canyon",
+          "footage_queries": [
+            "deep wooded canyon",
+            "misty mountain ridge",
+            "dense forest trees"
+          ]
+        },
+        {
+          "narration": "According to the dark legends, it mimics familiar human sounds and calls out from the brush to lure travelers far off the path.",
+          "footage_query": "dark winding trail",
+          "footage_queries": [
+            "dark winding trail",
+            "shadowy woodland path",
+            "foggy wilderness night"
+          ]
+        },
+        {
+          "narration": "Those who recount surviving the encounter claim an unnatural cold followed the creature, freezing the humid air and blinding them with an eerie azure light.",
+          "footage_query": "eerie blue light",
+          "footage_queries": [
+            "eerie blue light",
+            "cold misty forest",
+            "dark winter woods"
+          ]
+        },
+        {
+          "narration": "The ancient sandstone arches keep their secrets well, and the heavy shadows always seem to shift just when you are not looking.",
+          "footage_query": "sandstone arch night",
+          "footage_queries": [
+            "sandstone arch night",
+            "dark rocky cave",
+            "shadowy stone cliffs"
+          ]
+        },
+        {
+          "narration": "Would you walk this trail alone tonight?",
+          "footage_query": "lonely dark trail",
+          "footage_queries": [
+            "lonely dark trail",
+            "gloomy woods night",
+            "dark forest trees"
+          ]
+        }
+      ],
+      "description": "Explore the chilling legend of the Blue Devil haunting the deep canyons of Red River Gorge in Kentucky. Would you walk this trail alone?",
+      "fiction": false
     }
   ],
   "compilations": [
