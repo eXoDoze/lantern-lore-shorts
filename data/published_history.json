@@ -37,7 +37,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-11-25T22:59:07+00:00",
@@ -59,7 +59,7 @@
         "likes": 26,
         "comments": 1
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-11-26T01:25:57+00:00",
@@ -105,7 +105,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-11-26T14:44:42+00:00",
@@ -151,7 +151,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-11-26T19:55:23+00:00",
@@ -197,7 +197,7 @@
         "likes": 10,
         "comments": 1
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-11-27T00:23:00+00:00",
@@ -238,7 +238,7 @@
         "likes": 4,
         "comments": 0
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-11-27T14:32:58+00:00",
@@ -280,11 +280,11 @@
       "description": "Deep within the Brazilian rainforest, legends speak of the Mapinguari, a terrifying giant with backwards feet. Explore the eerie folklore of South America's most mysterious jungle creature.",
       "fiction": false,
       "stats": {
-        "views": 31,
+        "views": 35,
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-11-27T19:46:13+00:00",
@@ -355,7 +355,7 @@
         "likes": 3,
         "comments": 2
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-11-28T00:15:20+00:00",
@@ -416,7 +416,7 @@
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-11-28T14:21:06+00:00",
@@ -497,7 +497,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-11-28T19:37:17+00:00",
@@ -564,11 +564,11 @@
       "description": "A father photographing his daughter in nineteen sixty four captured a clear image of a white suited figure standing behind her. What could it have been?",
       "fiction": false,
       "stats": {
-        "views": 6,
+        "views": 7,
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-11-29T00:10:55+00:00",
@@ -649,7 +649,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-11-29T14:24:10+00:00",
@@ -720,7 +720,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-11-29T19:43:03+00:00",
@@ -777,11 +777,11 @@
       "description": "A late-night drive through the New Jersey Pine Barrens takes an unsettling turn when the mile markers refuse to stop counting. Sometimes a wrong turn leads somewhere you can never leave.",
       "fiction": true,
       "stats": {
-        "views": 4,
+        "views": 5,
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-11-30T00:12:42+00:00",
@@ -862,7 +862,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-11-30T14:40:13+00:00",
@@ -933,7 +933,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-11-30T19:47:18+00:00",
@@ -1014,7 +1014,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-01T00:12:19+00:00"
+      "stats_date": "2026-12-01T15:34:38+00:00"
     },
     {
       "date": "2026-12-01T00:15:59+00:00",
@@ -1079,6 +1079,77 @@
         }
       ],
       "description": "Witnesses in Massachusetts once reported a strange creature clinging to stone walls. What was the Dover Demon?",
+      "fiction": false,
+      "stats": {
+        "views": 1,
+        "likes": 1,
+        "comments": 0
+      },
+      "stats_date": "2026-12-01T15:34:38+00:00"
+    },
+    {
+      "date": "2026-12-01T15:38:03+00:00",
+      "series": "haunted_places",
+      "subject": "The RMS Queen Mary Cabin B340",
+      "title": "The Legend of Cabin B340 on the Queen Mary",
+      "duration": 53.4,
+      "video_id": "LwYWKmHp84k",
+      "privacy": "public",
+      "footage_ids": [
+        "pixabay:88738",
+        "pixabay:134511",
+        "pixabay:33742",
+        "pixabay:12396",
+        "pixabay:111281"
+      ],
+      "scenes": [
+        {
+          "narration": "Guests inside cabin B three forty have reported waking to invisible hands pulling their heavy woolen blankets away into the cold air according to local lore.",
+          "footage_query": "dark vintage cabin",
+          "footage_queries": [
+            "dark vintage cabin",
+            "empty ship stateroom",
+            "ocean liner interior"
+          ]
+        },
+        {
+          "narration": "Moored in Long Beach, California, this legendary luxury liner harbored a room so plagued by phantom knocks and slamming doors that staff faced numerous complaints.",
+          "footage_query": "queen mary exterior",
+          "footage_queries": [
+            "queen mary exterior",
+            "historic cruise ship",
+            "ocean liner at night"
+          ]
+        },
+        {
+          "narration": "Visitors have claimed that bathroom faucets turned on by themselves, and dark shadows materialized near the foot of the bed before seemingly vanishing into the bulkheads.",
+          "footage_query": "vintage bathroom sink",
+          "footage_queries": [
+            "vintage bathroom sink",
+            "shadows on wall",
+            "dimly lit hallway"
+          ]
+        },
+        {
+          "narration": "The relentless paranormal legends grew so popular that the infamous stateroom was kept unavailable for booking for many years before eventually reopening.",
+          "footage_query": "locked cabin door",
+          "footage_queries": [
+            "locked cabin door",
+            "heavy steel door",
+            "sealed metal hatch"
+          ]
+        },
+        {
+          "narration": "Some rooms carry a heavy reputation in ghost stories. Would you sleep in that room?",
+          "footage_query": "creepy ship corridor",
+          "footage_queries": [
+            "creepy ship corridor",
+            "dark vintage hallway",
+            "mysterious interior"
+          ]
+        }
+      ],
+      "description": "Explore the terrifying legend of Cabin B340 aboard the RMS Queen Mary in Long Beach. Why was this famous stateroom permanently sealed?",
       "fiction": false
     }
   ],
