@@ -37,7 +37,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-11-30T19:43:20+00:00"
+      "stats_date": "2026-12-01T00:12:19+00:00"
     },
     {
       "date": "2026-11-25T22:59:07+00:00",
@@ -59,7 +59,7 @@
         "likes": 26,
         "comments": 1
       },
-      "stats_date": "2026-11-30T19:43:20+00:00"
+      "stats_date": "2026-12-01T00:12:19+00:00"
     },
     {
       "date": "2026-11-26T01:25:57+00:00",
@@ -105,7 +105,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-11-30T19:43:20+00:00"
+      "stats_date": "2026-12-01T00:12:19+00:00"
     },
     {
       "date": "2026-11-26T14:44:42+00:00",
@@ -151,7 +151,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-11-30T19:43:20+00:00"
+      "stats_date": "2026-12-01T00:12:19+00:00"
     },
     {
       "date": "2026-11-26T19:55:23+00:00",
@@ -197,7 +197,7 @@
         "likes": 10,
         "comments": 1
       },
-      "stats_date": "2026-11-30T19:43:20+00:00"
+      "stats_date": "2026-12-01T00:12:19+00:00"
     },
     {
       "date": "2026-11-27T00:23:00+00:00",
@@ -238,7 +238,7 @@
         "likes": 4,
         "comments": 0
       },
-      "stats_date": "2026-11-30T19:43:20+00:00"
+      "stats_date": "2026-12-01T00:12:19+00:00"
     },
     {
       "date": "2026-11-27T14:32:58+00:00",
@@ -280,11 +280,11 @@
       "description": "Deep within the Brazilian rainforest, legends speak of the Mapinguari, a terrifying giant with backwards feet. Explore the eerie folklore of South America's most mysterious jungle creature.",
       "fiction": false,
       "stats": {
-        "views": 28,
+        "views": 31,
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-30T19:43:20+00:00"
+      "stats_date": "2026-12-01T00:12:19+00:00"
     },
     {
       "date": "2026-11-27T19:46:13+00:00",
@@ -351,11 +351,11 @@
       "description": "For centuries, Bahamian fishermen have blamed terrifying underwater suction and sudden disappearances on the Lusca. Discover the eerie legend lurking inside the ocean deep subterranean caves.",
       "fiction": false,
       "stats": {
-        "views": 57,
+        "views": 58,
         "likes": 3,
         "comments": 2
       },
-      "stats_date": "2026-11-30T19:43:20+00:00"
+      "stats_date": "2026-12-01T00:12:19+00:00"
     },
     {
       "date": "2026-11-28T00:15:20+00:00",
@@ -412,11 +412,11 @@
       "description": "Explore the eerie Appalachian legend of the Wampus Cat, a creature said to cry like a weeping traveler in the dark woods of East Tennessee. Learn why old-timers warn never to follow a voice off the trail at night.",
       "fiction": false,
       "stats": {
-        "views": 51,
+        "views": 52,
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-11-30T19:43:20+00:00"
+      "stats_date": "2026-12-01T00:12:19+00:00"
     },
     {
       "date": "2026-11-28T14:21:06+00:00",
@@ -497,7 +497,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-30T19:43:20+00:00"
+      "stats_date": "2026-12-01T00:12:19+00:00"
     },
     {
       "date": "2026-11-28T19:37:17+00:00",
@@ -568,7 +568,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-30T19:43:20+00:00"
+      "stats_date": "2026-12-01T00:12:19+00:00"
     },
     {
       "date": "2026-11-29T00:10:55+00:00",
@@ -645,11 +645,11 @@
       "description": "Deep in Kingsport, Tennessee, the Sensabaugh Tunnel hides a chilling Appalachian legend. Locals say turning off your car engine inside reveals terrifying ghost stories.",
       "fiction": false,
       "stats": {
-        "views": 18,
+        "views": 19,
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-30T19:43:20+00:00"
+      "stats_date": "2026-12-01T00:12:19+00:00"
     },
     {
       "date": "2026-11-29T14:24:10+00:00",
@@ -720,7 +720,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-30T19:43:20+00:00"
+      "stats_date": "2026-12-01T00:12:19+00:00"
     },
     {
       "date": "2026-11-29T19:43:03+00:00",
@@ -777,11 +777,11 @@
       "description": "A late-night drive through the New Jersey Pine Barrens takes an unsettling turn when the mile markers refuse to stop counting. Sometimes a wrong turn leads somewhere you can never leave.",
       "fiction": true,
       "stats": {
-        "views": 2,
+        "views": 4,
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-30T19:43:20+00:00"
+      "stats_date": "2026-12-01T00:12:19+00:00"
     },
     {
       "date": "2026-11-30T00:12:42+00:00",
@@ -859,10 +859,10 @@
       "fiction": false,
       "stats": {
         "views": 2,
-        "likes": 1,
+        "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-11-30T19:43:20+00:00"
+      "stats_date": "2026-12-01T00:12:19+00:00"
     },
     {
       "date": "2026-11-30T14:40:13+00:00",
@@ -929,11 +929,11 @@
       "description": "Explore the chilling history of the mysterious beast that terrorized rural France in the seventeen sixties. What was this legendary creature?",
       "fiction": false,
       "stats": {
-        "views": 1,
-        "likes": 0,
+        "views": 2,
+        "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-11-30T19:43:20+00:00"
+      "stats_date": "2026-12-01T00:12:19+00:00"
     },
     {
       "date": "2026-11-30T19:47:18+00:00",
@@ -1008,6 +1008,77 @@
         }
       ],
       "description": "Explore the eerie Irish legend of the headless phantom coach that haunts the foggy mountain roads of Glencree. Discover the chilling folklore behind this silent spectral carriage.",
+      "fiction": false,
+      "stats": {
+        "views": 0,
+        "likes": 0,
+        "comments": 0
+      },
+      "stats_date": "2026-12-01T00:12:19+00:00"
+    },
+    {
+      "date": "2026-12-01T00:15:59+00:00",
+      "series": "cryptids",
+      "subject": "The Dover Demon",
+      "title": "The Glowing Eyes of Dover",
+      "duration": 57.5,
+      "video_id": "hPkKGf8GMDo",
+      "privacy": "public",
+      "footage_ids": [
+        "pixabay:238449",
+        "pixabay:63970",
+        "pixabay:53358",
+        "pixabay:217516",
+        "pixabay:358253"
+      ],
+      "scenes": [
+        {
+          "narration": "Something hairless and long-fingered was reportedly seen crouching low on a cold stone wall in the deep dark, its thin limbs gripping the moss.",
+          "footage_query": "stone wall night",
+          "footage_queries": [
+            "stone wall night",
+            "dark rural road",
+            "nighttime landscape"
+          ]
+        },
+        {
+          "narration": "Over one strange, muggy weekend in April 1977, teenagers in Dover, Massachusetts, reported brief, terrifying glimpses of a pale creature with burning orange eyes.",
+          "footage_query": "suburban street night",
+          "footage_queries": [
+            "suburban street night",
+            "vintage car headlight",
+            "dark neighborhood"
+          ]
+        },
+        {
+          "narration": "Shocked witnesses described a figure that allegedly possessed no nose or ears, with an oversized head shaped unsettlingly like a giant egg.",
+          "footage_query": "foggy night road",
+          "footage_queries": [
+            "foggy night road",
+            "moody streetlamp light",
+            "dark woods edge"
+          ]
+        },
+        {
+          "narration": "According to the lore, it watched them from the heavy shadows under the trees before slipping away into the brush without making a single sound.",
+          "footage_query": "shadowy forest edge",
+          "footage_queries": [
+            "shadowy forest edge",
+            "dark tree line",
+            "night nature"
+          ]
+        },
+        {
+          "narration": "Whatever allegedly wandered those quiet New England roads that humid weekend was never seen again, leaving only enduring folklore behind. Would you have gone outside to look?",
+          "footage_query": "empty dark road",
+          "footage_queries": [
+            "empty dark road",
+            "moody night sky",
+            "dark horizon"
+          ]
+        }
+      ],
+      "description": "Witnesses in Massachusetts once reported a strange creature clinging to stone walls. What was the Dover Demon?",
       "fiction": false
     }
   ],
