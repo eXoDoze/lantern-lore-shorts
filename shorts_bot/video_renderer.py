@@ -17,13 +17,15 @@ PROFILES = {
         "caption": "Style: Caption,Anton,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,7,3,2,60,60,620,1",
         "label": "Style: Label,Anton,58,&H0033B8FF,&H0033B8FF,&H00000000,&H64000000,0,0,0,0,100,100,6,0,1,4,0,8,60,60,150,1",
         "brand": "Style: Brand,Anton,40,&H00D0D0D0,&H00D0D0D0,&H00000000,&H64000000,0,0,0,0,100,100,3,0,1,3,0,2,60,60,120,1",
-        "max_chars": 16, "max_words": 3, "first_fade": 0.15,
+        "hook": "Style: Hook,Anton,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,0,0,0,0,100,100,1,0,3,18,0,8,80,80,330,1",
+        "max_chars": 16, "max_words": 3, "first_fade": 0.0,
     },
     "longform": {
         "w": 1920, "h": 1080,
         "caption": "Style: Caption,Anton,72,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,5,2,2,120,120,110,1",
         "label": "Style: Label,Anton,40,&H0033B8FF,&H0033B8FF,&H00000000,&H64000000,0,0,0,0,100,100,5,0,1,3,0,7,70,70,50,1",
         "brand": "Style: Brand,Anton,32,&H00D0D0D0,&H00D0D0D0,&H00000000,&H64000000,0,0,0,0,100,100,3,0,1,2,0,9,70,70,50,1",
+        "hook": "",
         "max_chars": 30, "max_words": 6, "first_fade": 0.5,
     },
 }
@@ -35,8 +37,9 @@ LOOK_TAIL = (
 )
 
 
-def look_filter(w, h):
-    return f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={FPS}," + LOOK_TAIL
+def look_filter(w, h, first=False):
+    tail = LOOK_TAIL.replace("brightness=-0.07", "brightness=0.02").replace("saturation=0.55", "saturation=0.7") if first else LOOK_TAIL
+    return f"scale={w}:{h}:force_original_aspect_ratio=increase,crop={w}:{h},fps={FPS}," + tail
 
 
 def _run(cmd):
@@ -79,7 +82,7 @@ def caption_chunks(timeline, max_chars=16, max_words=3):
     return chunks
 
 
-def write_ass(timeline, series_label, duration, path, profile="short"):
+def write_ass(timeline, series_label, duration, path, profile="short", hook_title=None):
     p = PROFILES[profile]
     header = f"""[Script Info]
 ScriptType: v4.00+
@@ -93,6 +96,7 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 {p['caption']}
 {p['label']}
 {p['brand']}
+{p['hook']}
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -101,6 +105,11 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         f"Dialogue: 1,{_ass_time(0)},{_ass_time(duration)},Label,,0,0,0,,{{\\fad(300,400)}}{_clean(series_label)}",
         f"Dialogue: 1,{_ass_time(0)},{_ass_time(duration)},Brand,,0,0,0,,{{\\alpha&H60&}}LANTERN LORE",
     ]
+    if hook_title and p["hook"]:
+        # big title on a dark box during the first seconds: the viewer instantly knows what the story is about
+        import textwrap
+        wrapped = "\\N".join(textwrap.wrap(_clean(hook_title).upper(), width=18)[:3])
+        lines.append(f"Dialogue: 2,{_ass_time(0)},{_ass_time(2.4)},Hook,,0,0,0,,{{\\fad(0,350)}}{wrapped}")
     chunks = caption_chunks(timeline, p["max_chars"], p["max_words"])
     for i, c in enumerate(chunks):
         end = chunks[i + 1]["start"] if i + 1 < len(chunks) and chunks[i + 1]["start"] - c["end"] < 0.35 else c["end"]
@@ -124,17 +133,18 @@ def scene_durations(timeline, scene_count, total_duration):
 
 
 def render(clips, timeline, narration_wav, music_wav, duration, series_label, work_dir, out_path,
-           profile="short", fade_out_video=True):
+           profile="short", fade_out_video=True, hook_title=None):
     p = PROFILES[profile]
     work_dir = Path(work_dir)
     durations = scene_durations(timeline, len(clips), duration)
-    look = look_filter(p["w"], p["h"])
     parts = []
     for i, (clip, dur) in enumerate(zip(clips, durations)):
         if dur < 0.05:
             continue
         part = work_dir / f"scene_{i}.mp4"
-        fade = f",fade=t=in:st=0:d={p['first_fade'] if i == 0 else 0.3}"
+        look = look_filter(p["w"], p["h"], first=(i == 0 and profile == "short"))
+        fade_d = p['first_fade'] if i == 0 else 0.3
+        fade = f",fade=t=in:st=0:d={fade_d}" if fade_d > 0 else ""
         _run([
             "ffmpeg", "-y", "-loglevel", "error", "-stream_loop", "-1", "-i", clip["path"],
             "-t", f"{dur:.3f}", "-an", "-vf", look + fade,
@@ -147,7 +157,7 @@ def render(clips, timeline, narration_wav, music_wav, duration, series_label, wo
     _run(["ffmpeg", "-y", "-loglevel", "error", "-f", "concat", "-safe", "0", "-i", str(concat_list), "-c", "copy", str(visuals)])
 
     ass = work_dir / "captions.ass"
-    write_ass(timeline, series_label, duration, ass, profile)
+    write_ass(timeline, series_label, duration, ass, profile, hook_title)
     ass_arg = str(ass.resolve()).replace("\\", "/").replace(":", "\\:")
     font_arg = str(FONT_DIR.resolve()).replace("\\", "/").replace(":", "\\:")
 

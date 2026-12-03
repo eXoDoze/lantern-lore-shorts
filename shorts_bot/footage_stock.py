@@ -102,6 +102,17 @@ def _generated_fog(seconds, path, landscape=False):
         "-vf", vf, "-c:v", "libx264", "-preset", "veryfast", "-crf", "24", str(path)], check=True)
 
 
+def _brightness(path):
+    """Average brightness (0-255) of a frame one second into the clip."""
+    try:
+        raw = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", "1", "-i", str(path), "-frames:v", "1",
+                              "-vf", "scale=32:32,format=gray", "-f", "rawvideo", "-"],
+                             check=True, capture_output=True).stdout
+        return sum(raw) / len(raw) if raw else 255
+    except subprocess.CalledProcessError:
+        return 255
+
+
 def _download(link, path):
     with requests.get(link, stream=True, timeout=120) as r:
         r.raise_for_status()
@@ -222,7 +233,7 @@ def choose_clips(scenes, scene_lengths, work_dir, used_ids, landscape=False):
         if 0 <= pick < len(cands):
             order.append(cands[pick])
         order += [c for j, c in enumerate(cands) if j != pick and pick != -1]
-        chosen = None
+        chosen, fallback_dark = None, None
         for c in order:
             if c["uid"] in used_ids:
                 continue
@@ -231,8 +242,16 @@ def choose_clips(scenes, scene_lengths, work_dir, used_ids, landscape=False):
             except requests.RequestException as exc:
                 print(f"[footage] download failed: {exc}")
                 continue
+            # the first scene decides whether people keep watching: it must not be a nearly black picture
+            if i == 0 and _brightness(path) < 45 and c is not order[-1]:
+                print(f"[footage] Scene 0: clip too dark for the opening, trying the next one")
+                fallback_dark = fallback_dark or c
+                continue
             chosen = c
             break
+        if chosen is None and fallback_dark is not None:
+            _download(fallback_dark["link"], path)
+            chosen = fallback_dark
         if chosen:
             used_ids.add(chosen["uid"])
             print(f"[footage] Scene {i}: {chosen['source']} clip '{chosen['tags'][:60]}'")

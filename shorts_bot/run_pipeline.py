@@ -135,7 +135,7 @@ def make_one(history, series_key, upload_enabled, work_dir, multipliers=None, hi
     stamp = datetime.now(timezone.utc).strftime("%Y%m%d_%H%M")
     OUTPUT_DIR.mkdir(exist_ok=True)
     out_path = OUTPUT_DIR / f"lantern_lore_{stamp}.mp4"
-    render(clips, timeline, wav, music, duration, series["label"], work_dir, out_path)
+    render(clips, timeline, wav, music, duration, series["label"], work_dir, out_path, hook_title=script["title"])
 
     description = build_description(script, series, clips)
     tags = list(dict.fromkeys(script.get("tags", []) + ["legends", "folklore", "scary stories", "shorts"]))[:15]
