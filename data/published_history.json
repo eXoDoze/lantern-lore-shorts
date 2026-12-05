@@ -37,7 +37,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-11-25T22:59:07+00:00",
@@ -59,7 +59,7 @@
         "likes": 26,
         "comments": 1
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-11-26T01:25:57+00:00",
@@ -105,7 +105,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-11-26T14:44:42+00:00",
@@ -151,7 +151,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-11-26T19:55:23+00:00",
@@ -197,7 +197,7 @@
         "likes": 10,
         "comments": 1
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-11-27T00:23:00+00:00",
@@ -234,11 +234,11 @@
       "description": "Deep within Romania lies Hoia Baciu, a forest famous for crooked trees and lost time. Explore the eerie legends surrounding Transylvania's most haunted woods.",
       "fiction": false,
       "stats": {
-        "views": 130,
+        "views": 131,
         "likes": 5,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-11-27T14:32:58+00:00",
@@ -280,11 +280,11 @@
       "description": "Deep within the Brazilian rainforest, legends speak of the Mapinguari, a terrifying giant with backwards feet. Explore the eerie folklore of South America's most mysterious jungle creature.",
       "fiction": false,
       "stats": {
-        "views": 35,
+        "views": 37,
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-11-27T19:46:13+00:00",
@@ -355,7 +355,7 @@
         "likes": 3,
         "comments": 2
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-11-28T00:15:20+00:00",
@@ -416,7 +416,7 @@
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-11-28T14:21:06+00:00",
@@ -493,11 +493,11 @@
       "description": "Explore the eerie legend of Dering Woods in Kent, England, where disembodied shrieks echo after dark. Would you dare to enter?",
       "fiction": false,
       "stats": {
-        "views": 3,
+        "views": 5,
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-11-28T19:37:17+00:00",
@@ -568,7 +568,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-11-29T00:10:55+00:00",
@@ -649,7 +649,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-11-29T14:24:10+00:00",
@@ -720,7 +720,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-11-29T19:43:03+00:00",
@@ -781,7 +781,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-11-30T00:12:42+00:00",
@@ -862,7 +862,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-11-30T14:40:13+00:00",
@@ -929,11 +929,11 @@
       "description": "Explore the chilling history of the mysterious beast that terrorized rural France in the seventeen sixties. What was this legendary creature?",
       "fiction": false,
       "stats": {
-        "views": 9,
+        "views": 11,
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-11-30T19:47:18+00:00",
@@ -1014,7 +1014,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-12-01T00:15:59+00:00",
@@ -1081,11 +1081,11 @@
       "description": "Witnesses in Massachusetts once reported a strange creature clinging to stone walls. What was the Dover Demon?",
       "fiction": false,
       "stats": {
-        "views": 1,
+        "views": 3,
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-12-01T15:38:03+00:00",
@@ -1156,7 +1156,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-12-01T20:46:55+00:00",
@@ -1227,7 +1227,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-12-02T01:06:15+00:00",
@@ -1298,7 +1298,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-12-02T15:41:06+00:00",
@@ -1379,7 +1379,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-12-02T20:44:19+00:00",
@@ -1456,11 +1456,11 @@
       "description": "Explore the chilling Scandinavian folklore of the myling, a restless spirit that haunts lonely roads and preys on the kindhearted. Discover the terrifying legend of what happens when you offer a stranger a ride in the dark.",
       "fiction": false,
       "stats": {
-        "views": 118,
+        "views": 119,
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-12-03T01:22:41+00:00",
@@ -1537,11 +1537,11 @@
       "description": "A dark night in a Shenandoah Valley farmhouse brings an unexplainable visitor. Listen closely to the wind.",
       "fiction": true,
       "stats": {
-        "views": 33,
+        "views": 35,
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-12-03T15:47:31+00:00",
@@ -1618,11 +1618,11 @@
       "description": "Explore the mystery of the Yeren, the elusive copper-haired hominid of the Hubei mountains. Discover the chilling local accounts from the bamboo forests.",
       "fiction": false,
       "stats": {
-        "views": 7,
-        "likes": 0,
+        "views": 21,
+        "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-12-03T20:44:27+00:00",
@@ -1699,11 +1699,11 @@
       "description": "Explore the eerie German folklore of the Doppelgänger and the terrifying belief that seeing your own ghostly double drains your life away.",
       "fiction": false,
       "stats": {
-        "views": 12,
+        "views": 34,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-12-04T11:38:41+00:00",
@@ -1770,11 +1770,11 @@
       "description": "Explore the strange history of the Minnesota Iceman, a hair-covered hominid frozen in ice that vanished under mysterious circumstances.",
       "fiction": false,
       "stats": {
-        "views": 10,
-        "likes": 0,
+        "views": 72,
+        "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-12-04T21:34:50+00:00",
@@ -1851,11 +1851,11 @@
       "description": "Explore the terrifying folklore of the aswang in the Philippine province of Capiz. Discover the legend of shapeshifting neighbors and nocturnal hunts.",
       "fiction": false,
       "stats": {
-        "views": 18,
+        "views": 50,
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-12-05T01:26:44+00:00",
@@ -1922,11 +1922,11 @@
       "description": "Unexplained glowing orbs continue to dance across a remote mountain ridge in North Carolina. What do you think causes these strange lights?",
       "fiction": false,
       "stats": {
-        "views": 48,
-        "likes": 0,
+        "views": 122,
+        "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-05T04:31:40+00:00"
+      "stats_date": "2026-12-05T21:18:37+00:00"
     },
     {
       "date": "2026-12-05T04:36:00+00:00",
@@ -1981,6 +1981,67 @@
         }
       ],
       "description": "In 1909, a mysterious flying creature terrorized the rural hills of western Maryland. Discover the eerie legend of the Snallygaster and the panic it left behind.",
+      "fiction": false,
+      "stats": {
+        "views": 189,
+        "likes": 5,
+        "comments": 1
+      },
+      "stats_date": "2026-12-05T21:18:37+00:00"
+    },
+    {
+      "date": "2026-12-05T21:23:05+00:00",
+      "series": "world_folklore",
+      "subject": "The Grootslang of the Richtersveld",
+      "title": "The Ancient Monster Guarding South Africa's Diamond Pit",
+      "duration": 57.6,
+      "video_id": "OEgxkUpnXVg",
+      "privacy": "public",
+      "footage_ids": [
+        "pixabay:70872",
+        "pixabay:365983",
+        "pixabay:4613",
+        "pixabay:278197"
+      ],
+      "scenes": [
+        {
+          "narration": "Deep beneath the desert, something ancient hoards a pit of raw diamonds. According to South African legend, the gods created the Grootslang with the strength of an elephant and the body of a giant serpent.",
+          "footage_query": "desert cavern pit diamonds",
+          "footage_queries": [
+            "desert cavern pit diamonds",
+            "desert canyon sun flare",
+            "arid landscape rocks"
+          ]
+        },
+        {
+          "narration": "Realizing their mistake, the gods split the species into elephants and snakes, but one primordial monster escaped into the rocky mountains of the Richtersveld. It slithered into a subterranean cave system known as the Wondergat.",
+          "footage_query": "rocky desert mountain ridge",
+          "footage_queries": [
+            "rocky desert mountain ridge",
+            "dark cave entrance rocks",
+            "rocky desert landscape"
+          ]
+        },
+        {
+          "narration": "Locals say the creature guards its cavern fiercely, using the sparkle of gems to lure greedy travelers into the pitch black below. Legend tells of diamond prospectors who descended into the pit and were never seen again.",
+          "footage_query": "flashlight shining dark cave",
+          "footage_queries": [
+            "flashlight shining dark cave",
+            "glowing crystals darkness cave",
+            "dark subterranean tunnel"
+          ]
+        },
+        {
+          "narration": "The ancient beast still waits in the darkness beneath the sand, hoarding fortunes no human was meant to touch. Would you enter the cave for a handful of diamonds?",
+          "footage_query": "deep dark hole rock",
+          "footage_queries": [
+            "deep dark hole rock",
+            "desert sand dunes night",
+            "starry desert sky night"
+          ]
+        }
+      ],
+      "description": "In the rocky desert of the Richtersveld, legend speaks of the Grootslang, a primordial serpent monster guarding a cavern of diamonds. Discover the terrifying South African legend of the Wondergat pit.",
       "fiction": false
     }
   ],
