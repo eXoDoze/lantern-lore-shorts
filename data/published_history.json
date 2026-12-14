@@ -37,7 +37,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-11-25T22:59:07+00:00",
@@ -59,7 +59,7 @@
         "likes": 26,
         "comments": 1
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-11-26T01:25:57+00:00",
@@ -105,7 +105,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-11-26T14:44:42+00:00",
@@ -151,7 +151,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-11-26T19:55:23+00:00",
@@ -197,7 +197,7 @@
         "likes": 10,
         "comments": 1
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-11-27T00:23:00+00:00",
@@ -238,7 +238,7 @@
         "likes": 5,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-11-27T14:32:58+00:00",
@@ -284,7 +284,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-11-27T19:46:13+00:00",
@@ -355,7 +355,7 @@
         "likes": 3,
         "comments": 2
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-11-28T00:15:20+00:00",
@@ -416,7 +416,7 @@
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-11-28T14:21:06+00:00",
@@ -497,7 +497,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-11-28T19:37:17+00:00",
@@ -568,7 +568,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-11-29T00:10:55+00:00",
@@ -649,7 +649,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-11-29T14:24:10+00:00",
@@ -720,7 +720,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-11-29T19:43:03+00:00",
@@ -781,7 +781,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-11-30T00:12:42+00:00",
@@ -858,11 +858,11 @@
       "description": "Explore the chilling legend of the Blue Devil haunting the deep canyons of Red River Gorge in Kentucky. Would you walk this trail alone?",
       "fiction": false,
       "stats": {
-        "views": 3,
+        "views": 4,
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-11-30T14:40:13+00:00",
@@ -933,7 +933,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-11-30T19:47:18+00:00",
@@ -1014,7 +1014,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-01T00:15:59+00:00",
@@ -1085,7 +1085,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-01T15:38:03+00:00",
@@ -1156,7 +1156,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-01T20:46:55+00:00",
@@ -1227,7 +1227,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-02T01:06:15+00:00",
@@ -1298,7 +1298,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-02T15:41:06+00:00",
@@ -1379,7 +1379,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-02T20:44:19+00:00",
@@ -1460,7 +1460,7 @@
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-03T01:22:41+00:00",
@@ -1541,7 +1541,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-03T15:47:31+00:00",
@@ -1622,7 +1622,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-03T20:44:27+00:00",
@@ -1703,7 +1703,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-04T11:38:41+00:00",
@@ -1774,7 +1774,7 @@
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-04T21:34:50+00:00",
@@ -1855,7 +1855,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-05T01:26:44+00:00",
@@ -1922,11 +1922,11 @@
       "description": "Unexplained glowing orbs continue to dance across a remote mountain ridge in North Carolina. What do you think causes these strange lights?",
       "fiction": false,
       "stats": {
-        "views": 152,
+        "views": 153,
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-05T04:36:00+00:00",
@@ -1987,7 +1987,7 @@
         "likes": 9,
         "comments": 2
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-05T21:23:05+00:00",
@@ -2044,11 +2044,11 @@
       "description": "In the rocky desert of the Richtersveld, legend speaks of the Grootslang, a primordial serpent monster guarding a cavern of diamonds. Discover the terrifying South African legend of the Wondergat pit.",
       "fiction": false,
       "stats": {
-        "views": 100,
+        "views": 102,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-06T00:36:12+00:00",
@@ -2119,7 +2119,7 @@
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-06T04:11:21+00:00",
@@ -2180,7 +2180,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-06T21:22:23+00:00",
@@ -2251,7 +2251,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-07T00:40:02+00:00",
@@ -2322,7 +2322,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-07T04:26:16+00:00",
@@ -2403,7 +2403,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-08T03:04:40+00:00",
@@ -2474,7 +2474,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-08T06:23:55+00:00",
@@ -2535,7 +2535,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-08T08:24:34+00:00",
@@ -2606,7 +2606,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-09T00:10:45+00:00",
@@ -2673,11 +2673,11 @@
       "description": "Drivers on a lonely Wisconsin road report striking a massive, bipedal wolf-like creature in the dark. What is lurking on Bray Road?",
       "fiction": false,
       "stats": {
-        "views": 146,
+        "views": 147,
         "likes": 4,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-09T04:01:33+00:00",
@@ -2748,7 +2748,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-09T07:54:19+00:00",
@@ -2809,7 +2809,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-10T04:15:10+00:00",
@@ -2880,7 +2880,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-10T07:57:57+00:00",
@@ -2941,7 +2941,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-10T11:27:57+00:00",
@@ -2998,11 +2998,11 @@
       "description": "Uncover the chilling Cajun legend of the Rougarou, a wolf-headed phantom stalking the dark wetlands of Louisiana. Explore the eerie folklore of the bayou and the curse that haunts those who stray.",
       "fiction": false,
       "stats": {
-        "views": 29,
+        "views": 32,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-11T06:42:26+00:00",
@@ -3063,7 +3063,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-11T09:31:25+00:00",
@@ -3130,11 +3130,11 @@
       "description": "In 1808, a mysterious fifty-five-foot sea creature washed ashore on the remote island of Stronsay. Naturalists fiercely debated whether it was an undiscovered prehistoric leviathan or an ordinary ocean giant.",
       "fiction": false,
       "stats": {
-        "views": 147,
+        "views": 150,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-11T12:13:49+00:00",
@@ -3201,11 +3201,11 @@
       "description": "In old Welsh folklore, mysterious glowing lights called corpse candles were said to trail the path of impending funerals. Discover the ominous legend behind these ominous warnings of death.",
       "fiction": false,
       "stats": {
-        "views": 62,
+        "views": 63,
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-12T06:38:21+00:00",
@@ -3262,11 +3262,11 @@
       "description": "Along the riverbanks of Loveland, Ohio, witnesses reported strange frog-like humanoids lurking in the dark. One encounter featured a mysterious glowing wand that sparked into the night.",
       "fiction": false,
       "stats": {
-        "views": 10,
+        "views": 17,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-12T10:01:54+00:00",
@@ -3323,11 +3323,11 @@
       "description": "Deep in the mountain forests of the Dominican Republic, legend tells of La Ciguapa and her misleading tracks. Discover how these elusive beings lead unsuspecting travelers permanently astray.",
       "fiction": false,
       "stats": {
-        "views": 4,
+        "views": 7,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-12T12:29:21+00:00",
@@ -3384,11 +3384,11 @@
       "description": "Travelers along South Mountain have long told stories of the Snarly Yow, a phantom hound that grows in size and defies bullets. Discover the chilling Appalachian legend of Maryland's immortal beast.",
       "fiction": false,
       "stats": {
-        "views": 19,
+        "views": 31,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-13T05:18:52+00:00",
@@ -3445,11 +3445,11 @@
       "description": "In the spring of 1973, a quiet Illinois town was terrorized by an unexplainable three-legged creature. Discover the chilling story of the Enfield Monster.",
       "fiction": false,
       "stats": {
-        "views": 4,
+        "views": 15,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-13T07:50:13+00:00",
@@ -3506,11 +3506,11 @@
       "description": "Travelers along an isolated North Carolina highway report being chased by a phantom hound running at impossible speeds. Legend says the pursuit always ends at the gates of a historic mountain churchyard.",
       "fiction": false,
       "stats": {
-        "views": 0,
+        "views": 31,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-13T10:05:48+00:00"
+      "stats_date": "2026-12-14T04:24:50+00:00"
     },
     {
       "date": "2026-12-13T10:14:00+00:00",
@@ -3565,6 +3565,67 @@
         }
       ],
       "description": "In East Iceland, an ancient glacial lake serpent has been chronicled for centuries as an omen of disaster. Discover the chilling folklore of the Lagarfljót Worm.",
+      "fiction": false,
+      "stats": {
+        "views": 37,
+        "likes": 0,
+        "comments": 0
+      },
+      "stats_date": "2026-12-14T04:24:50+00:00"
+    },
+    {
+      "date": "2026-12-14T04:32:20+00:00",
+      "series": "old_superstitions",
+      "subject": "Tommyknockers of the Deep Mines",
+      "title": "The Warning Knock in the Deep Mines",
+      "duration": 56.8,
+      "video_id": "n4YPynHGMQc",
+      "privacy": "public",
+      "footage_ids": [
+        "pixabay:113007",
+        "pixabay:11186",
+        "pixabay:277364",
+        "pixabay:197439"
+      ],
+      "scenes": [
+        {
+          "narration": "If the stone wall taps back at you, drop your pickaxe. Deep beneath the Cornish cliffs, miners swore unseen spirits dwelled inside the granite, swinging tiny hammers in the pitch dark.",
+          "footage_query": "dark mine shaft",
+          "footage_queries": [
+            "dark mine shaft",
+            "old stone tunnel",
+            "flickering lantern dark"
+          ]
+        },
+        {
+          "narration": "Old lore called them the knockers, and miners treated them with wary respect. When taking crib underground, a worker always snapped off a piece of the pasty crust and tossed it into the shadows, leaving an offering for unseen hands.",
+          "footage_query": "abandoned mine tunnel",
+          "footage_queries": [
+            "abandoned mine tunnel",
+            "dusty stone ground",
+            "dim lantern light"
+          ]
+        },
+        {
+          "narration": "According to legend, a placated knocker was a loyal protector whose rhythmic tapping warned of timber about to give way. But if a crew mocked the subterranean folk or whistled in the dark, the spirits could turn spiteful, leading them toward danger.",
+          "footage_query": "rock dust falling",
+          "footage_queries": [
+            "rock dust falling",
+            "cracked stone ceiling",
+            "dark cavern shadows"
+          ]
+        },
+        {
+          "narration": "Generations later, tales persist that hollow strikes still echo through abandoned shafts along the coast. Would you listen for the warning, or hurry toward daylight?",
+          "footage_query": "flooded mine entrance",
+          "footage_queries": [
+            "flooded mine entrance",
+            "cornish coastal cliffs",
+            "foggy rocky coast"
+          ]
+        }
+      ],
+      "description": "Cornish miners never finished their lunch without leaving a piece behind for the spirits in the rock. Discover the eerie superstition of the Tommyknockers and the sounds that echoed underground.",
       "fiction": false
     }
   ],
