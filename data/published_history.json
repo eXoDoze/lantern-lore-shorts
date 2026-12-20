@@ -37,7 +37,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-11-25T22:59:07+00:00",
@@ -59,7 +59,7 @@
         "likes": 26,
         "comments": 1
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-11-26T01:25:57+00:00",
@@ -105,7 +105,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-11-26T14:44:42+00:00",
@@ -151,7 +151,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-11-26T19:55:23+00:00",
@@ -197,7 +197,7 @@
         "likes": 10,
         "comments": 1
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-11-27T00:23:00+00:00",
@@ -238,7 +238,7 @@
         "likes": 5,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-11-27T14:32:58+00:00",
@@ -284,7 +284,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-11-27T19:46:13+00:00",
@@ -355,7 +355,7 @@
         "likes": 3,
         "comments": 2
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-11-28T00:15:20+00:00",
@@ -416,7 +416,7 @@
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-11-28T14:21:06+00:00",
@@ -497,7 +497,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-11-28T19:37:17+00:00",
@@ -568,7 +568,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-11-29T00:10:55+00:00",
@@ -649,7 +649,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-11-29T14:24:10+00:00",
@@ -720,7 +720,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-11-29T19:43:03+00:00",
@@ -781,7 +781,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-11-30T00:12:42+00:00",
@@ -858,11 +858,11 @@
       "description": "Explore the chilling legend of the Blue Devil haunting the deep canyons of Red River Gorge in Kentucky. Would you walk this trail alone?",
       "fiction": false,
       "stats": {
-        "views": 4,
+        "views": 7,
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-11-30T14:40:13+00:00",
@@ -933,7 +933,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-11-30T19:47:18+00:00",
@@ -1014,7 +1014,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-01T00:15:59+00:00",
@@ -1085,7 +1085,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-01T15:38:03+00:00",
@@ -1156,7 +1156,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-01T20:46:55+00:00",
@@ -1227,7 +1227,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-02T01:06:15+00:00",
@@ -1298,7 +1298,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-02T15:41:06+00:00",
@@ -1379,7 +1379,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-02T20:44:19+00:00",
@@ -1460,7 +1460,7 @@
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-03T01:22:41+00:00",
@@ -1541,7 +1541,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-03T15:47:31+00:00",
@@ -1622,7 +1622,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-03T20:44:27+00:00",
@@ -1703,7 +1703,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-04T11:38:41+00:00",
@@ -1774,7 +1774,7 @@
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-04T21:34:50+00:00",
@@ -1855,7 +1855,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-05T01:26:44+00:00",
@@ -1926,7 +1926,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-05T04:36:00+00:00",
@@ -1987,7 +1987,7 @@
         "likes": 9,
         "comments": 2
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-05T21:23:05+00:00",
@@ -2048,7 +2048,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-06T00:36:12+00:00",
@@ -2119,7 +2119,7 @@
         "likes": 3,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-06T04:11:21+00:00",
@@ -2180,7 +2180,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-06T21:22:23+00:00",
@@ -2251,7 +2251,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-07T00:40:02+00:00",
@@ -2322,7 +2322,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-07T04:26:16+00:00",
@@ -2403,7 +2403,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-08T03:04:40+00:00",
@@ -2474,7 +2474,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-08T06:23:55+00:00",
@@ -2535,7 +2535,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-08T08:24:34+00:00",
@@ -2606,7 +2606,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-09T00:10:45+00:00",
@@ -2673,11 +2673,11 @@
       "description": "Drivers on a lonely Wisconsin road report striking a massive, bipedal wolf-like creature in the dark. What is lurking on Bray Road?",
       "fiction": false,
       "stats": {
-        "views": 150,
+        "views": 151,
         "likes": 4,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-09T04:01:33+00:00",
@@ -2748,7 +2748,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-09T07:54:19+00:00",
@@ -2809,7 +2809,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-10T04:15:10+00:00",
@@ -2880,7 +2880,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-10T07:57:57+00:00",
@@ -2941,7 +2941,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-10T11:27:57+00:00",
@@ -2998,11 +2998,11 @@
       "description": "Uncover the chilling Cajun legend of the Rougarou, a wolf-headed phantom stalking the dark wetlands of Louisiana. Explore the eerie folklore of the bayou and the curse that haunts those who stray.",
       "fiction": false,
       "stats": {
-        "views": 36,
+        "views": 40,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-11T06:42:26+00:00",
@@ -3063,7 +3063,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-11T09:31:25+00:00",
@@ -3134,7 +3134,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-11T12:13:49+00:00",
@@ -3205,7 +3205,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-12T06:38:21+00:00",
@@ -3266,7 +3266,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-12T10:01:54+00:00",
@@ -3327,7 +3327,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-12T12:29:21+00:00",
@@ -3388,7 +3388,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-13T05:18:52+00:00",
@@ -3449,7 +3449,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-13T07:50:13+00:00",
@@ -3510,7 +3510,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-13T10:14:00+00:00",
@@ -3571,7 +3571,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-14T04:32:20+00:00",
@@ -3632,7 +3632,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-14T08:19:06+00:00",
@@ -3703,7 +3703,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-14T10:56:23+00:00",
@@ -3774,7 +3774,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-15T10:54:29+00:00",
@@ -3835,7 +3835,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-15T14:31:23+00:00",
@@ -3896,7 +3896,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-15T17:02:56+00:00",
@@ -3957,7 +3957,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-16T06:38:21+00:00",
@@ -4018,7 +4018,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-16T08:52:26+00:00",
@@ -4089,7 +4089,7 @@
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-16T10:18:10+00:00",
@@ -4146,11 +4146,11 @@
       "description": "The Crescent Hotel in Eureka Springs holds a dark secret from its days as a fake infirmary. Many believe the spirits of former patients still linger in the hallways.",
       "fiction": false,
       "stats": {
-        "views": 46,
+        "views": 47,
         "likes": 0,
         "comments": 2
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-17T00:39:13+00:00",
@@ -4221,7 +4221,7 @@
         "likes": 6,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-17T03:24:57+00:00",
@@ -4288,11 +4288,11 @@
       "description": "The terrifying legend of the Manananggal haunts the islands of the Philippines. Discover the truth behind the creature that hunts from the night sky.",
       "fiction": false,
       "stats": {
-        "views": 46,
+        "views": 47,
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-17T18:31:09+00:00",
@@ -4351,7 +4351,7 @@
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-18T02:35:15+00:00",
@@ -4422,7 +4422,7 @@
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-18T18:11:43+00:00",
@@ -4489,11 +4489,11 @@
       "description": "Explore the unsettling folklore of Japan's most mysterious forest. Are the shadows in Aokigahara truly just tricks of the light?",
       "fiction": false,
       "stats": {
-        "views": 14,
+        "views": 26,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-18T22:28:28+00:00",
@@ -4560,11 +4560,11 @@
       "description": "Deep within the high Alps, a mysterious creature is said to prowl the rocky cliffs. Mountaineers have shared accounts of the Tatzelwurm for generations.",
       "fiction": false,
       "stats": {
-        "views": 103,
+        "views": 127,
         "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-19T02:27:15+00:00",
@@ -4621,11 +4621,11 @@
       "description": "Ancient folklore warns that mirrors serve as a trap for the dead. Discover the chilling reason why families once covered every reflective surface after a funeral.",
       "fiction": false,
       "stats": {
-        "views": 50,
-        "likes": 0,
+        "views": 64,
+        "likes": 1,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-19T17:42:53+00:00",
@@ -4682,11 +4682,11 @@
       "description": "In 1952, a group of children encountered a metallic horror in the hills of Braxton County. The air turned foul, and the memory of the light remains a dark mark on local history.",
       "fiction": false,
       "stats": {
-        "views": 40,
+        "views": 60,
         "likes": 0,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-19T21:43:12+00:00",
@@ -4743,11 +4743,11 @@
       "description": "A malevolent spirit terrorized a Tennessee family for years before retreating into the earth. The Bell Witch legend continues to haunt the limestone caves of Adams to this day.",
       "fiction": false,
       "stats": {
-        "views": 32,
+        "views": 57,
         "likes": 2,
         "comments": 0
       },
-      "stats_date": "2026-12-20T02:02:17+00:00"
+      "stats_date": "2026-12-20T17:46:34+00:00"
     },
     {
       "date": "2026-12-20T02:05:50+00:00",
@@ -4802,6 +4802,77 @@
         }
       ],
       "description": "Sailors in the Antarctic report sightings of a massive, pale figure known as the Ningen. This mysterious creature remains one of the ocean's most chilling legends.",
+      "fiction": false,
+      "stats": {
+        "views": 368,
+        "likes": 7,
+        "comments": 0
+      },
+      "stats_date": "2026-12-20T17:46:34+00:00"
+    },
+    {
+      "date": "2026-12-20T17:50:41+00:00",
+      "series": "world_folklore",
+      "subject": "The Silbón of the Llanos",
+      "title": "The Whistling Wanderer of the Llanos",
+      "duration": 53.5,
+      "video_id": "RYyWFhE8x5c",
+      "privacy": "public",
+      "footage_ids": [
+        "pixabay:244839",
+        "pixabay:49346",
+        "pixabay:407",
+        "pixabay:139930",
+        "pixabay:53539"
+      ],
+      "scenes": [
+        {
+          "narration": "Legend says that if you hear a faint whistle in the distance, you are relatively safe, but if the sound seems close, the Silbón is already standing right behind you.",
+          "footage_query": "dark tropical savanna",
+          "footage_queries": [
+            "dark tropical savanna",
+            "misty night plains",
+            "lonely desert road"
+          ]
+        },
+        {
+          "narration": "According to the folklore of the Venezuelan and Colombian plains, this spectral figure wanders the night carrying a heavy sack said to be filled with the bones of his victims.",
+          "footage_query": "burlap sack texture",
+          "footage_queries": [
+            "burlap sack texture",
+            "old weathered bones",
+            "worn leather bag"
+          ]
+        },
+        {
+          "narration": "He is traditionally described as a towering, gaunt man who strikes terror into any traveler said to cross his path under the moonless sky.",
+          "footage_query": "tall silhouette shadow",
+          "footage_queries": [
+            "tall silhouette shadow",
+            "dark grassy field",
+            "night time landscape"
+          ]
+        },
+        {
+          "narration": "Local stories claim that if you hear his whistling, you must remain silent, for the spirit is said to be drawn to the sound of human voices and the scent of fear.",
+          "footage_query": "flickering lantern light",
+          "footage_queries": [
+            "flickering lantern light",
+            "dark empty path",
+            "menacing night sky"
+          ]
+        },
+        {
+          "narration": "He is said to never truly rest, forever searching for those who stray too far from the safety of home. Do you fear the sound of a whistle?",
+          "footage_query": "silhouette at night",
+          "footage_queries": [
+            "silhouette at night",
+            "winding dirt road",
+            "dark horizon line"
+          ]
+        }
+      ],
+      "description": "A spectral wanderer stalks the plains of South America. His whistle carries a deadly secret for those who listen too closely.",
       "fiction": false
     }
   ],
