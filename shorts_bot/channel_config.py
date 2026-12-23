@@ -32,6 +32,8 @@ BASE_HASHTAGS = ["#shorts", "#legends", "#folklore", "#scarystories", "#unexplai
 
 # ---------------------------------------------------------------- content series
 # weight = how often the series is chosen relative to the others.
+# Tuned on the first 4 weeks of channel data (Dec 2026): concrete creature encounters
+# (cryptids, Appalachian monsters) produced most hits; explanations of superstitions the fewest views.
 # fiction = True means the story is an original invented tale (no fact-check pass).
 SERIES = [
     {
@@ -51,7 +53,7 @@ SERIES = [
     {
         "key": "cryptids",
         "label": "CRYPTID FILES",
-        "weight": 2,
+        "weight": 4,
         "fiction": False,
         "brief": "Cryptids and strange creature sightings from anywhere in the world, as told in local accounts.",
         "hashtags": ["#cryptids", "#cryptid"],
@@ -59,7 +61,7 @@ SERIES = [
     {
         "key": "haunted_places",
         "label": "HAUNTED PLACES",
-        "weight": 2,
+        "weight": 1.5,
         "fiction": False,
         "brief": "Real places around the world (houses, lighthouses, roads, forests, ships, hotels) with famous ghost legends.",
         "hashtags": ["#haunted", "#ghoststories"],
@@ -67,7 +69,7 @@ SERIES = [
     {
         "key": "unexplained_history",
         "label": "UNEXPLAINED HISTORY",
-        "weight": 2,
+        "weight": 1.5,
         "fiction": False,
         "brief": (
             "Historical mysteries and strange events that happened at least 50 years ago and were never "
@@ -79,15 +81,15 @@ SERIES = [
     {
         "key": "world_folklore",
         "label": "FOLKLORE OF THE WORLD",
-        "weight": 2,
+        "weight": 1.5,
         "fiction": False,
-        "brief": "Spooky legends, spirits and folk creatures from countries and cultures around the world.",
+        "brief": "Spooky legends from countries and cultures around the world - prefer concrete creatures and eyewitness-style encounters over abstract customs.",
         "hashtags": ["#mythology", "#worldfolklore"],
     },
     {
         "key": "old_superstitions",
         "label": "OLD SUPERSTITIONS",
-        "weight": 1,
+        "weight": 0.5,
         "fiction": False,
         "brief": "Old superstitions, folk customs and warnings, and the eerie stories people told about why they exist.",
         "hashtags": ["#superstition", "#oldwivestales"],

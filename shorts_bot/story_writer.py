@@ -70,7 +70,7 @@ The footage MUST fit the story's setting: same kind of landscape and country, sa
 river or an Asian temple). Avoid objects that clearly belong to another culture or era.
 {feedback}
 Return JSON exactly like:
-{{"title": "curiosity-driven but honest title, max 60 characters, no hashtags, no emojis, no clickbait lies",
+{{"title": "max 55 characters, no hashtags, no emojis, no clickbait lies. Name the concrete creature, entity or phenomenon AND the real place (e.g. 'The Winged Beast of the Maryland Hills', 'The Glowing Visitor of Van Meter'); use the well-known name if the legend has one, so people can find it in search. Avoid filler words like Terrifying, Mystery, Secret, Folklore of",
  "scenes": [{{"narration": "...", "footage_queries": ["specific", "medium", "general"]}}],
  "description": "2 short sentences for the YouTube description",
  "tags": ["8 to 12 lowercase tags"]}}"""
