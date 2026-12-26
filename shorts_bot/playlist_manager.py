@@ -10,6 +10,7 @@ from . import channel_config as cfg
 
 PLAYLIST_FILE = Path(__file__).resolve().parent.parent / "data" / "playlists.json"
 COMPILATION_KEY = "weekly_compilations"
+DEEP_DIVE_KEY = "legend_deep_dives"
 
 
 def _load():
@@ -27,6 +28,9 @@ def _title_and_description(key):
     if key == COMPILATION_KEY:
         return (f"Legends to Fall Asleep To | {cfg.CHANNEL_NAME}",
                 "Every week the best short legends of the channel, collected into one long, calm storytelling session.")
+    if key == DEEP_DIVE_KEY:
+        return (f"The Full Story | {cfg.CHANNEL_NAME}",
+                "One legend per week, told in full: the encounters, the origins and the possible explanations.")
     series = next(s for s in cfg.SERIES if s["key"] == key)
     pretty = series["label"].title()
     return (f"{pretty} | {cfg.CHANNEL_NAME}",

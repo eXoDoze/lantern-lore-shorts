@@ -17,6 +17,7 @@ PROFILES = {
         "caption": "Style: Caption,Anton,104,&H00FFFFFF,&H00FFFFFF,&H00000000,&H96000000,0,0,0,0,100,100,1,0,1,7,3,2,60,60,620,1",
         "label": "Style: Label,Anton,58,&H0033B8FF,&H0033B8FF,&H00000000,&H64000000,0,0,0,0,100,100,6,0,1,4,0,8,60,60,150,1",
         "brand": "Style: Brand,Anton,40,&H00D0D0D0,&H00D0D0D0,&H00000000,&H64000000,0,0,0,0,100,100,3,0,1,3,0,2,60,60,120,1",
+        "cta": "Style: CTA,Anton,54,&H0033B8FF,&H0033B8FF,&H00000000,&HA0000000,0,0,0,0,100,100,3,0,3,12,0,8,80,80,330,1",
         "hook": "Style: Hook,Anton,96,&H00FFFFFF,&H00FFFFFF,&H00000000,&HA0000000,0,0,0,0,100,100,1,0,3,18,0,8,80,80,330,1",
         "max_chars": 16, "max_words": 3, "first_fade": 0.0,
     },
@@ -26,6 +27,7 @@ PROFILES = {
         "label": "Style: Label,Anton,40,&H0033B8FF,&H0033B8FF,&H00000000,&H64000000,0,0,0,0,100,100,5,0,1,3,0,7,70,70,50,1",
         "brand": "Style: Brand,Anton,32,&H00D0D0D0,&H00D0D0D0,&H00000000,&H64000000,0,0,0,0,100,100,3,0,1,2,0,9,70,70,50,1",
         "hook": "",
+        "cta": "",
         "max_chars": 30, "max_words": 6, "first_fade": 0.5,
     },
 }
@@ -97,6 +99,7 @@ Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour,
 {p['label']}
 {p['brand']}
 {p['hook']}
+{p['cta']}
 
 [Events]
 Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
@@ -110,6 +113,9 @@ Format: Layer, Start, End, Style, Name, MarginL, MarginR, MarginV, Effect, Text
         import textwrap
         wrapped = "\\N".join(textwrap.wrap(_clean(hook_title).upper(), width=18)[:3])
         lines.append(f"Dialogue: 2,{_ass_time(0)},{_ass_time(2.4)},Hook,,0,0,0,,{{\\fad(0,350)}}{wrapped}")
+    if p["cta"] and duration > 8:
+        # small follow reminder at the very end (subscriber conversion was very low)
+        lines.append(f"Dialogue: 2,{_ass_time(duration - 2.6)},{_ass_time(duration)},CTA,,0,0,0,,{{\\fad(250,0)}}FOLLOW FOR A NEW LEGEND EVERY NIGHT")
     chunks = caption_chunks(timeline, p["max_chars"], p["max_words"])
     for i, c in enumerate(chunks):
         end = chunks[i + 1]["start"] if i + 1 < len(chunks) and chunks[i + 1]["start"] - c["end"] < 0.35 else c["end"]

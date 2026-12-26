@@ -18,6 +18,7 @@ Erstellt bis zu 3× täglich einen englischen Grusel- oder Legenden-Short (45–
 - **Playlists pro Serie:** Jeder Short landet automatisch in der Playlist seiner Serie.
 - **Selbstoptimierung:** Vor jedem Short lädt der Bot die Aufrufe, Likes und Kommentare der letzten 60 Tage. Serien, die gut laufen, kommen häufiger (bis 2×), schwache seltener (bis 0,5×). Die besten Titel bekommt Gemini als Stilvorbild.
 - **Wochen-Kompilation:** Jeden Sonntag erzählt der Bot die besten 6–12 Shorts der letzten Wochen als 16:9-Langvideo (ca. 8–12 Minuten) neu, mit Kapiteln, Thumbnail und eigener Playlist („Legends to Fall Asleep To“). Lange Videos sammeln die Wiedergabestunden, die YouTube für die Monetarisierung verlangt.
+- **Legende der Woche:** Jeden Mittwoch erzählt der Bot die Legende mit dem erfolgreichsten Short ausführlich (16:9, ca. 5–10 Minuten). Fakten kommen nur aus Wikipedia-Artikeln und werden Kapitel für Kapitel geprüft. Ohne genug Quellenmaterial nimmt er die nächste Legende. Der Link zum Short steht in der Beschreibung; im Short muss das Feld „Ähnliches Video“ von Hand gesetzt werden, weil die YouTube-Schnittstelle das nicht kann.
 
 Playlists und Statistik brauchen die Berechtigung `https://www.googleapis.com/auth/youtube`. Fehlt sie, lädt der Bot trotzdem hoch und überspringt nur diese Extras (gelbe Warnung im Lauf). Eigene Thumbnails setzt YouTube nur bei telefonisch verifizierten Kanälen (youtube.com/verify).
 
@@ -36,6 +37,7 @@ Unter GitHub → Repo → **Settings → Secrets and variables → Actions → T
 Workflows:
 - **„Lantern Lore - Short erstellen und hochladen“**: 3× täglich
 - **„Lantern Lore - Wochen-Kompilation erstellen und hochladen“**: sonntags 17:37 Uhr (deutsche Zeit)
+- **„Lantern Lore - Legende der Woche erstellen und hochladen“**: mittwochs 16:53 Uhr (deutsche Zeit)
 
 ## Wartung
 Der Bot ist darauf ausgelegt, ohne dich zu laufen. Wenn ein Lauf scheitert, schickt GitHub dir automatisch eine E-Mail. Häufige Gründe:
