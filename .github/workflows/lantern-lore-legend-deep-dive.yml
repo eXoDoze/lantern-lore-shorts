@@ -10,6 +10,10 @@ on:
         description: "Auf YouTube hochladen? (false = nur Testvideo als Download)"
         type: boolean
         default: false
+      script_only:
+        description: "Nur den Text schreiben und ins Protokoll ausgeben (kein Video)"
+        type: boolean
+        default: false
 
 permissions:
   contents: write
@@ -68,7 +72,9 @@ jobs:
           KOKORO_MODEL_DIR: models/kokoro
           PYTHONUNBUFFERED: "1"
         run: |
-          if [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.upload }}" = "true" ]; then
+          if [ "${{ github.event.inputs.script_only }}" = "true" ]; then
+            python -m shorts_bot.legend_deep_dive --script-only
+          elif [ "${{ github.event_name }}" = "schedule" ] || [ "${{ github.event.inputs.upload }}" = "true" ]; then
             python -m shorts_bot.legend_deep_dive
           else
             python -m shorts_bot.legend_deep_dive --no-upload

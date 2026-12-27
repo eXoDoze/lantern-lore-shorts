@@ -104,7 +104,7 @@ def _extract_json(text):
         return json.loads(text[start:end + 1])
 
 
-def generate_json(prompt, system=None, temperature=0.9):
+def generate_json(prompt, system=None, temperature=0.9, timeout=45):
     """Send a prompt and return the parsed JSON answer. Tries several models."""
     body = {
         "contents": [{"role": "user", "parts": [{"text": prompt}]}],
@@ -138,7 +138,7 @@ def generate_json(prompt, system=None, temperature=0.9):
                     f"{API_ROOT}/models/{model}:generateContent",
                     params={"key": _api_key()},
                     json=body,
-                    timeout=(10, 45),
+                    timeout=(10, timeout),
                 )
                 if resp.status_code == 429:
                     # free-tier quota of this model used up -> do not wait, use the next model
@@ -177,7 +177,7 @@ def generate_json(prompt, system=None, temperature=0.9):
                 continue
             except requests.Timeout:
                 last_error = f"{model}: too slow"
-                print(f"[llm] {model}: no answer within 45s, switching model")
+                print(f"[llm] {model}: no answer within {timeout}s, switching model")
                 _exhausted.add(model)
                 break
             except requests.RequestException as exc:

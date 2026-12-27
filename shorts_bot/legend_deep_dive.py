@@ -14,6 +14,7 @@ import os
 import re
 import shutil
 import sys
+import time
 import traceback
 from datetime import datetime, timedelta, timezone
 from pathlib import Path
@@ -22,7 +23,7 @@ import requests
 
 from . import channel_config as cfg
 from .channel_stats import _score, refresh_statistics
-from .llm_gemini_client import generate_json
+from .llm_gemini_client import generate_json as _generate_json
 from .playlist_manager import DEEP_DIVE_KEY, add_video as add_to_playlist
 from .story_writer import _normalize, word_count
 from .topic_planner import load_history, save_history
@@ -37,6 +38,7 @@ LOOKBACK_DAYS = 90
 MAX_CANDIDATES = 8          # legends tried per run until one has a solid source
 MIN_SOURCE_WORDS = 500
 MAX_SOURCE_CHARS = 24000
+PAUSE_BETWEEN_REQUESTS = 6  # seconds
 MIN_TOTAL_WORDS = 600       # about 4.5 minutes
 MAX_TOTAL_WORDS = 1300      # about 9.5 minutes
 DROP_SECTIONS = ("see also", "references", "notes", "external links", "further reading", "bibliography",
@@ -49,6 +51,12 @@ no gore, suspense over shock. Spell out numbers as words. Never use emojis or he
 Facts: use ONLY facts from the source text. Never invent names, dates, numbers, quotes or witnesses.
 Present supernatural claims as legend or as what people reported, never as proven fact.
 Retell in your own words - never copy sentences from the source."""
+
+
+def generate_json(prompt, **kwargs):
+    """Long texts need more time, and the free tier allows only a few requests per minute."""
+    time.sleep(PAUSE_BETWEEN_REQUESTS)
+    return _generate_json(prompt, timeout=90, **kwargs)
 
 
 # ------------------------------------------------------------------ choosing the legend
@@ -205,8 +213,9 @@ def _verify(story, source, scenes):
     prompt = f"""You are a strict fact-checker for a video about: {story['subject']}.
 Compare every narration line with the source text. A name, date, number, place, quote, witness or event
 that is not in the source must be removed or replaced by what the source says. A supernatural claim told as
-proven fact must become a report or legend. Atmosphere (weather, darkness, silence) may stay if it claims no
-fact about the case. Keep all other wording, the number of lines and their order.
+proven fact must become a report or legend. Correct ONLY such factual errors. Leave mood, imagery, adjectives,
+feelings and rhetorical lines exactly as they are - they are wanted and are not errors. Do not shorten the text.
+Keep the number of lines and their order.
 
 SOURCE TEXT:
 {source['text']}
@@ -240,6 +249,10 @@ def write_video_script(story, source):
         raise RuntimeError(f"Only {words} words - the source does not carry a long video")
     plan["title"] = re.sub(r"[#<>]", "", str(plan["title"])).strip()[:95]
     print(f"[deepdive] Script ready: '{plan['title']}' ({words} words, {len(plan['chapters'])} chapters)")
+    for chapter in plan["chapters"]:
+        print(f"[script] ## {chapter['title']}")
+        for scene in chapter["scenes"]:
+            print(f"[script] {scene['narration']}")
     return plan
 
 
@@ -339,13 +352,16 @@ def build(history, upload_enabled):
 def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--no-upload", action="store_true")
+    parser.add_argument("--script-only", action="store_true", help="only write and log the script, no video")
     args = parser.parse_args()
     if os.environ.get("LL_PAUSED", "").strip().lower() in ("1", "true", "yes", "ja"):
         print("[deepdive] Bot is paused (repository variable LL_PAUSED).")
         return 0
     history = load_history()
-    if not args.no_upload:
+    if not (args.no_upload or args.script_only):
         refresh_statistics(history)
+    if args.script_only:
+        return 0 if prepare(history) else 1
     try:
         build(history, not args.no_upload)
     except Exception as exc:  # noqa: BLE001
