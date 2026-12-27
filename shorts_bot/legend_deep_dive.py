@@ -219,7 +219,8 @@ def _verify(story, source, scenes):
     prompt = f"""You are a strict fact-checker for a video about: {story['subject']}.
 Compare every narration line with the source text. A name, date, number, place, quote, witness or event
 that is not in the source must be removed or replaced by what the source says. A supernatural claim told as
-proven fact must become a report or legend. Correct ONLY such factual errors. Leave mood, imagery, adjectives,
+proven fact must become a report or legend. Also check the logic of time: dates must be in a possible order
+("a year earlier" must really be earlier). Correct ONLY such errors. Leave mood, imagery, adjectives,
 feelings and rhetorical lines exactly as they are - they are wanted and are not errors. Do not shorten the text.
 Keep the number of lines and their order.
 

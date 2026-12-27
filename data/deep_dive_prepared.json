@@ -85,300 +85,281 @@
   ]
  },
  "plan": {
-  "title": "The Brown Mountain Lights: A History of Ghostly Sightings",
+  "title": "The Brown Mountain Lights: The Red Glow Seen Every Night",
   "chapters": [
    {
-    "title": "A Flash in the Dark",
-    "facts": [
-     "On September twenty-fourth, nineteen thirteen, the Charlotte Daily Observer reported mysterious red lights appearing just above the horizon.",
-     "An old resident named Anderson Loven described these lights as appearing punctually at seven-thirty PM and again at ten PM every night.",
-     "These sights were reported near the Loven Hotel in the Linville Gorge area of North Carolina."
-    ],
+    "title": "A Light at Seven-Thirty",
+    "facts": [],
     "scenes": [
      {
-      "narration": "A sharp, red glow suddenly tears through the dark, silent mountain sky. It hovers just above the horizon, defiant and strange. People watch from the shadows, unsure of what they see.",
+      "narration": "Every night at seven-thirty, a red light rose over the ridge. At ten o'clock, it came back. That was the story North Carolina read in the Charlotte Daily Observer in September of nineteen thirteen.",
       "footage_queries": [
-       "red glowing light",
-       "dark mountain ridge",
-       "night sky landscape"
-      ],
-      "footage_query": "red glowing light"
-     },
-     {
-      "narration": "On September twenty-fourth, nineteen thirteen, the Charlotte Daily Observer brought this mystery to the public. The newspaper reported sightings of mysterious red lights appearing repeatedly above the distant, jagged horizon line.",
-      "footage_queries": [
-       "vintage newspaper clipping",
-       "old ink printing",
-       "historical document texture"
-      ],
-      "footage_query": "vintage newspaper clipping"
-     },
-     {
-      "narration": "Near the Loven Hotel in the Linville Gorge, the air felt heavy with questions. An old resident named Anderson Loven claimed these lights appeared punctually every single night.",
-      "footage_queries": [
-       "old wooden hotel",
-       "mountain gorge view",
-       "rural forest landscape"
-      ],
-      "footage_query": "old wooden hotel"
-     },
-     {
-      "narration": "Loven watched the horizon carefully. He noted the lights appeared punctually at seven-thirty in the evening. They vanished, only to return again at ten o'clock, night after persistent night.",
-      "footage_queries": [
-       "antique pocket watch",
-       "clock face ticking",
-       "dark forest horizon"
-      ],
-      "footage_query": "antique pocket watch"
-     },
-     {
-      "narration": "Witnesses stood on the dark ground, eyes fixed on the empty space where the glow emerged. If these are not stars or passing fires, what is the origin of this reported light?",
-      "footage_queries": [
-       "distant flickering light",
-       "mountain silhouette night",
-       "starry night sky"
-      ],
-      "footage_query": "distant flickering light"
-     }
-    ]
-   },
-   {
-    "title": "The Dawn of Electrification",
-    "facts": [
-     "The earliest published mentions of the lights began in nineteen twelve, shortly after the nineteen eleven English publication of Jules Verne's novel Master of the World.",
-     "The novel features a mad scientist whose airship construction causes strange lights to appear on the summit of Table Rock.",
-     "Rapid electrification of the Linville Gorge area occurred between the eighteen nineties and the nineteen tens.",
-     "In nineteen zero nine, the Southern Railway upgraded locomotive headlamps to six hundred thousand candlepower systems, creating light outputs exceeding those of some lighthouses."
-    ],
-    "scenes": [
-     {
-      "narration": "The earliest published references to these flickering glows emerged in nineteen ten. This timing aligns closely with the English translation of Jules Verne's novel, Master of the World, released a year earlier in nineteen eleven.",
-      "footage_queries": [
-       "vintage book pages",
-       "old library interior",
-       "early twentieth century"
-      ],
-      "footage_query": "vintage book pages"
-     },
-     {
-      "narration": "Verne's story describes a scientist building an airship within Table Rock. In the narrative, this construction project causes strange, glowing lights to appear upon the summit of the mountain, mirroring the public fascination with the nearby ridge.",
-      "footage_queries": [
-       "mountain peak silhouette",
-       "rocky mountain summit",
-       "dramatic mountain landscape"
-      ],
-      "footage_query": "mountain peak silhouette"
-     },
-     {
-      "narration": "During the period from the eighteen nineties through the nineteen tens, the Linville Gorge area underwent rapid electrification. This transformation brought new, artificial brightness to a region that was previously defined by deep, natural darkness.",
-      "footage_queries": [
-       "vintage power lines",
-       "old electric wires",
-       "rural landscape dusk"
-      ],
-      "footage_query": "vintage power lines"
-     },
-     {
-      "narration": "In nineteen zero nine, the Southern Railway began upgrading its locomotive headlamps. These new systems produced six hundred thousand candlepower, a light output that surpassed the strength of many lighthouses operating during that era.",
-      "footage_queries": [
-       "vintage steam locomotive",
-       "train headlight beam",
-       "old railway tracks"
-      ],
-      "footage_query": "vintage steam locomotive"
-     }
-    ]
-   },
-   {
-    "title": "Scientific Investigations",
-    "facts": [
-     "In nineteen thirteen, the United States Geological Survey sent D.B. Sterrett to investigate, who concluded the lights were the headlights of westbound Southern Railway trains.",
-     "In nineteen twenty-two, George R. Mansfield used an alidade telescope and maps to observe the area near the former home of C.E. Gregory.",
-     "Mansfield determined that the lights were stationary train headlights, car headlights, and brush fires.",
-     "Joseph Loven, a primary local commentator on the lights, ceased his public commentary on the phenomenon following the nineteen twenty-two report."
-    ],
-    "scenes": [
-     {
-      "narration": "In nineteen thirteen, the United States Geological Survey sent D.B. Sterrett to investigate the mysterious glowing reports. He concluded that the lights were simply the headlights of westbound Southern Railway trains traveling through the dark.",
-      "footage_queries": [
-       "steam train tracks",
-       "vintage train locomotive",
-       "mountain landscape view"
-      ],
-      "footage_query": "steam train tracks"
-     },
-     {
-      "narration": "By nineteen twenty-two, officials returned to the area. George R. Mansfield used an alidade telescope and detailed maps to observe the landscape near the former home of C.E. Gregory to find the truth.",
-      "footage_queries": [
-       "brass surveyor telescope",
-       "old paper map",
-       "mountain ridge silhouette"
-      ],
-      "footage_query": "brass surveyor telescope"
-     },
-     {
-      "narration": "Mansfield determined that the lights were distant car and train headlights, and brush fires. His findings offered a grounded explanation for the strange glows that had captivated so many local residents.",
-      "footage_queries": [
-       "distant car headlights",
-       "brush fire flames",
-       "night rural landscape"
-      ],
-      "footage_query": "distant car headlights"
-     },
-     {
-      "narration": "Joseph Loven had been a primary commentator on the phenomenon for years. Following the release of the nineteen twenty-two report, he ceased his public commentary on the lights for the rest of his life.",
-      "footage_queries": [
-       "old wooden hotel",
-       "empty rural porch",
-       "mountain evening sky"
-      ],
-      "footage_query": "old wooden hotel"
-     }
-    ]
-   },
-   {
-    "title": "Wiseman's Distant Glint",
-    "facts": [
-     "Scotty Wiseman popularized the legend in his nineteen sixty-one song, The Legend of the Brown Mountain Lights.",
-     "Family tradition holds that Josiah Lafayette Fate Wiseman first saw a flash of light while camping at Wiseman's View around eighteen fifty-four.",
-     "The description of a consistent, nightly light at a specific location matches the schedule of trains that began running between Morganton and Salisbury in eighteen fifty-eight."
-    ],
-    "scenes": [
-     {
-      "narration": "Scotty Wiseman brought the legend into the public imagination through his nineteen sixty-one song titled The Legend of the Brown Mountain Lights. His music helped make them the most popular ghost story in North Carolina.",
-      "footage_queries": [
-       "vintage record player",
-       "old mountain cabin",
-       "misty ridge landscape"
-      ],
-      "footage_query": "vintage record player"
-     },
-     {
-      "narration": "Family records tell of Josiah Lafayette Fate Wiseman, who first noticed a flash of light while camping at Wiseman's View. According to a tradition not published until nineteen seventy-one, he claimed to see this happen around the year eighteen fifty-four.",
-      "footage_queries": [
-       "antique camping gear",
-       "mountain overlook vista",
-       "forest at night"
-      ],
-      "footage_query": "antique camping gear"
-     },
-     {
-      "narration": "The tradition describes a consistent light appearing at the same location every night. This schedule matches the movement of trains that began running between Morganton and Salisbury in eighteen fifty-eight, which are known for following consistent and regular schedules.",
-      "footage_queries": [
-       "steam train tracks",
-       "night train headlight",
-       "railway mountain pass"
-      ],
-      "footage_query": "steam train tracks"
-     }
-    ]
-   },
-   {
-    "title": "Evolution of the Legend",
-    "facts": [
-     "In nineteen thirty-eight, the Asheville Citizen published a claim linking the lights to Native American culture, though historians consider this a myth invented by white settlers.",
-     "A ghost story involving a woman and baby murdered in the Jonas Ridge community was linked to the lights in nineteen thirty-six.",
-     "In nineteen sixty-five, Ralph Lael self-published a book claiming he traveled to Venus with aliens he encountered on Brown Mountain.",
-     "Modern ghost hunting culture has shifted the focus from distant lights to stories of glowing, floating spheres."
-    ],
-    "scenes": [
-     {
-      "narration": "As the early twentieth century sightings were addressed, storytellers began crafting pre-electrification histories to keep the mystery alive. In nineteen thirty-eight, the Asheville Citizen published a claim linking the lights to Native American culture. Historians regard this as a myth invented by white people to provide the phenomenon with a deeper, imagined past.",
-      "footage_queries": [
-       "mountain ridge silhouette",
-       "misty forest landscape",
-       "dusk mountain scenery"
-      ],
-      "footage_query": "mountain ridge silhouette"
-     },
-     {
-      "narration": "Other accounts shifted toward local tragedy. By nineteen thirty-six, a ghost story involving a woman and her baby who were murdered in the Jonas Ridge community became tied to the lights. These tales transformed the mountain into a backdrop for spectral occurrences that had no clear historical connection to the original reports.",
-      "footage_queries": [
-       "lonely mountain road",
-       "forest at twilight",
-       "shadowy woodland landscape"
-      ],
-      "footage_query": "lonely mountain road"
-     },
-     {
-      "narration": "Mid-century folklore expanded to include extraterrestrial themes. In nineteen sixty-five, Ralph Lael self-published a book claiming he had encountered aliens on the mountain. He claimed that these beings took him on a journey to the planet Venus, further distancing the legend from its grounded, technical origins.",
-      "footage_queries": [
-       "starry night sky",
-       "mountain peak horizon",
-       "dark wilderness night"
-      ],
-      "footage_query": "starry night sky"
-     },
-     {
-      "narration": "Modern ghost hunting culture has since redefined the experience. The focus has moved away from the distant, steady lights observed in the early nineteen hundreds. Current stories emphasize close encounters with glowing, floating spheres that move through the air.",
-      "footage_queries": [
-       "glowing light orb",
-       "floating light mystery",
-       "dark night nature"
-      ],
-      "footage_query": "glowing light orb"
-     }
-    ]
-   },
-   {
-    "title": "The Modern Search",
-    "facts": [
-     "Appalachian State University installed low light cameras overlooking Linville Gorge, which recorded over six thousand hours of data by twenty-fourteen without finding unexplained lights.",
-     "Public viewing locations exist at mile posts three hundred ten and three hundred one on the Blue Ridge Parkway, and along North Carolina Highway one eighty-one.",
-     "The legend has been featured in various media including The X-Files, the film Alien Abduction, and the book Speaking in Bones.",
-     "The Brown Mountain Lights Festival was established in twenty-twenty-two to celebrate the local folklore."
-    ],
-    "scenes": [
-     {
-      "narration": "Modern researchers continue to monitor the Linville Gorge. Appalachian State University installed low light cameras overlooking the area. By twenty-fourteen, they collected six thousand three hundred hours of data without finding any unexplained light.",
-      "footage_queries": [
+       "red light night sky",
        "mountain ridge night",
-       "remote security camera",
-       "dark forest landscape"
+       "night sky stars"
       ],
-      "footage_query": "mountain ridge night"
+      "footage_query": "red light night sky"
      },
      {
-      "narration": "Those who seek the phenomenon often gather at designated spots. Public viewing locations exist at mile posts three hundred ten and three hundred one on the Blue Ridge Parkway, and along North Carolina Highway one eighty-one.",
+      "narration": "The witness was a man named Anderson Loven, described as old and reliable. He ran a hotel near the Linville Gorge, and from there he could look out toward a long, low ridge called Brown Mountain.",
       "footage_queries": [
-       "winding mountain road",
-       "scenic overlook sign",
+       "old wooden house mountains",
+       "mountain gorge fog",
        "blue ridge mountains"
       ],
-      "footage_query": "winding mountain road"
+      "footage_query": "old wooden house mountains"
      },
      {
-      "narration": "The legend has seeped into wide media, appearing in the show The X-Files and the film Alien Abduction. It also features in the book Speaking in Bones, keeping the folklore present in popular imagination.",
+      "narration": "Brown Mountain is nothing special to look at. It is a mile and a half long, covered in forest, and lower than its neighbors. But people began travelling here just to stand in the dark and wait.",
       "footage_queries": [
-       "vintage television screen",
-       "book on table",
-       "dark night horizon"
+       "forest ridge aerial",
+       "misty forest mountains",
+       "dark forest"
       ],
-      "footage_query": "vintage television screen"
+      "footage_query": "forest ridge aerial"
      },
      {
-      "narration": "In twenty-twenty-two, the Brown Mountain Lights Festival began in Morganton. This annual gathering celebrates the local stories, ensuring that the mystery of the so-called ghost lights remains a part of the community identity even after so many years.",
+      "narration": "The government would send two investigators. A flood would seem to prove them wrong. And one family would tell of a light seen here more than half a century earlier. So what was burning above Brown Mountain?",
       "footage_queries": [
-       "small town festival",
-       "night lights glow",
-       "outdoor night event"
+       "storm clouds mountains",
+       "river flood water",
+       "lantern in the dark"
       ],
-      "footage_query": "small town festival"
+      "footage_query": "storm clouds mountains"
+     }
+    ]
+   },
+   {
+    "title": "The Man Who Wasn't Interested",
+    "facts": [],
+    "scenes": [
+     {
+      "narration": "Travel writers had been collecting ghost stories from these mountains for years. Before nineteen hundred, not one of them mentions a strange light. For a place that would become famous for it, that silence is odd.",
+      "footage_queries": [
+       "old books library",
+       "vintage book pages",
+       "candle on table"
+      ],
+      "footage_query": "old books library"
      },
      {
-      "narration": "The ridge remains quiet and dark under the watchful gaze of the curious. Perhaps the true light is merely the reflection of our own desire to find something magical in the deep woods. Do you still believe?",
+      "narration": "Joseph Loven, who lived beside the hotel, later said he had noticed the lights in eighteen ninety-seven. He took no interest in them. And as far as he knew, nobody else was talking about them either.",
       "footage_queries": [
-       "misty mountain peak",
-       "fading sunset sky",
-       "deep dark forest"
+       "old cabin at night",
+       "window light night",
+       "night forest"
       ],
-      "footage_query": "misty mountain peak"
+      "footage_query": "old cabin at night"
+     },
+     {
+      "narration": "Around nineteen ten, that changed. A neighbor, C. E. Gregory, started telling people to look. Soon the lights were in print, and the hotel had guests who came for one reason only.",
+      "footage_queries": [
+       "old newspaper",
+       "vintage typewriter",
+       "old printing press"
+      ],
+      "footage_query": "old newspaper"
+     },
+     {
+      "narration": "There was a strange coincidence, too. In nineteen eleven, a Jules Verne novel appeared in English. In it, a mad scientist builds an airship inside Table Rock, a real mountain near here, and eerie lights glow on its summit.",
+      "footage_queries": [
+       "rocky mountain summit",
+       "vintage book open",
+       "mountain peak clouds"
+      ],
+      "footage_query": "rocky mountain summit"
+     },
+     {
+      "narration": "In the novel, people demand that the government investigate. In North Carolina, locals now asked their congressmen for exactly the same thing. And the government said yes.",
+      "footage_queries": [
+       "old government building",
+       "old letters desk",
+       "american flag vintage"
+      ],
+      "footage_query": "old government building"
+     }
+    ]
+   },
+   {
+    "title": "The First Investigator",
+    "facts": [],
+    "scenes": [
+     {
+      "narration": "In nineteen thirteen, the United States Geological Survey sent a man named D. B. Sterrett. He worked out what could be seen from Loven's Hotel at night, and then did something simple. He asked for the train schedule.",
+      "footage_queries": [
+       "steam train night",
+       "railway tracks mountains",
+       "old pocket watch"
+      ],
+      "footage_query": "steam train night"
+     },
+     {
+      "narration": "Four years earlier, the Southern Railway had begun fitting its locomotives with new headlamps of six hundred thousand candlepower. That was brighter than some lighthouses of the time. And from the hotel, they were visible.",
+      "footage_queries": [
+       "train headlight night",
+       "lighthouse beam night",
+       "steam locomotive"
+      ],
+      "footage_query": "train headlight night"
+     },
+     {
+      "narration": "For Sterrett, the timetable settled it. The light that came punctually every evening was a westbound train. Case closed. Until July of nineteen sixteen, when the rain came.",
+      "footage_queries": [
+       "train tracks night",
+       "heavy rain",
+       "rain storm mountains"
+      ],
+      "footage_query": "train tracks night"
+     },
+     {
+      "narration": "A flood stopped the trains around Brown Mountain for weeks. No locomotives, no headlamps. If Sterrett was right, the ridge should have gone dark. But that September, Anderson Loven told a newspaper the light was still there, every single night.",
+      "footage_queries": [
+       "flooded river",
+       "storm river water",
+       "dark mountains dusk"
+      ],
+      "footage_query": "flooded river"
+     }
+    ]
+   },
+   {
+    "title": "The Telescope",
+    "facts": [],
+    "scenes": [
+     {
+      "narration": "So in nineteen twenty-two, the Survey sent a second man. George Mansfield brought a map and a telescope that could measure the exact direction of a light. He set it up near the hotel, and the Loven family sat down beside him.",
+      "footage_queries": [
+       "antique telescope",
+       "old map compass",
+       "telescope night"
+      ],
+      "footage_query": "antique telescope"
+     },
+     {
+      "narration": "Then one light seemed to move. It flared up, brighter than the rest. Joseph Loven said that this was it, a true Brown Mountain light. Mansfield put the telescope on it and took its bearing, again and again, all evening.",
+      "footage_queries": [
+       "single light darkness",
+       "distant light night",
+       "light in fog"
+      ],
+      "footage_query": "single light darkness"
+     },
+     {
+      "narration": "It never moved. Not once. The drifting and the flaring had only been in the eyes of the people watching. Another group of lights, drawn on the map, landed on a curve of the railway, at the minute a train was due.",
+      "footage_queries": [
+       "railway curve",
+       "old map",
+       "train light night"
+      ],
+      "footage_query": "railway curve"
+     },
+     {
+      "narration": "Trains, car headlights and brush fires. That was Mansfield's answer, and it left room for the flood: with the trains gone, there were still cars and fires. Joseph Loven had talked to newspapers for years. After that report, he seems to have gone quiet for the rest of his life.",
+      "footage_queries": [
+       "vintage car headlights",
+       "brush fire night",
+       "empty road night"
+      ],
+      "footage_query": "vintage car headlights"
+     }
+    ]
+   },
+   {
+    "title": "The Boy at Wiseman's View",
+    "facts": [],
+    "scenes": [
+     {
+      "narration": "But one story does not fit so easily. The Wiseman family told of a boy called Fate, who camped with his father at a lookout above the gorge. Out on the horizon, he saw a flash.",
+      "footage_queries": [
+       "campfire night mountains",
+       "tent camp night",
+       "mountain lookout dusk"
+      ],
+      "footage_query": "campfire night mountains"
+     },
+     {
+      "narration": "The next night it came again. Same place, and at nearly the same time. He would return for it, staring into the dark until it appeared. The family placed this around eighteen fifty-four, long before electric headlamps.",
+      "footage_queries": [
+       "night horizon",
+       "dark valley night",
+       "starry sky mountains"
+      ],
+      "footage_query": "night horizon"
+     },
+     {
+      "narration": "Here is the problem. The date was only printed in nineteen seventy-one. Fate had told it at seventy-nine, to a thirteen-year-old relative, who repeated it fifty years later. The first night train out of Morganton ran in eighteen fifty-eight.",
+      "footage_queries": [
+       "old family photos box",
+       "old clock",
+       "steam train"
+      ],
+      "footage_query": "old family photos box"
+     },
+     {
+      "narration": "Four years are easily lost in a memory that old. That boy who listened was Scotty Wiseman. In nineteen sixty-one, he turned the lights into a song, and it made them the most popular ghost story in North Carolina.",
+      "footage_queries": [
+       "acoustic guitar",
+       "vintage record player",
+       "old radio"
+      ],
+      "footage_query": "acoustic guitar"
+     }
+    ]
+   },
+   {
+    "title": "What People Needed to See",
+    "facts": [],
+    "scenes": [
+     {
+      "narration": "With the lights explained, the stories only grew. In nineteen thirty-six, they were tied to a woman and her baby, said to have been murdered at Jonas Ridge. In nineteen thirty-eight, a newspaper called them a Native American legend. It named no source, and experts say it was invented.",
+      "footage_queries": [
+       "abandoned cabin",
+       "foggy forest path",
+       "old cemetery fog"
+      ],
+      "footage_query": "abandoned cabin"
+     },
+     {
+      "narration": "In nineteen sixty-five, a rock shop owner named Ralph Lael went further. He published a book claiming he had met aliens on the mountain, and that they had taken him to their home planet, Venus.",
+      "footage_queries": [
+       "rock crystals",
+       "night sky milky way",
+       "planet space"
+      ],
+      "footage_query": "rock crystals"
+     },
+     {
+      "narration": "Today, people report glowing spheres that float right up to them. Yet thousands of loggers worked on this mountain a century ago, and the early reports contain nothing like it. The light had always been far away.",
+      "footage_queries": [
+       "glowing orb forest",
+       "fog light forest",
+       "logging forest vintage"
+      ],
+      "footage_query": "glowing orb forest"
+     },
+     {
+      "narration": "Appalachian State University pointed two cameras at the ridge. By twenty fourteen, they had recorded six thousand three hundred hours of darkness. There was not one light the researchers could not explain.",
+      "footage_queries": [
+       "security camera night",
+       "mountain ridge night",
+       "dark sky timelapse"
+      ],
+      "footage_query": "security camera night"
+     },
+     {
+      "narration": "And still, cars pull over at the Brown Mountain overlook after sunset. The engines stop. The headlights go out. And people wait for something red to rise far across the valley. If you saw it, would you check the train schedule?",
+      "footage_queries": [
+       "car parked night road",
+       "mountain overlook sunset",
+       "red light darkness"
+      ],
+      "footage_query": "car parked night road"
      }
     ]
    }
   ],
-  "description": "Explore the documented history of the Brown Mountain lights in North Carolina. This video examines the transition from train headlights and electrification to the modern folklore surrounding the area. We look at the scientific investigations and the cultural evolution of these mysterious sightings.",
-  "thumbnail_text": "BROWN MOUNTAIN LIGHTS",
+  "description": "Every night at seven-thirty, a red light was said to rise over Brown Mountain, North Carolina. Two government investigators, a flood that stopped the trains, and a boy who may have seen it first: the full story behind one of America's most famous ghost lights.",
+  "thumbnail_text": "EVERY NIGHT AT 7:30",
   "tags": [
    "brown mountain lights",
    "north carolina folklore",
