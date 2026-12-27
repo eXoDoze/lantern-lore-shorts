@@ -10,6 +10,7 @@ Usage:
 """
 
 import argparse
+import json
 import os
 import re
 import shutil
@@ -32,14 +33,15 @@ from .weekly_compilation import _card, _duration, _narrated_segment, _run, _thum
 
 ROOT = Path(__file__).resolve().parent.parent
 OUTPUT_DIR = ROOT / "output"
+PREPARED_FILE = ROOT / "data" / "deep_dive_prepared.json"   # reviewed script, used by the next video run
 WIKI_API = "https://en.wikipedia.org/w/api.php"
 WIKI_HEADERS = {"User-Agent": "LanternLoreBot/1.0 (https://github.com/eXoDoze/lantern-lore-shorts)"}
 LOOKBACK_DAYS = 90
-MAX_CANDIDATES = 8          # legends tried per run until one has a solid source
-MIN_SOURCE_WORDS = 500
+MAX_CANDIDATES = 15         # legends tried per run until one has a solid source
+MIN_SOURCE_WORDS = 900
 MAX_SOURCE_CHARS = 24000
 PAUSE_BETWEEN_REQUESTS = 6  # seconds
-MIN_TOTAL_WORDS = 600       # about 4.5 minutes
+MIN_TOTAL_WORDS = 750       # about 5.5 minutes
 MAX_TOTAL_WORDS = 1300      # about 9.5 minutes
 DROP_SECTIONS = ("see also", "references", "notes", "external links", "further reading", "bibliography",
                  "citations", "sources", "footnotes")
@@ -50,7 +52,10 @@ Style: vivid but plain spoken English that flows when read aloud, mixed sentence
 no gore, suspense over shock. Spell out numbers as words. Never use emojis or headings inside the narration.
 Facts: use ONLY facts from the source text. Never invent names, dates, numbers, quotes or witnesses.
 Present supernatural claims as legend or as what people reported, never as proven fact.
-Retell in your own words - never copy sentences from the source."""
+Retell in your own words - never copy sentences from the source.
+Every scene must tell something concrete: who, what, where, what they saw, heard or did. Banned are empty filler
+lines that would fit any legend, such as "But wait", "the story was far from over", "the whispers continued",
+"some shadows never fade", "little did they know", and rows of adjectives like "terrifying", "ancient", "haunting"."""
 
 
 def generate_json(prompt, **kwargs):
@@ -148,6 +153,7 @@ Total narration: about {total_words} words. Plan 5 to 7 chapters:
 - Chapter 1 is a cold open: the single most unsettling reported moment. No greeting.
 - Then, as far as the source supports it: place and time, origin of the legend, the reports or
   witnesses one by one, how people reacted, proposed explanations, what remains today.
+- Films, games, books and merchandise get at most one sentence in the last chapter.
 - Every fact belongs to exactly one chapter. No chapter without its own facts from the source.
 
 Return JSON:
@@ -170,9 +176,9 @@ def _write_chapter(story, source, plan, index, words, told):
     facts = "\n".join(f"- {f}" for f in chapter["facts"])
     last = index == len(plan["chapters"]) - 1
     role = ("This is the cold open. The first sentence has at most twelve words and drops the listener into the "
-            "strangest moment. End with a line that makes people stay." if index == 0 else
+            "strangest moment. End on a concrete open question of the case." if index == 0 else
             "This is the final chapter. Close with a quiet, chilling line and one short question to the viewer." if last else
-            "Continue naturally from the previous chapter and end with a line that leads on.")
+            "Continue naturally from the previous chapter. End with the last concrete fact, no teaser line.")
     prompt = f"""Write chapter {index + 1} of {len(plan['chapters'])}, "{chapter['title']}", of the video "{plan['title']}".
 Facts for this chapter:
 {facts}
@@ -200,7 +206,7 @@ Return JSON: {{"scenes": [{{"narration": "...", "footage_queries": ["specific", 
         count = sum(word_count(s["narration"]) for s in draft["scenes"])
         if best is None or abs(count - words) < abs(best[0] - words):
             best = (count, draft["scenes"])
-        if count >= words * 0.7:
+        if count >= words * 0.85:
             break
     if best is None:
         raise RuntimeError(f"Chapter {index + 1} could not be written")
@@ -271,9 +277,27 @@ def prepare(history):
     return None
 
 
+def save_prepared(prepared):
+    story, source, plan = prepared
+    PREPARED_FILE.write_text(json.dumps({"story": story, "source": source, "plan": plan}, indent=1, ensure_ascii=False),
+                             encoding="utf-8")
+
+
+def load_prepared(history):
+    """A script written earlier with --script-only, unless that legend already has its video."""
+    try:
+        data = json.loads(PREPARED_FILE.read_text(encoding="utf-8"))
+        if data["story"]["video_id"] in {d.get("short_id") for d in history.get("deep_dives", [])}:
+            return None
+        print(f"[deepdive] Using the prepared script: {data['plan']['title']}")
+        return data["story"], data["source"], data["plan"]
+    except (OSError, ValueError, KeyError):
+        return None
+
+
 # ------------------------------------------------------------------ video
 def build(history, upload_enabled):
-    prepared = prepare(history)
+    prepared = load_prepared(history) or prepare(history)
     if prepared is None:
         print("::warning::No legend with enough source material this week - no deep dive.")
         return None
@@ -334,6 +358,7 @@ def build(history, upload_enabled):
         # remember it right away: a later hiccup must never lead to a second upload of the same legend
         history.setdefault("deep_dives", []).append(entry)
         save_history(history)
+        PREPARED_FILE.unlink(missing_ok=True)
         set_thumbnail(vid, thumb)
         add_to_playlist(DEEP_DIVE_KEY, vid)
 
@@ -361,7 +386,10 @@ def main():
     if not (args.no_upload or args.script_only):
         refresh_statistics(history)
     if args.script_only:
-        return 0 if prepare(history) else 1
+        prepared = prepare(history)
+        if prepared:
+            save_prepared(prepared)
+        return 0 if prepared else 1
     try:
         build(history, not args.no_upload)
     except Exception as exc:  # noqa: BLE001
