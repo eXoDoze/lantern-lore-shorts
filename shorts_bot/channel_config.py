@@ -22,7 +22,7 @@ PAUSE_BETWEEN_SCENES = 0.45     # seconds; pauses inside a scene come naturally 
 LENGTH_VARIANTS = {
     "standard": {"min_words": 120, "max_words": 140, "tolerance_over": 15,
                  "min_duration": 49.0, "max_duration": 58.5, "spoken": "50-58"},
-    "short": {"min_words": 97, "max_words": 112, "tolerance_over": 8,
+    "short": {"min_words": 90, "max_words": 105, "tolerance_over": 8,
               "min_duration": 39.5, "max_duration": 48.5, "spoken": "40-48"},
 }
 ABSOLUTE_MIN_SECONDS = 25.0     # below this a Short is never published
