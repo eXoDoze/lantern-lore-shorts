@@ -62,7 +62,7 @@ def _shot(clip, path, start, seconds, out):
     gamma = 1.0 if clip.get("light", 100) > 85 else 1.0 + (85 - clip["light"]) / 150
     look = f"eq=saturation=1.12:contrast=1.04:gamma={gamma:.2f},unsharp=5:5:0.35,setsar=1"
     height = H if clip["layout"] == "full" else 1350
-    main = f"crop={crop_w}:{crop_h}:x='{x}':y=(ih-oh)/2,fps={FPS},scale=w='trunc({W}*(1+0.05*t/{seconds:.3f})/2)*2':h=-2:flags=bicubic:eval=frame,crop={W}:{height},{look}"
+    main = f"crop={crop_w}:{crop_h}:x='{x}':y=(ih-oh)/2,fps={FPS},scale=w='ceil({W}*(1+0.05*t/{seconds:.3f})/2)*2':h='ceil({height}*(1+0.05*t/{seconds:.3f})/2)*2':flags=bicubic:eval=frame,crop={W}:{height},{look}"
     if clip["layout"] == "full":
         graph = f"[0:v]{main}[v]"
     else:       # animal too wide for a full-screen crop: larger picture part on a blurred copy of itself
