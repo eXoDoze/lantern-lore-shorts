@@ -1,0 +1,56 @@
+name: "Animals - Test-Shorts erstellen (kein Upload)"
+
+on:
+  push:
+    branches: [animals-prototype]
+    paths: [test_categories.txt]
+
+permissions:
+  contents: write
+
+concurrency:
+  group: animals-prototype
+
+jobs:
+  test-shorts:
+    runs-on: ubuntu-24.04
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: ffmpeg installieren
+        run: |
+          sudo apt-get update -qq
+          sudo apt-get install -y -qq ffmpeg espeak-ng libsndfile1 > /dev/null
+      - name: Kokoro-Sprachmodell aus Cache holen
+        uses: actions/cache/restore@v4
+        id: kokoro
+        with:
+          path: models/kokoro
+          key: kokoro-model-v1.0
+      - name: Kokoro laden (falls nicht im Cache)
+        if: steps.kokoro.outputs.cache-hit != 'true'
+        run: |
+          mkdir -p models/kokoro
+          curl -fsSL --retry 3 -o models/kokoro/kokoro-v1.0.onnx https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/kokoro-v1.0.onnx
+          curl -fsSL --retry 3 -o models/kokoro/voices-v1.0.bin https://github.com/thewh1teagle/kokoro-onnx/releases/download/model-files-v1.0/voices-v1.0.bin
+      - run: pip install -q -r requirements.txt
+      - name: Test-Shorts erstellen
+        env:
+          GEMINI_API_KEY: ${{ secrets.GEMINI_API_KEY }}
+          PIXABAY_API_KEY: ${{ secrets.PIXABAY_API_KEY }}
+          PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
+          KOKORO_MODEL_DIR: models/kokoro
+          PYTHONUNBUFFERED: "1"
+        run: python -m animals_bot.make_animal_short --categories "$(cat test_categories.txt)" 2>&1 | tee log.txt
+      - name: Ergebnis auf den Branch animals-preview legen
+        if: always()
+        run: |
+          mkdir -p /tmp/p && cp log.txt /tmp/p/ && cp output/* /tmp/p/ 2>/dev/null || true
+          git config user.name "animals-bot"
+          git config user.email "animals-bot@users.noreply.github.com"
+          git checkout -q --orphan animals-preview
+          git rm -rfq --cached . && git --work-tree=/tmp/p add -A && git commit -qm "Test-Shorts"
+          git push -qf origin HEAD:animals-preview
