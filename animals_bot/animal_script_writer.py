@@ -15,7 +15,15 @@ Rules:
 - Forbidden: "Did you know", "Meet the", "nature's", "incredible", "amazing", "fascinating", "truly", "secret weapon",
   "little did", "in the wild world of", "believe it or not", "but here's the thing", "it's not just X, it's Y",
   rows of adjectives, exclamation marks, emojis, hashtags, calls to like or subscribe.
-- Spell out numbers and units as words."""
+- Spell out numbers and units as words.
+
+Example of the tone and craft (other animal, do not reuse its content):
+"This octopus could swim away. It would rather walk. / Swimming is a bad deal for it, and the reason sits in its chest. /
+An octopus has three hearts. Two push blood through the gills. / The third one does the rest of the body, and it has a flaw. /
+The moment the animal starts swimming, that third heart stops beating. / So every quick escape leaves it running on
+reserve. / Crawling keeps all three going, which is why it creeps along the seabed on eight arms. / Three hearts, and it
+still gets tired from one short swim. / Suddenly my excuse for skipping the gym sounds scientific."
+Notice: concrete, one chain of cause and effect, each line makes you want the next, a small joke at the end."""
 
 SHAPE = """{"title": "max 55 characters, names the animal, honest and curious, no emojis",
 "hook_text": "2 to 5 words shown on screen in the first two seconds, different wording than scene 1",
@@ -29,8 +37,8 @@ RULES = f"""Total {cfg.MIN_WORDS} to {cfg.MAX_WORDS} words in 7 to 11 scenes, ev
 - Last scene: a short dry punchline or a thought that sticks; it may lead back to the first sentence. If a question
   to the viewer fits naturally, use one of at most nine words, otherwise none.
 - "clips": one or two clip numbers for the scene. What we see must match what is said: do not speak about jumping over
-  a sleeping animal. Do not use a clip in two neighbouring scenes, use as many different clips as possible, strongest
-  clip first. If no clip shows a claim, phrase the line so that the available picture still fits."""
+  a sleeping animal. Never use a clip in two neighbouring scenes and no clip more than twice in the whole
+  video. Scenes with twelve or more words get two different clips. Strongest clip first. If no clip shows a claim, phrase the line so that the available picture still fits."""
 
 
 def words(script):
@@ -67,6 +75,13 @@ def _problem(script, clips):
             return "every scene needs valid clip numbers"
         s["clips"] = [int(i) for i in ids][:2]
         s["narration"] = " ".join(str(s["narration"]).split())
+    if len(scenes[0]["narration"].split()) > 13:
+        return "scene 1 must have at most eleven words"
+    order = [c for s in scenes for c in s["clips"]]
+    if any(a == b for a, b in zip(order, order[1:])):
+        return "the same clip is used twice in a row"
+    if max(order.count(c) for c in order) > cfg.MAX_CLIP_USES:
+        return f"clip {max(order, key=order.count)} is used too often, at most {cfg.MAX_CLIP_USES} times"
     n = words(script)
     if not cfg.MIN_WORDS - 3 <= n <= cfg.MAX_WORDS + 5:
         return f"has {n} words, must have {cfg.MIN_WORDS} to {cfg.MAX_WORDS}"
@@ -78,7 +93,7 @@ def _problem(script, clips):
 def write_script(category, topic, article, clips, feedback=""):
     clip_list = "\n".join(f"{i}: {c['action']} (quality {c['quality']:.0f}, {c['duration']}s)" for i, c in enumerate(clips))
     script, problem = None, feedback
-    for _ in range(3):
+    for _ in range(5):
         draft = ask_json(f"""Write one Short. Category: {category['label']} - {category['brief']}
 Animal: {topic['animal']}. Angle: {topic['angle']}
 If the source does not support the angle, take the most surprising supported fact close to it.
@@ -94,6 +109,7 @@ SOURCE TEXT:
 
 Return JSON: {SHAPE}""", system=SYSTEM, temperature=0.9, strong=True)
         problem = _problem(draft, clips)
+        print(f"[writer] draft by {draft.get('_model')}")
         if not problem:
             script = draft
             break
@@ -108,7 +124,10 @@ Return JSON: {SHAPE}""", system=SYSTEM, temperature=0.9, strong=True)
         ("fact-check", "You are a strict fact checker. Compare every sentence with the source text. Correct each number, cause, "
          "comparison or generalisation that the source does not support, also exaggerations such as 'every', 'only', 'never'. "
          "Change nothing else, keep the style and the length.", 0.1)):
-        checked = ask_json(f"""{instruction}
+        checked, problem = None, ""
+        for _ in range(3):
+            checked = ask_json(f"""{instruction}
+{('Your previous answer broke a rule: ' + problem) if problem else ''}
 
 RULES:
 {RULES}
@@ -123,8 +142,10 @@ SCRIPT:
 {json.dumps({k: v for k, v in script.items() if k != '_model'}, ensure_ascii=False)}
 
 Return JSON in the same shape, plus "changes": ["what you changed and why"]: {SHAPE}""",
-                           system=SYSTEM, temperature=temperature, strong=True)
-        problem = _problem(checked, clips)
+                               system=SYSTEM, temperature=temperature, strong=True)
+            problem = _problem(checked, clips)
+            if not problem:
+                break
         if problem:
             if role == "fact-check":
                 raise RuntimeError(f"fact check unusable ({problem})")

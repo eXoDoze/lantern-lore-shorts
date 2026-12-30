@@ -13,7 +13,7 @@ from pathlib import Path
 
 from . import animal_config as cfg
 from .animal_facts_source import fetch_article
-from .animal_footage import download_full, find_verified_clips
+from .animal_footage import candidate_pool, download_full, find_verified_clips
 from .animal_music import make_music
 from .animal_quality_check import judge_video
 from .animal_script_writer import propose_topics, write_script
@@ -27,21 +27,25 @@ OUT = ROOT / "output"
 def make_one(category, used_animals, used_clips, work):
     topics = propose_topics(category, used_animals)
     random.shuffle(topics)
-    for topic in topics[:6]:
+    for topic in topics:
         animal = str(topic["animal"])
         if animal.lower() in {u.lower() for u in used_animals}:
             continue
         print(f"[main] {category['label']}: {animal} - {topic['angle']}")
         try:
+            pool = candidate_pool(animal, [str(q) for q in topic["search_queries"]][:3], used_clips)
+            if len(pool) < 2 * cfg.MIN_CLIPS:
+                print(f"[main] only {len(pool)} clips with this name exist, next topic")
+                continue
             article = fetch_article(topic.get("wikipedia_title") or animal)
             if not article:
                 print("[main] no solid article, next topic")
                 continue
-            clips = find_verified_clips(animal, [str(q) for q in topic["search_queries"]][:3], work, used_clips)
+            clips = find_verified_clips(animal, pool, work)
             if len(clips) < cfg.MIN_CLIPS:
                 print(f"[main] only {len(clips)} good clips, next topic")
                 continue
-            clips = clips[:9]
+            clips = clips[:11]
             feedback = ""
             for _ in range(2):
                 script = write_script(category, topic, article, clips, feedback)

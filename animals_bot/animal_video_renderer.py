@@ -29,7 +29,7 @@ def plan_shots(script, timeline, total):
     for i, scene in enumerate(script["scenes"]):
         length = starts[i + 1] - starts[i]
         ids = scene["clips"]
-        if length > cfg.MAX_SHOT_SECONDS or (len(ids) == 2 and length > 3.0):
+        if len(ids) == 2 and length > 2.6:
             shots += [(ids[0], length / 2), (ids[-1], length / 2)]
         else:
             shots.append((ids[0], length))
@@ -133,7 +133,7 @@ ScaledBorderAndShadow: yes
 [V4+ Styles]
 Format: Name, Fontname, Fontsize, PrimaryColour, SecondaryColour, OutlineColour, BackColour, Bold, Italic, Underline, StrikeOut, ScaleX, ScaleY, Spacing, Angle, BorderStyle, Outline, Shadow, Alignment, MarginL, MarginR, MarginV, Encoding
 Style: Caption,Lilita One,96,&H00FFFFFF,&H00FFFFFF,&H00201810,&H80000000,{style},1,0,1,8,3,2,70,70,560,1
-Style: Label,Lilita One,46,&H00201810,&H00201810,&H00{color},&H00{color},{style},2,0,3,14,0,8,60,60,170,1
+Style: Label,Lilita One,54,&H00201810,&H00201810,&H00{color},&H00{color},{style},2,0,3,14,0,8,60,60,170,1
 Style: Hook,Lilita One,122,&H00FFFFFF,&H00FFFFFF,&H00201810,&H80000000,{style},1,0,1,11,4,8,70,70,330,1
 
 [Events]
