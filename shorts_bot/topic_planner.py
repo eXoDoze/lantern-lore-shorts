@@ -8,6 +8,7 @@ from datetime import datetime, timezone
 from pathlib import Path
 
 from . import channel_config as cfg
+from .legend_identity import ask_which_are_known, is_fiction, is_known
 from .llm_gemini_client import generate_json
 
 HISTORY_FILE = Path(__file__).resolve().parent.parent / "data" / "published_history.json"
@@ -64,8 +65,10 @@ def pick_series(history, forced_key=None, multipliers=None):
 
 def find_new_topic(series, history):
     used = [v.get("subject", "") for v in history["videos"]]
-    used_in_series = [v.get("subject", "") for v in history["videos"] if v.get("series") == series["key"]]
-    avoid_list = "\n".join(f"- {s}" for s in used_in_series[-400:]) or "- (nothing yet)"
+    # legends of ALL series count: the Bell Witch once came back because only one series was compared
+    told = [v for v in history["videos"] if is_fiction(v) == series["fiction"]]
+    published = [f'{v.get("subject", "")} (video: {v.get("title", "")})' for v in told]
+    avoid_list = "\n".join(f"- {s}" for s in published[-1500:]) or "- (nothing yet)"
 
     if series["fiction"]:
         task = (
@@ -85,7 +88,7 @@ Series description: {series['brief']}
 
 {task}
 
-Do NOT repeat or closely resemble any of these already published subjects:
+Do NOT repeat or closely resemble any of these already published subjects, also not under another name:
 {avoid_list}
 
 Rules: nothing involving living private individuals, no crimes after 1975, no real victims of recent tragedies,
@@ -93,14 +96,30 @@ no sacred or closed Indigenous traditions (for example skinwalkers), nothing sex
 
 Return JSON: {{"topics": [{{"subject": "short unique name of the subject (max 8 words)",
 "angle": "one sentence: the eerie angle or hook the short will focus on",
-"region": "place or region"}}]}}"""
+"region": "place or region",
+"also_known_as": ["other names of the same legend, empty list if none"]}}]}}"""
 
     for _ in range(3):
         data = generate_json(prompt, temperature=1.0)
         topics = data.get("topics", []) if isinstance(data, dict) else data
         random.shuffle(topics)
+        fresh = []
         for t in topics:
-            subject = str(t.get("subject", "")).strip()
-            if subject and not is_duplicate(subject, used):
-                return {"subject": subject, "angle": t.get("angle", ""), "region": t.get("region", "")}
+            subject = str(t.get("subject", "")).strip() if isinstance(t, dict) else ""
+            if not subject or is_duplicate(subject, used):
+                continue
+            aliases = t.get("also_known_as")
+            aliases = [str(a).strip() for a in aliases if str(a).strip()][:6] if isinstance(aliases, list) else []
+            if not series["fiction"] and is_known([subject, *aliases], told):
+                print(f"[topics] Already told under another name: {subject}")
+                continue
+            fresh.append({"subject": subject, "angle": t.get("angle", ""), "region": t.get("region", ""),
+                          "aliases": [] if series["fiction"] else aliases})
+        if fresh and not series["fiction"]:
+            known = ask_which_are_known(
+                [f'{t["subject"]} ({t["region"]}; also: {", ".join(t["aliases"]) or "-"}) - {t["angle"]}' for t in fresh],
+                published)
+            fresh = [t for i, t in enumerate(fresh) if i not in known]
+        if fresh:
+            return fresh[0]
     return None

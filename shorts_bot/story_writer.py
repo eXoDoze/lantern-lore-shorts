@@ -32,7 +32,7 @@ HOOK_RULES = """HOOK (most important part - viewers swipe away within two second
 - Then keep tension rising; reveal the most eerie detail near the end."""
 
 
-def _script_prompt(series, topic, feedback="", performance_hint=""):
+def _script_prompt(series, topic, length, feedback="", performance_hint=""):
     if series["fiction"]:
         truth_rules = (
             "This is an ORIGINAL fictional story. It must not copy any existing story. "
@@ -53,8 +53,8 @@ Region: {topic['region']}
 
 {truth_rules}
 
-Length: {cfg.MIN_WORDS}-{cfg.MAX_WORDS} words of narration in total (about 48-57 seconds spoken).
-Count your words - drafts under {cfg.MIN_WORDS} words are rejected.
+Length: {length['min_words']}-{length['max_words']} words of narration in total (about {length['spoken']} seconds spoken).
+Count your words - drafts under {length['min_words']} words are rejected.
 Structure: 4 to 6 scenes. Scene 1 = hook.
 {HOOK_RULES}
 Ending: the last scene ends with an eerie closing line, followed by ONE short question to the viewer
@@ -138,10 +138,10 @@ def _normalize(script):
     return script
 
 
-def _expand(script, words):
+def _expand(script, words, length):
     """Asks the model to lengthen an existing draft (more reliable than rewriting from scratch)."""
-    prompt = f"""This YouTube Short narration has only {words} words but needs {cfg.MIN_WORDS}-{cfg.MAX_WORDS}.
-Expand it to about {cfg.MIN_WORDS + 10} words: add atmosphere, sensory detail and tension inside the existing
+    prompt = f"""This YouTube Short narration has only {words} words but needs {length['min_words']}-{length['max_words']}.
+Expand it to about {length['min_words'] + 10} words: add atmosphere, sensory detail and tension inside the existing
 scenes. Keep the same number of scenes, the same facts, the opening hook and the closing question.
 
 Script JSON:
@@ -168,11 +168,13 @@ def _finish(script, series, topic):
     return script
 
 
-def write_script(series, topic, feedback="", performance_hint=""):
+def write_script(series, topic, length, feedback="", performance_hint=""):
+    """length: one entry of cfg.LENGTH_VARIANTS"""
+    min_words, max_words = length["min_words"], length["max_words"]
     best = None
     for attempt in range(3):
         try:
-            raw = generate_json(_script_prompt(series, topic, feedback, performance_hint), system=SYSTEM, temperature=0.9)
+            raw = generate_json(_script_prompt(series, topic, length, feedback, performance_hint), system=SYSTEM, temperature=0.9)
         except Exception as exc:  # noqa: BLE001
             print(f"[writer] Draft {attempt + 1}: no answer ({exc})")
             continue
@@ -181,25 +183,25 @@ def write_script(series, topic, feedback="", performance_hint=""):
             print(f"[writer] Draft {attempt + 1}: unusable structure, retrying")
             continue
         words = word_count(full_narration(script))
-        if words < cfg.MIN_WORDS - 8:
+        if words < min_words - 8:
             print(f"[writer] Draft {attempt + 1}: only {words} words -> expanding")
-            script = _expand(script, words)
+            script = _expand(script, words, length)
             words = word_count(full_narration(script))
-        if words > cfg.MAX_WORDS + 15:
+        if words > max_words + length["tolerance_over"]:
             print(f"[writer] Draft {attempt + 1}: {words} words, too long -> rewriting")
-            feedback = f"Your previous draft had {words} words - far too long. Stay under {cfg.MAX_WORDS} words."
-            if best is None or abs(words - cfg.MAX_WORDS) < abs(best[0] - cfg.MAX_WORDS):
+            feedback = f"Your previous draft had {words} words - far too long. Stay under {max_words} words."
+            if best is None or abs(words - max_words) < abs(best[0] - max_words):
                 best = (words, script)
             continue
-        if words < cfg.MIN_WORDS - 8:
+        if words < min_words - 8:
             print(f"[writer] Draft {attempt + 1}: still only {words} words -> rewriting")
-            feedback = f"Your previous draft had only {words} words. Write at least {cfg.MIN_WORDS} words."
+            feedback = f"Your previous draft had only {words} words. Write at least {min_words} words."
             if best is None or words > best[0]:
                 best = (words, script)
             continue
         return _finish(script, series, topic)
     # Never give up on a usable draft: the length check after the voice recording decides the rest.
-    if best and 70 <= best[0] <= cfg.MAX_WORDS + 40:
+    if best and 70 <= best[0] <= max_words + 40:
         print(f"[writer] Using best draft ({best[0]} words) after 3 attempts")
         return _finish(best[1], series, topic)
     raise RuntimeError("Could not produce a valid script.")

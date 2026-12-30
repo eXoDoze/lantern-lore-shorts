@@ -22,6 +22,7 @@ from . import channel_config as cfg
 from .ambient_music import make_background
 from .channel_stats import refresh_statistics, _score
 from .footage_stock import choose_clips
+from .legend_identity import unique_legends
 from .llm_gemini_client import generate_json
 from .playlist_manager import COMPILATION_KEY, add_video as add_to_playlist
 from .topic_planner import load_history, save_history
@@ -79,6 +80,9 @@ def pick_stories(history):
             continue
         if v.get("scenes") and v.get("video_id") and v["video_id"] not in compiled and age <= timedelta(days=LOOKBACK_DAYS):
             pool.append(v)
+
+    # the same legend under two names must not appear twice in one video
+    pool = unique_legends(sorted(pool, key=_score, reverse=True))
 
     last_group = (history.get("compilations") or [{}])[-1].get("theme_group")
     best = None

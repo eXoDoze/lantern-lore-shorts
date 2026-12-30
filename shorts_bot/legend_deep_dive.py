@@ -24,6 +24,7 @@ import requests
 
 from . import channel_config as cfg
 from .channel_stats import _score, refresh_statistics
+from .legend_identity import ask_which_are_known, is_known, names_of, unique_legends
 from .llm_gemini_client import generate_json as _generate_json
 from .playlist_manager import DEEP_DIVE_KEY, add_video as add_to_playlist
 from .story_writer import _normalize, word_count
@@ -80,7 +81,11 @@ def pick_candidates(history):
                 and age <= timedelta(days=LOOKBACK_DAYS):
             pool.append(v)
     pool.sort(key=_score, reverse=True)
-    return pool[:MAX_CANDIDATES]
+    told = history.get("deep_dives", [])
+    pool = [v for v in unique_legends(pool) if not is_known(names_of(v), told)][:MAX_CANDIDATES]
+    known = ask_which_are_known([f'{v["subject"]} (video: {v["title"]})' for v in pool],
+                                [f'{d.get("subject", "")} (video: {d.get("title", "")})' for d in told])
+    return [v for i, v in enumerate(pool) if i not in known]
 
 
 # ------------------------------------------------------------------ source
@@ -288,7 +293,8 @@ def load_prepared(history):
     """A script written earlier with --script-only, unless that legend already has its video."""
     try:
         data = json.loads(PREPARED_FILE.read_text(encoding="utf-8"))
-        if data["story"]["video_id"] in {d.get("short_id") for d in history.get("deep_dives", [])}:
+        told = history.get("deep_dives", [])
+        if data["story"]["video_id"] in {d.get("short_id") for d in told} or is_known(names_of(data["story"]), told):
             return None
         print(f"[deepdive] Using the prepared script: {data['plan']['title']}")
         return data["story"], data["source"], data["plan"]
@@ -350,7 +356,7 @@ def build(history, upload_enabled):
     )
     tags = list(dict.fromkeys([str(t)[:40] for t in plan.get("tags", [])] + ["legends", "folklore"]))[:15]
     entry = {"date": datetime.now(timezone.utc).isoformat(timespec="seconds"), "title": plan["title"],
-             "subject": story["subject"], "short_id": story["video_id"], "short_title": story["title"],
+             "subject": story["subject"], "aliases": story.get("aliases", []), "short_id": story["video_id"], "short_title": story["title"],
              "sources": [url for _, url in source["pages"]], "duration_min": round(total / 60, 1), "youtube_id": None}
     if upload_enabled:
         from .youtube_uploader import set_thumbnail, upload

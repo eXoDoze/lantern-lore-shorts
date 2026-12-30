@@ -1,9 +1,9 @@
 # Lantern Lore – vollautomatischer YouTube-Shorts-Bot
 
-Erstellt bis zu 3× täglich einen englischen Grusel- oder Legenden-Short (45–58 Sekunden) und lädt ihn auf deinen Kanal hoch. Alles läuft kostenlos in GitHub Actions, dein PC muss nicht an sein.
+Erstellt bis zu 3× täglich einen englischen Grusel- oder Legenden-Short (40–58 Sekunden) und lädt ihn auf deinen Kanal hoch. Alles läuft kostenlos in GitHub Actions, dein PC muss nicht an sein.
 
 ## So arbeitet der Bot bei jedem Lauf
-1. **Thema:** wählt eine der 7 Serien (siehe `CHANNEL_PROFILE.md`) und lässt Gemini ein **noch nie verwendetes** Thema finden. Alle bisherigen Themen stehen in `data/published_history.json`, deshalb wiederholt sich nichts. Gehen einer Serie irgendwann die echten Legenden aus, weicht der Bot auf selbst erfundene „Campfire Tales“ aus, und davon gibt es unbegrenzt viele.
+1. **Thema:** wählt eine der 7 Serien (siehe `CHANNEL_PROFILE.md`) und lässt Gemini ein **noch nie verwendetes** Thema finden. Alle bisherigen Themen stehen in `data/published_history.json`, deshalb wiederholt sich nichts. `shorts_bot/legend_identity.py` erkennt dieselbe Legende auch unter anderem Namen (z. B. Owlman of Mawnan / Owlman of Cornwall), über alle Serien hinweg. Gehen einer Serie irgendwann die echten Legenden aus, weicht der Bot auf selbst erfundene „Campfire Tales“ aus, und davon gibt es unbegrenzt viele.
 2. **Skript:** Gemini schreibt die Erzählung. Bei echten Legenden prüft ein zweiter Durchgang, ob Namen, Daten oder Behauptungen erfunden wurden.
 3. **Stimme:** Kokoro (freies Sprachmodell, britischer Erzähler) läuft direkt auf GitHub. Falls das ausfällt, springt Edge-TTS ein.
 4. **Bilder:** passende, lizenzfreie Clips von Pixabay (optional zusätzlich Pexels) im einheitlichen dunklen „Lantern Lore“-Look. Findet sich nichts oder ist der Dienst gestört, erzeugt der Bot selbst einen dunklen Nebel-Hintergrund. Der Upload fällt also nie aus.
@@ -15,6 +15,7 @@ Erstellt bis zu 3× täglich einen englischen Grusel- oder Legenden-Short (45–
 ## Wachstums-Funktionen
 - **Starke Einstiege:** Der erste Satz hat höchstens 12 Wörter und springt direkt in den unheimlichsten Moment der Geschichte.
 - **Frage am Ende:** Jeder Short endet mit einer kurzen Frage an die Zuschauer, das bringt mehr Kommentare.
+- **Längen-Test (seit 30.12.2026):** Die Shorts wechseln zwischen „standard“ (ca. 50–58 s) und „short“ (ca. 40–48 s). Die Variante steht im Verlauf unter `length_variant`, `length_in_target` zeigt, ob die Ziellänge getroffen wurde. Einstellungen: `LENGTH_VARIANTS` in `channel_config.py`.
 - **Playlists pro Serie:** Jeder Short landet automatisch in der Playlist seiner Serie.
 - **Selbstoptimierung:** Vor jedem Short lädt der Bot die Aufrufe, Likes und Kommentare der letzten 60 Tage. Serien, die gut laufen, kommen häufiger (bis 2×), schwache seltener (bis 0,5×). Die besten Titel bekommt Gemini als Stilvorbild.
 - **Wochen-Kompilation:** Jeden Sonntag erzählt der Bot die besten 6–12 Shorts der letzten Wochen als 16:9-Langvideo (ca. 8–12 Minuten) neu, mit Kapiteln, Thumbnail und eigener Playlist („Legends to Fall Asleep To“). Lange Videos sammeln die Wiedergabestunden, die YouTube für die Monetarisierung verlangt.

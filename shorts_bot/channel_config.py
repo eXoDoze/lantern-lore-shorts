@@ -16,10 +16,17 @@ EDGE_TTS_VOICE = "en-GB-RyanNeural"
 PAUSE_BETWEEN_SCENES = 0.45     # seconds; pauses inside a scene come naturally from the voice
 
 # ---------------------------------------------------------------- length
-MIN_WORDS = 115
-MAX_WORDS = 140
-MAX_DURATION_SECONDS = 58.5     # Shorts target: 15-60 s
-MIN_DURATION_SECONDS = 42.0     # shorter narration is rewritten longer
+# Length test since 30 Dec 2026: the bot alternates between both variants, everything else stays the same.
+# The history stores "length_variant" per Short, so the views can be compared later.
+# To end the test, keep only the winning variant in this dictionary.
+LENGTH_VARIANTS = {
+    "standard": {"min_words": 120, "max_words": 140, "tolerance_over": 15,
+                 "min_duration": 49.0, "max_duration": 58.5, "spoken": "50-58"},
+    "short": {"min_words": 97, "max_words": 112, "tolerance_over": 8,
+              "min_duration": 39.5, "max_duration": 48.5, "spoken": "40-48"},
+}
+ABSOLUTE_MIN_SECONDS = 25.0     # below this a Short is never published
+ABSOLUTE_MAX_SECONDS = 58.5     # above this it would not safely be a Short any more
 MAX_SPEEDUP = 1.12              # audio may be sped up at most by this factor to fit
 
 # ---------------------------------------------------------------- upload

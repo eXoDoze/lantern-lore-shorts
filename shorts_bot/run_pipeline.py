@@ -90,6 +90,13 @@ def write_summary(lines):
             fh.write("\n".join(lines) + "\n")
 
 
+def pick_length_variant(history):
+    """Length test: always the other variant than the last published Short."""
+    names = list(cfg.LENGTH_VARIANTS)
+    last = next((v["length_variant"] for v in reversed(history["videos"]) if v.get("length_variant") in names), None)
+    return names[(names.index(last) + 1) % len(names)] if last else names[0]
+
+
 def make_one(history, series_key, upload_enabled, work_dir, multipliers=None, hint=""):
     series = pick_series(history, series_key, multipliers)
     print(f"[main] Series: {series['label']}")
@@ -102,26 +109,34 @@ def make_one(history, series_key, upload_enabled, work_dir, multipliers=None, hi
             raise RuntimeError("No new topic could be found.")
     print(f"[main] Topic: {topic['subject']} - {topic['angle']}")
 
+    variant = pick_length_variant(history)
+    length = cfg.LENGTH_VARIANTS[variant]
+    print(f"[main] Length variant: {variant} ({length['spoken']} s)")
+
     script, feedback = None, ""
     for _ in range(3):
-        script = write_script(series, topic, feedback, hint)
+        script = write_script(series, topic, length, feedback, hint)
         wav, duration, timeline = synthesize(script, work_dir)
-        if duration < cfg.MIN_DURATION_SECONDS:
+        if duration < length["min_duration"]:
             feedback = (f"The previous version took only {duration:.0f} seconds to read - too short. "
-                        f"Write {cfg.MIN_WORDS + 10}-{cfg.MAX_WORDS} words.")
+                        f"Write {length['min_words'] + 10}-{length['max_words']} words.")
             print(f"[main] Narration too short ({duration:.1f}s), rewriting longer")
             continue
-        if duration <= cfg.MAX_DURATION_SECONDS:
+        if duration <= length["max_duration"]:
             break
-        factor = duration / cfg.MAX_DURATION_SECONDS
+        factor = duration / length["max_duration"]
         if factor <= cfg.MAX_SPEEDUP:
             wav, duration, timeline = speed_up(wav, timeline, factor + 0.005)
             break
-        feedback = f"The previous version took {duration:.0f} seconds to read - it must be clearly shorter (max {cfg.MAX_WORDS - 15} words)."
+        feedback = f"The previous version took {duration:.0f} seconds to read - it must be clearly shorter (max {length['max_words'] - 10} words)."
         print(f"[main] Narration too long ({duration:.1f}s), rewriting shorter")
     else:
-        if duration < cfg.MIN_DURATION_SECONDS and duration >= 25:
-            print(f"[main] Keeping the shorter version ({duration:.1f}s) after 3 attempts")
+        # A Short outside its test range is still better than no Short (length_in_target marks it).
+        factor = duration / cfg.ABSOLUTE_MAX_SECONDS
+        if duration >= cfg.ABSOLUTE_MIN_SECONDS and factor <= cfg.MAX_SPEEDUP:
+            if factor > 1:
+                wav, duration, timeline = speed_up(wav, timeline, factor + 0.005)
+            print(f"[main] Keeping this version ({duration:.1f}s) after 3 attempts")
         else:
             raise RuntimeError("Narration length stayed outside the target after 3 attempts.")
 
@@ -151,8 +166,11 @@ def make_one(history, series_key, upload_enabled, work_dir, multipliers=None, hi
         "date": datetime.now(timezone.utc).isoformat(timespec="seconds"),
         "series": series["key"],
         "subject": topic["subject"],
+        "aliases": topic.get("aliases", []),
         "title": script["title"],
         "duration": round(duration, 1),
+        "length_variant": variant,
+        "length_in_target": length["min_duration"] <= duration <= length["max_duration"] + 0.5,
         "video_id": video_id,
         "privacy": status,
         "footage_ids": [c["id"] for c in clips],
@@ -165,7 +183,7 @@ def make_one(history, series_key, upload_enabled, work_dir, multipliers=None, hi
         f"## {script['title']}",
         f"- Serie: {series['label']}",
         f"- Thema: {topic['subject']}",
-        f"- Laenge: {duration:.1f} s",
+        f"- Laenge: {duration:.1f} s (Variante {variant})",
         f"- Upload: {'https://youtube.com/shorts/' + video_id if video_id else status}",
         "",
         "```",
