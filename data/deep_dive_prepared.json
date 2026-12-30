@@ -261,11 +261,11 @@
      {
       "narration": "The horn changed most of all. Al-Biruni had described something short and curved. In the later texts it had become long, and perfectly straight.",
       "footage_queries": [
-       "horn close up",
        "quill ink paper",
+       "ink writing candle",
        "flickering candle"
       ],
-      "footage_query": "horn close up"
+      "footage_query": "quill ink paper"
      },
      {
       "narration": "Then it moved. In the pictures that artists made, the horn left the nose and climbed the face of the animal, until it stood upon the brow.",
@@ -294,11 +294,11 @@
      {
       "narration": "By the end of the twelve hundreds, the horn had also been given powers. One of the writers who recorded them was a Persian physician named Al-Qazwini.",
       "footage_queries": [
-       "old apothecary bottles",
-       "mortar and pestle",
-       "medicine herbs dark"
+       "old book candle",
+       "quill parchment candle",
+       "antique oil lamp"
       ],
-      "footage_query": "old apothecary bottles"
+      "footage_query": "old book candle"
      },
      {
       "narration": "Some of his notes sound more like a household remedy than a legend. The horn, he wrote, could help against epilepsy and lameness. Simply holding it was supposed to relieve constipation.",
@@ -381,11 +381,11 @@
      {
       "narration": "Much of what we know about this long confusion was collected by one scholar, Richard Ettinghausen. His book appeared in nineteen fifty, and even its title chose a side. He called it The Unicorn.",
       "footage_queries": [
-       "old book desk lamp",
-       "library shelves dark",
-       "turning book pages"
+       "antique book pages",
+       "old library",
+       "candle old book"
       ],
-      "footage_query": "old book desk lamp"
+      "footage_query": "antique book pages"
      }
     ]
    },
@@ -405,11 +405,11 @@
      {
       "narration": "And in Iraq, the beads are still there. The legend that belongs to them does something curious. It does not speak of a unicorn. In that story, the one who crosses the desert and weeps is a rhinoceros again.",
       "footage_queries": [
-       "red beads",
        "desert sunset",
-       "rhino silhouette sunset"
+       "sand dunes evening",
+       "desert night"
       ],
-      "footage_query": "red beads"
+      "footage_query": "desert sunset"
      },
      {
       "narration": "Perhaps some monsters begin just like this. Not with a lie, but with someone patiently describing an animal that his readers would never see. Which other legend do you think was once a real animal?",
