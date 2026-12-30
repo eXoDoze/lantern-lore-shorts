@@ -4,7 +4,7 @@ import difflib
 import json
 import random
 import re
-from datetime import datetime, timezone
+from datetime import datetime, timedelta, timezone
 from pathlib import Path
 
 from . import channel_config as cfg
@@ -25,9 +25,17 @@ def save_history(history):
     HISTORY_FILE.write_text(json.dumps(history, indent=2, ensure_ascii=False), encoding="utf-8")
 
 
-def uploads_today(history):
-    today = datetime.now(timezone.utc).strftime("%Y-%m-%d")
-    return sum(1 for v in history["videos"] if v.get("date", "").startswith(today) and v.get("video_id"))
+def upload_day(moment):
+    """Day an upload belongs to. It starts at 13:00 UTC, just before the first daily slot (13:17):
+    GitHub often starts the evening slots only after midnight UTC, and those Shorts
+    must not use up the limit of the following day."""
+    return (moment.astimezone(timezone.utc) - timedelta(hours=13)).date()
+
+
+def uploads_today(history, now=None):
+    today = upload_day(now or datetime.now(timezone.utc))
+    return sum(1 for v in history["videos"]
+               if v.get("video_id") and v.get("date") and upload_day(datetime.fromisoformat(v["date"])) == today)
 
 
 def _normalize(text):
