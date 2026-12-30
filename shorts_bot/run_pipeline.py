@@ -91,10 +91,10 @@ def write_summary(lines):
 
 
 def pick_length_variant(history):
-    """Length test: always the other variant than the last published Short."""
+    """Length test: always the other variant than the last published Short (starts with "short")."""
     names = list(cfg.LENGTH_VARIANTS)
     last = next((v["length_variant"] for v in reversed(history["videos"]) if v.get("length_variant") in names), None)
-    return names[(names.index(last) + 1) % len(names)] if last else names[0]
+    return names[(names.index(last) + 1) % len(names)] if last else names[-1]
 
 
 def make_one(history, series_key, upload_enabled, work_dir, multipliers=None, hint=""):
