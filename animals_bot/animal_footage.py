@@ -74,85 +74,88 @@ def _download(url, path):
                 fh.write(chunk)
 
 
-def _contact_strip(path, duration, out):
-    """Three frames (15 %, 50 %, 85 % of the clip) side by side."""
-    inputs = []
-    for share in (0.15, 0.5, 0.85):
-        inputs += ["-ss", f"{duration * share:.2f}", "-i", str(path)]
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex",
-                    "[0:v]scale=-2:300[a];[1:v]scale=-2:300[b];[2:v]scale=-2:300[c];[a][b][c]hstack=3",
-                    "-frames:v", "1", "-q:v", "4", str(out)], check=True)
-    return Path(out).read_bytes()
+SHARES = (0.12, 0.37, 0.63, 0.88)      # moments of a clip that are looked at
 
 
-def _judge(animal, strips):
-    listing = "\n".join(f"Picture {i}: stock tags: {c['tags'][:120]}" for i, (c, _) in enumerate(strips))
+def _frames(path, duration):
+    """[(jpeg bytes, brightness)] for the four moments."""
+    out = []
+    for share in SHARES:
+        jpg = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{duration * share:.2f}", "-i", str(path), "-frames:v", "1",
+                              "-vf", "scale=-2:360", "-f", "image2pipe", "-c:v", "mjpeg", "-q:v", "5", "-"], check=True, capture_output=True).stdout
+        grey = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", "pipe:0", "-vf", "scale=32:32,format=gray", "-f", "rawvideo", "-"],
+                              input=jpg, check=True, capture_output=True).stdout
+        out.append((jpg, sum(grey) / max(len(grey), 1)))
+    return out
+
+
+def _judge(animal, batch):
+    """Which animal is it, how good is the clip, and where are head and body in each moment?"""
+    media = []
+    for i, (c, frames) in enumerate(batch):
+        for k, (jpg, _) in enumerate(frames):
+            media += [("text", f"Clip {i}, moment {k}:"), ("image/jpeg", jpg)]
     data = ask_json(
         f"""You are a zoologist and the picture editor of a high-quality wildlife channel. The animal we need: {animal}.
-Each picture shows three frames (left, middle, right) of ONE stock video, at 15, 50 and 85 percent of its length.
-{listing}
-
-Judge every picture. Be strict: the tags are often wrong, trust only what you see.
+You see four moments (0 to 3) of each of {len(batch)} stock videos (clip 0 to {len(batch) - 1}). Trust only what you see.
+For every clip:
 - "seen": the most precise name of the animal you really see (e.g. "carpenter bee", "garden eel", "none").
-- "is_animal": compare "seen" with the animal we need. true only if you clearly see exactly this animal (this species, or a species of this group if the
-  name is a group). A similar species is false.
-- "action": 4 to 12 words, what the animal visibly does and the shot size (close-up, wide ...). Mention young animals.
-- "quality": 1-10 for a vertical short. 9-10 = sharp, close, moving, beautiful. 5 = small, static or soft.
-  At most 4 if there is a cage, fence, glass reflection, zoo building, people, hands, text, logo, watermark, injured or
-  dead animal, if the head is hidden or cut off by the frame, or if it is a drawing, computer graphics or AI-made.
-- "x": horizontal centre of the animal's head/main part in each of the three frames, 0 = left edge, 1 = right edge
-  of that single frame.
-Return JSON: {{"clips": [{{"picture": 0, "seen": "...", "is_animal": true, "action": "...", "quality": 7, "x": [0.5, 0.5, 0.5]}}]}}""",
-        temperature=0.1, media=[("image/jpeg", s) for _, s in strips], list_key="clips")
-    return {int(c["picture"]): c for c in data.get("clips", []) if isinstance(c, dict) and str(c.get("picture", "")).isdigit()}
+- "is_animal": true only if "seen" is the animal we need (this species, or a species of this group if the name is a group).
+- "action": 4 to 12 words, what it visibly does and the shot size. Mention young animals.
+- "quality": 1-10. 9-10 = sharp, close, in motion, beautiful. 6 = decent. 4 = soft, tiny, boring.
+- "spoiled": true if there are bars, fences, cages, people, hands, text, logos, a dead or injured animal, prey being
+  eaten, or if it is a drawing, computer graphics or AI-made. An aquarium or enclosure that looks natural is fine.
+- "moments": four entries, one per moment, each {{"animal": box, "head": box}} for the main animal, box =
+  [ymin, xmin, ymax, xmax] from 0 to 1000 of that picture. head = head/face (for jellyfish and similar: the bell).
+  Use null if the head is not visible, blurred, or cut off by the picture edge.
+Return JSON: {{"clips": [{{"clip": 0, "seen": "...", "is_animal": true, "action": "...", "quality": 7, "spoiled": false,
+"moments": [{{"animal": [0,0,1000,1000], "head": [100,400,300,600]}}, null, null, null]}}]}}""",
+        temperature=0.1, media=media, list_key="clips")
+    return {int(c["clip"]): c for c in data.get("clips", []) if isinstance(c, dict) and str(c.get("clip", "")).isdigit()}
 
 
-def _crop_strip(path, clip, out):
-    """The three frames exactly as the viewer will see them: cut to 9:16 around the animal."""
-    inputs, graph = [], ""
-    for i, (share, x) in enumerate(zip((0.15, 0.5, 0.85), clip["x"])):
-        inputs += ["-ss", f"{clip['duration'] * share:.2f}", "-i", str(path)]
-        graph += (f"[{i}:v]crop='min(iw,ih*9/16)':'min(ih,iw*16/9)':x='max(0,min(iw-ow,{x:.3f}*iw-ow/2))':y='(ih-oh)/2',"
-                  f"scale=270:480[c{i}];")
-    subprocess.run(["ffmpeg", "-y", "-loglevel", "error", *inputs, "-filter_complex", graph + "[c0][c1][c2]hstack=3",
-                    "-frames:v", "1", "-q:v", "4", str(out)], check=True)
-    grey = subprocess.run(["ffmpeg", "-loglevel", "error", "-i", str(out), "-vf", "scale=48:32,format=gray", "-f", "rawvideo", "-"],
-                          check=True, capture_output=True).stdout
-    return Path(out).read_bytes(), sum(grey) / max(len(grey), 1)
+def _box(value):
+    if isinstance(value, list) and len(value) == 4 and all(isinstance(v, (int, float)) for v in value):
+        y0, x0, y1, x1 = (min(max(v / 1000, 0), 1) for v in value)
+        if x1 > x0 and y1 > y0:
+            return x0, x1
+    return None
 
 
-def _check_crops(animal, clips, work_dir):
-    """Second look at the cropped pictures: animal cut off, too dark or badly framed -> out."""
-    strips = []
-    for c in clips:
-        name = c["uid"].replace(":", "_")
-        data, light = _crop_strip(work_dir / f"{name}_small.mp4", c, work_dir / f"{name}_crop.jpg")
-        if light < cfg.MIN_CLIP_BRIGHTNESS:
-            print(f"[footage]  x {c['uid']} too dark ({light:.0f})")
+def framing(width, height, moments, aspect):
+    """Centre x (0-1) of a crop with this aspect for every moment, None where the head does not fit."""
+    crop = min(1.0, height * aspect / width)
+    centres = []
+    for m in moments:
+        head, body = _box((m or {}).get("head")), _box((m or {}).get("animal"))
+        if not head or head[1] - head[0] > crop * 0.98:
+            centres.append(None)
             continue
-        strips.append((c, data))
-    kept = []
-    for start in range(0, len(strips), 8):
-        part = strips[start:start + 8]
-        data = ask_json(f"""These are clips for a full-screen vertical phone video about: {animal}. Each picture shows three moments
-of one clip (left, middle, right third), already cropped as the viewer will see them. Be picky.
-For every picture:
-- "head_visible": true if head or face (or the whole animal, for jellyfish and similar) is well inside the frame in ALL
-  three moments, not cut off at the edge.
-- "sharp": true if the animal itself is in focus.
-- "score": 1-10, how good it looks full-screen. Only a body part, an empty frame or a tiny animal is at most 4.
-- "shows": 4 to 10 words, what is visible now.
-Return JSON: {{"clips": [{{"picture": 0, "head_visible": true, "sharp": true, "score": 8, "shows": "..."}}]}}""",
-                        temperature=0.1, media=[("image/jpeg", s) for _, s in part], strong=True, list_key="clips")
-        for v in data.get("clips", []):
-            if not isinstance(v, dict) or not str(v.get("picture", "")).isdigit() or int(v["picture"]) >= len(part):
-                continue
-            c = part[int(v["picture"])][0]
-            ok = v.get("head_visible") is True and v.get("sharp") is True and float(v.get("score", 0)) >= cfg.MIN_CLIP_QUALITY
-            print(f"[footage]  crop {'+' if ok else '-'} {c['uid']} {v.get('score')} {v.get('shows')}")
-            if ok:
-                kept.append({**c, "quality": float(v["score"]), "action": f"{c['action']} Visible: {v.get('shows')}"})
-    return kept
+        body = body or head
+        margin = min(crop * 0.10, (crop - (head[1] - head[0])) / 2)
+        low, high = head[1] + margin - crop / 2, head[0] - margin + crop / 2      # keeps the whole head inside
+        centre = min(max((body[0] + body[1]) / 2, low), high)
+        centre = min(max(centre, crop / 2), 1 - crop / 2)
+        shown = max(0.0, min(body[1], centre + crop / 2) - max(body[0], centre - crop / 2)) / (body[1] - body[0])
+        whole_head = centre - crop / 2 <= head[0] + 0.01 and centre + crop / 2 >= head[1] - 0.01
+        centres.append(round(centre, 4) if whole_head and (shown >= 0.45 or head[1] - head[0] > crop * 0.35) else None)
+    return centres
+
+
+def good_span(centres, duration):
+    """Longest part of the clip (start, end in seconds) in which every looked-at moment is well framed."""
+    best, run = (0.0, 0.0), []
+    edges = [0.0] + [(a + b) / 2 for a, b in zip(SHARES, SHARES[1:])] + [1.0]
+    for k, c in enumerate(list(centres) + [None]):
+        if c is not None:
+            run.append(k)
+            continue
+        if run:
+            span = edges[run[0]] * duration, edges[run[-1] + 1] * duration
+            if span[1] - span[0] > best[1] - best[0]:
+                best = span
+        run = []
+    return best
 
 
 def _main_words(animal):
@@ -175,37 +178,52 @@ def candidate_pool(animal, queries, used_ids=()):
     return pool
 
 
-def find_verified_clips(animal, pool, work_dir, limit=27):
-    """Clips that really show the animal, best first."""
-    work_dir = Path(work_dir)
+def find_verified_clips(animal, pool, work_dir, limit=30):
+    """Clips that really show the animal with its head in the vertical picture, best first."""
+    work_dir, good = Path(work_dir), []
     pool = pool[:limit]
     print(f"[footage] {animal}: {len(pool)} candidates")
-    good = []
-    for start in range(0, len(pool), 9):
-        strips = []
-        for c in pool[start:start + 9]:
-            name = c["uid"].replace(":", "_")
+    for start in range(0, len(pool), 6):
+        batch = []
+        for c in pool[start:start + 6]:
             try:
-                small = min(c["files"], key=lambda f: abs(f[1] - 400))
-                _download(small[2], work_dir / f"{name}_small.mp4")
-                strips.append((c, _contact_strip(work_dir / f"{name}_small.mp4", c["duration"], work_dir / f"{name}.jpg")))
+                small = work_dir / f"{c['uid'].replace(':', '_')}_small.mp4"
+                _download(min(c["files"], key=lambda f: abs(f[1] - 400))[2], small)
+                frames = _frames(small, c["duration"])
+                light = sum(f[1] for f in frames) / len(frames)
+                if light < cfg.MIN_CLIP_BRIGHTNESS:
+                    print(f"[footage]  x {c['uid']} too dark ({light:.0f})")
+                    continue
+                batch.append(({**c, "light": light}, frames))
             except (requests.RequestException, subprocess.CalledProcessError) as exc:
-                print(f"[footage] {c['uid']} skipped ({exc.__class__.__name__})")
-        if not strips:
+                print(f"[footage]  x {c['uid']} skipped ({exc.__class__.__name__})")
+        if not batch:
             continue
-        verdicts = _judge(animal, strips)
-        for i, (c, _) in enumerate(strips):
-            v = verdicts.get(i)
-            if not v:
-                continue
-            ok = v.get("is_animal") is True and float(v.get("quality", 0)) >= cfg.MIN_CLIP_QUALITY
-            print(f"[footage]  {'+' if ok else '-'} {c['uid']} q={v.get('quality')} [{v.get('seen')}] {v.get('action')}")
+        verdicts = _judge(animal, batch)
+        for i, (c, _) in enumerate(batch):
+            v = verdicts.get(i) or {}
+            try:
+                quality = float(v.get("quality") or 0)
+            except (TypeError, ValueError):
+                quality = 0
+            moments = v.get("moments") if isinstance(v.get("moments"), list) else []
+            moments = [m if isinstance(m, dict) else None for m in (moments + [None] * 4)[:4]]
+            width, height = c["files"][0][:2]
+            layout, centres, span = None, [], (0, 0)
+            for name, aspect in (("full", 9 / 16), ("framed", 4 / 5)):
+                centres = framing(width, height, moments, aspect)
+                span = good_span(centres, c["duration"])
+                if span[1] - span[0] >= cfg.MIN_GOOD_SECONDS:
+                    layout = name
+                    break
+            ok = v.get("is_animal") is True and v.get("spoiled") is not True and quality >= cfg.MIN_CLIP_QUALITY and layout
+            print(f"[footage]  {'+' if ok else '-'} {c['uid']} q={quality:.0f} {layout} {span[0]:.0f}-{span[1]:.0f}s "
+                  f"[{v.get('seen')}{', spoiled' if v.get('spoiled') else ''}] {v.get('action')}")
             if ok:
-                xs = v.get("x") if isinstance(v.get("x"), list) and len(v["x"]) == 3 else [0.5] * 3
-                good.append({**c, "action": str(v.get("action", "")), "quality": float(v["quality"]),
-                             "x": [min(1.0, max(0.0, float(x))) for x in xs]})
-    good.sort(key=lambda c: -c["quality"])
-    good = _check_crops(animal, good[:16], work_dir) if len(good) >= cfg.MIN_CLIPS else good[:cfg.MIN_CLIPS - 1]
+                good.append({**c, "action": str(v.get("action", "")), "quality": quality - (0.5 if layout == "framed" else 0),
+                             "layout": layout, "centres": centres, "span": span})
+        if len(good) >= 14:
+            break
     good.sort(key=lambda c: -c["quality"])
     return good
 

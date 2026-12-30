@@ -14,11 +14,12 @@ MIN_WORDS, MAX_WORDS = 95, 125
 MIN_SECONDS, MAX_SECONDS = 32.0, 55.0
 
 # ---------------------------------------------------------------- quality gates
-MIN_CLIPS = 6                   # different verified clips needed, otherwise the topic is dropped
+MIN_CLIPS = 5                   # different verified clips needed, otherwise the topic is dropped
 MIN_CLIP_QUALITY = 6            # 1-10, judged from real frames of the clip
 MIN_FINAL_SCORE = 7             # 1-10, judged on the finished video; below -> no upload
 MAX_CLIP_USES = 2               # shots per clip within one video
-MIN_CLIP_BRIGHTNESS = 48        # 0-255, darker clips look dead on a phone
+MIN_GOOD_SECONDS = 2.6          # a clip must show the animal well framed for at least this long
+MIN_CLIP_BRIGHTNESS = 40        # 0-255, darker clips look dead on a phone
 MAX_SHOT_SECONDS = 3.8          # longer scenes are cut into two shots
 
 DEFAULT_SHORTS_PER_DAY = 2

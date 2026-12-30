@@ -50,7 +50,10 @@ def propose_topics(category, used):
     data = ask_json(f"""Plan ideas for a wildlife Shorts channel. Category: {category['label']} - {category['brief']}
 
 Give 8 ideas. For each: one specific animal of which free stock video sites (Pixabay) certainly have MANY real clips
-(common zoo, safari, garden, farm, reef and aquarium animals; no rare species nobody films), and one precise surprising
+(think of lion, tiger, elephant, giraffe, zebra, bear, wolf, fox, squirrel, hedgehog, deer, horse, cow, goat,
+sheep, pig, cat, dog, rabbit, seal, penguin, swan, duck, goose, crow, owl, eagle, stork, flamingo, pelican, parrot, hummingbird, chicken,
+turtle, crocodile, frog, snail, butterfly, dragonfly, spider, ant, bee, ladybug, monkey, gorilla, lemur, meerkat,
+octopus, jellyfish, clownfish, sea turtle, shark, ray, seahorse, starfish, crab - eight DIFFERENT ones; no rare species), and one precise surprising
 angle that is well documented on the animal's English Wikipedia page. The angle must be something most adults do not know.
 
 Already used (no repeats of the same animal):
@@ -59,7 +62,7 @@ Already used (no repeats of the same animal):
 Return JSON: {{"topics": [{{"animal": "exact common name", "wikipedia_title": "article title",
 "angle": "one sentence with the concrete surprising fact",
 "search_queries": ["stock video search, 1-2 words", "alternative name", "animal + typical action"]}}]}}""",
-                    temperature=1.0, strong=True)
+                    temperature=1.0, list_key="topics")
     return [t for t in data.get("topics", []) if isinstance(t, dict) and t.get("animal") and t.get("angle") and t.get("search_queries")]
 
 

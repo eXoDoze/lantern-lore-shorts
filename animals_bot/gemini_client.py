@@ -16,6 +16,7 @@ API = "https://generativelanguage.googleapis.com/v1beta"
 EXCLUDED = ("image", "tts", "audio", "live", "embedding", "robotics", "computer-use", "native", "gemma")
 _models = None
 _dead = set()
+_slow = {}
 
 
 def _key():
@@ -61,7 +62,7 @@ def _parse(text):
 
 def ask_json(prompt, system=None, temperature=0.7, media=(), strong=False, timeout=150, list_key=None):
     """media: list of (mime_type, bytes), announced in the prompt by their order."""
-    parts = [{"inlineData": {"mimeType": m, "data": base64.b64encode(b).decode()}} for m, b in media]
+    parts = [{"inlineData": {"mimeType": m, "data": base64.b64encode(b).decode()}} if m != "text" else {"text": b} for m, b in media]
     body = {"contents": [{"role": "user", "parts": parts + [{"text": prompt}]}],
             "generationConfig": {"temperature": temperature, "responseMimeType": "application/json"}}
     if system:
@@ -74,7 +75,7 @@ def ask_json(prompt, system=None, temperature=0.7, media=(), strong=False, timeo
                 if r.status_code != 200:
                     last = f"{model}: HTTP {r.status_code}"
                     if r.status_code >= 500 and attempt < 2:
-                        time.sleep(12 + 25 * attempt)     # overloaded: waiting beats a weaker model
+                        time.sleep(8 + 12 * attempt)     # overloaded: waiting beats a weaker model
                         continue
                     if r.status_code >= 500:
                         break                              # busy now, may work again for the next question
@@ -96,6 +97,9 @@ def ask_json(prompt, system=None, temperature=0.7, media=(), strong=False, timeo
             except requests.RequestException as exc:
                 # never print the exception itself: its text contains the address with the key
                 last = f"{model}: {exc.__class__.__name__}"
+                _slow[model] = _slow.get(model, 0) + 1
+                if _slow[model] >= 2:
+                    _dead.add(model)
                 break
         print(f"[llm] {last}")
     raise RuntimeError(f"All models failed, last: {last}")

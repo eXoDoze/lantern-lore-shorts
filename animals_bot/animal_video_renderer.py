@@ -4,6 +4,7 @@ import subprocess
 from pathlib import Path
 
 from . import animal_config as cfg
+from .animal_footage import SHARES
 
 FONT_DIR = Path(__file__).resolve().parent.parent / "assets" / "fonts"
 W, H, FPS = 1080, 1920, 30
@@ -36,29 +37,39 @@ def plan_shots(script, timeline, total):
     return shots
 
 
+def _centre_at(clip, share):
+    """Crop centre at a moment of the clip (0-1), gliding between the measured well-framed moments."""
+    points = [(p, c) for p, c in zip(SHARES, clip["centres"]) if c is not None]
+    if share <= points[0][0]:
+        return points[0][1]
+    for (s0, c0), (s1, c1) in zip(points, points[1:]):
+        if share <= s1:
+            return c0 + (c1 - c0) * (share - s0) / (s1 - s0)
+    return points[-1][1]
+
+
 def _shot(clip, path, start, seconds, out):
     w, h, dur = _probe(path)
-    crop_w = min(w, int(h * 9 / 16) // 2 * 2)
-    crop_h = min(h, int(crop_w * 16 / 9) // 2 * 2)
-    # the crop window glides with the animal between the three measured positions
-    points = list(zip((0.15 * dur, 0.5 * dur, 0.85 * dur), clip["x"]))
-
-    def centre(t):
-        if t <= points[0][0]:
-            return points[0][1]
-        for (t0, x0), (t1, x1) in zip(points, points[1:]):
-            if t <= t1:
-                return x0 + (x1 - x0) * (t - t0) / (t1 - t0)
-        return points[-1][1]
+    aspect = 9 / 16 if clip["layout"] == "full" else 4 / 5
+    crop_w = int(min(w, h * aspect)) // 2 * 2
+    crop_h = int(min(h, crop_w / aspect)) // 2 * 2
 
     def left(t):
-        return min(max(centre(t) * w - crop_w / 2, 0), w - crop_w)
+        return min(max(_centre_at(clip, t / dur) * w - crop_w / 2, 0), w - crop_w)
     a, b = left(start), left(min(start + seconds, dur))
     x = f"{a:.1f}+({b - a:.1f})*min(t/{seconds:.3f}\\,1)"
-    vf = (f"crop={crop_w}:{crop_h}:x='{x}':y=(ih-oh)/2,scale={W}:{H}:flags=lanczos,fps={FPS},"
-          "eq=saturation=1.12:contrast=1.04:brightness=0.01,unsharp=5:5:0.35,setsar=1")
-    _run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-i", str(path), "-t", f"{seconds:.3f}", "-an", "-vf", vf,
-          "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", str(out)])
+    gamma = 1.0 if clip.get("light", 100) > 85 else 1.0 + (85 - clip["light"]) / 150
+    look = f"eq=saturation=1.12:contrast=1.04:gamma={gamma:.2f},unsharp=5:5:0.35,setsar=1"
+    height = H if clip["layout"] == "full" else 1350
+    main = f"crop={crop_w}:{crop_h}:x='{x}':y=(ih-oh)/2,scale={W}:{height}:flags=lanczos,fps={FPS},{look}"
+    if clip["layout"] == "full":
+        graph = f"[0:v]{main}[v]"
+    else:       # animal too wide for a full-screen crop: larger picture part on a blurred copy of itself
+        graph = (f"[0:v]split=2[p][q];[p]{main}[front];[q]scale=270:480:force_original_aspect_ratio=increase,crop=270:480,"
+                 f"gblur=sigma=14,scale={W}:{H},fps={FPS},eq=brightness=-0.10:saturation=1.1,setsar=1[back];"
+                 f"[back][front]overlay=0:(H-h)/2:shortest=1[v]")
+    _run(["ffmpeg", "-y", "-loglevel", "error", "-ss", f"{start:.2f}", "-i", str(path), "-t", f"{seconds:.3f}", "-an",
+          "-filter_complex", graph, "-map", "[v]", "-c:v", "libx264", "-preset", "veryfast", "-crf", "17", "-pix_fmt", "yuv420p", str(out)])
 
 
 def _time(t):
@@ -105,9 +116,11 @@ def render(script, clips, paths, timeline, narration, music, duration, category,
         dur = _probe(paths[idx])[2]
         k = uses.get(idx, 0)
         uses[idx] = k + 1
-        # every use of a clip shows another part of it
-        room = max(dur - seconds - 0.1, 0)
-        start = room * (0.12 if total_uses[idx] == 1 else k / max(total_uses[idx] - 1, 1) * 0.9 + 0.03)
+        # only the well-framed part of the clip; every use shows another piece of it
+        low, high = clips[idx]["span"]
+        room = max(min(high, dur) - low - seconds, 0)
+        start = low + room * (0.4 if total_uses[idx] == 1 else k / max(total_uses[idx] - 1, 1))
+        start = min(start, max(dur - seconds, 0))
         part = work_dir / f"shot_{n:02d}.mp4"
         _shot(clips[idx], paths[idx], start, min(seconds, dur), part)
         got = _probe(part)[2]

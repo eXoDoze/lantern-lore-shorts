@@ -27,16 +27,18 @@ OUT = ROOT / "output"
 def make_one(category, used_animals, used_clips, work):
     topics = propose_topics(category, used_animals)
     random.shuffle(topics)
+    ready = []
     for topic in topics:
         animal = str(topic["animal"])
-        if animal.lower() in {u.lower() for u in used_animals}:
-            continue
+        if animal.lower() not in {u.lower() for u in used_animals}:
+            pool = candidate_pool(animal, [str(q) for q in topic["search_queries"]][:3], used_clips)
+            print(f"[main] idea: {animal} ({len(pool)} clips) - {topic['angle']}")
+            if len(pool) >= 2 * cfg.MIN_CLIPS:
+                ready.append((min(len(pool), 25), topic, pool))
+    for _, topic, pool in sorted(ready, key=lambda r: -r[0])[:5]:      # animals with much material first
+        animal = str(topic["animal"])
         print(f"[main] {category['label']}: {animal} - {topic['angle']}")
         try:
-            pool = candidate_pool(animal, [str(q) for q in topic["search_queries"]][:3], used_clips)
-            if len(pool) < 2 * cfg.MIN_CLIPS:
-                print(f"[main] only {len(pool)} clips with this name exist, next topic")
-                continue
             article = fetch_article(topic.get("wikipedia_title") or animal)
             if not article:
                 print("[main] no solid article, next topic")
@@ -70,7 +72,7 @@ def make_one(category, used_animals, used_clips, work):
             info = {"category": category["key"], "animal": animal, "angle": topic["angle"], "title": script["title"],
                     "hook_text": script["hook_text"], "duration": round(duration, 1), "scenes": script["scenes"],
                     "description": script.get("description", ""), "tags": script.get("tags", []), "judge": verdict,
-                    "source": article["url"], "clips": [{k: c[k] for k in ("uid", "action", "quality", "author", "source", "x")} for c in clips]}
+                    "source": article["url"], "clips": [{k: c[k] for k in ("uid", "action", "quality", "author", "source", "layout", "span")} for c in clips]}
             (OUT / f"{slug}.json").write_text(json.dumps(info, indent=1, ensure_ascii=False), encoding="utf-8")
             return info
         except Exception as exc:  # noqa: BLE001
