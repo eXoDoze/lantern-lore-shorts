@@ -81,307 +81,365 @@
   ]
  },
  "plan": {
-  "title": "The Karkadann: Legend of the Persian Desert Horned Beast",
+  "title": "The Karkadann: The Real Beast Behind Persia's Unicorn",
   "chapters": [
    {
-    "title": "The Desert Weeping",
-    "facts": [
-     "In modern Iraq, there is a tradition of the tears of the karkadann.",
-     "The legend says the rhinoceros spends days in the desert searching for water.",
-     "When it finds water, the animal weeps from fatigue and thirst.",
-     "These tears fall into the water hole and turn into reddish beads used in prayer beads."
-    ],
+    "title": "The Weeping Beast",
+    "facts": [],
     "scenes": [
      {
-      "narration": "Red beads slip through fingers during prayers in modern Iraq. According to local lore, these polished stones are not mineral at all. People call them the tears of the karkadann, a legendary beast of the desert.",
+      "narration": "In Iraq, there are prayer beads said to be the tears of a monster. They are small and reddish, and people there still know them by an old name: the tears of the karkadann.",
       "footage_queries": [
-       "red prayer beads sunlight",
-       "carved stone beads",
-       "middle eastern textiles"
+       "red prayer beads",
+       "red stone beads",
+       "candle flame dark"
       ],
-      "footage_query": "red prayer beads sunlight"
+      "footage_query": "red prayer beads"
      },
      {
-      "narration": "Tradition says this horned rhinoceros spends days wandering the arid barrens in search of water. It pushes through the barren wastes, driven forward only by an exhausting thirst that grows heavier with each passing day.",
+      "narration": "The story behind them begins in the desert. A great horned animal, the tale goes, walks for days in search of water, while its thirst slowly turns into pain.",
       "footage_queries": [
-       "wind blowing desert sand",
-       "arid desert dunes",
-       "scorched landscape sun"
+       "desert dunes sun",
+       "hot desert heat haze",
+       "desert landscape"
       ],
-      "footage_query": "wind blowing desert sand"
+      "footage_query": "desert dunes sun"
      },
      {
-      "narration": "When the animal finally reaches a desert watering hole, it does not drink right away. Instead, overcome by pure fatigue and the pain of thirst, the karkadann stands over the pool and weeps.",
+      "narration": "At last it reaches a drinking hole. But before it takes a single sip, it weeps, worn out by the long search. And every tear that falls into the water is said to become a bead.",
       "footage_queries": [
-       "desert water oasis pool",
-       "shallow watering hole mud",
-       "water ripple slow motion"
+       "water drop slow motion",
+       "desert oasis water",
+       "water ripples dark"
       ],
-      "footage_query": "desert water oasis pool"
+      "footage_query": "water drop slow motion"
      },
      {
-      "narration": "As those tears drop into the pool, legend says they harden into reddish beads, gathered later to string devotional prayer strands. But how did this ferocious desert creature come to leave behind such a quiet sorrow?",
+      "narration": "It is a strangely gentle story. Because for centuries, the animal that sheds those tears was described as something so savage that it chased even beasts the size of elephants from its land.",
       "footage_queries": [
-       "red pebbles in water",
-       "red carnelian stone beads",
-       "desert evening horizon"
+       "elephant dust",
+       "dry grassland wind",
+       "storm clouds plain"
       ],
-      "footage_query": "red pebbles in water"
+      "footage_query": "elephant dust"
+     },
+     {
+      "narration": "It had one horn, and some have called it the unicorn of Persia. But behind the legend lies a question that can actually be answered. What was the karkadann before it became a myth?",
+      "footage_queries": [
+       "desert night stars",
+       "old map candle",
+       "moon clouds night"
+      ],
+      "footage_query": "desert night stars"
      }
     ]
    },
    {
-    "title": "Origins in the Plains",
-    "facts": [
-     "The karkadann is a creature said to have lived on the grassy plains of India and Iran.",
-     "The word kargadan means rhinoceros in both Persian and Arabic.",
-     "The name is a variation of the Kurdish name Kar kit Dan, meaning donkey with one horn.",
-     "Persian kargadan or Sanskrit kartajan is said to mean lord of the desert."
-    ],
+    "title": "The First Description",
+    "facts": [],
     "scenes": [
      {
-      "narration": "Old tales did not place this creature solely among dried dunes. Legends recorded that the karkadann once inhabited the open, sunlit grassy plains that reached from the meadows of India across to the plateaus of Iran.",
+      "narration": "The trail leads back about a thousand years, to a Persian scholar named Al-Biruni. He was born in nine hundred seventy-three, and he left behind an early description of the animal.",
       "footage_queries": [
-       "windy dry grassland plateau",
-       "open grassy plains",
-       "arid steppe landscape"
+       "old manuscript candle",
+       "ancient book pages",
+       "candle dark room"
       ],
-      "footage_query": "windy dry grassland plateau"
+      "footage_query": "old manuscript candle"
      },
      {
-      "narration": "The roots of its name bind the myth closely to reality. In both the Persian and Arabic tongues, the spoken word kargadan simply translates to the rhinoceros, pointing toward a flesh-and-blood animal roaming the grasslands.",
+      "narration": "There is no magic in it. It reads more like an inventory. A body built like a buffalo. Skin that was black and scaly, with a loose fold hanging down. Three yellow hooves on every foot.",
       "footage_queries": [
-       "ancient persian manuscript page",
-       "old parchment calligraphy",
-       "historical library archives"
+       "buffalo dark",
+       "rough animal skin",
+       "muddy ground tracks"
       ],
-      "footage_query": "ancient persian manuscript page"
+      "footage_query": "buffalo dark"
      },
      {
-      "narration": "Scholars also traced the animal back through regional speech to an older Kurdish phrasing. There, the title shifted from Kar kit Dan, spoken aloud to describe a donkey carrying a single solitary horn upon its head.",
+      "narration": "Then comes the face. The eyes sat unusually low, he noted, farther down the cheek than in any other animal. And on top of the nose stood a single horn that curved upward.",
       "footage_queries": [
-       "rugged kurdish mountain landscape",
-       "rocky highland path",
-       "mountain valley dawn"
+       "animal eye close up",
+       "rhino horn close up",
+       "tall grass dusk"
       ],
-      "footage_query": "rugged kurdish mountain landscape"
+      "footage_query": "animal eye close up"
      },
      {
-      "narration": "Other tongues granted it a far grander authority over the wilderness. Spoken either as the Persian kargadan or the Sanskrit kartajan, ancient tradition held that the word meant nothing less than the lord of the desert.",
+      "narration": "Another author preserved one more fragment of his work, and it adds stranger details. Ears that stuck out like a donkey's. An upper lip that narrowed into a kind of finger, like the tip of an elephant's trunk.",
       "footage_queries": [
-       "vast desert sand dunes",
-       "golden desert sunlight",
-       "barren wilderness horizon"
+       "elephant trunk close up",
+       "quill pen writing",
+       "old paper texture"
       ],
-      "footage_query": "vast desert sand dunes"
+      "footage_query": "elephant trunk close up"
+     },
+     {
+      "narration": "Put together, it sounds like a creature stitched from pieces of other animals. Part buffalo, part donkey, part elephant. And yet there is a real animal behind it.",
+      "footage_queries": [
+       "foggy grassland morning",
+       "silhouette animal fog",
+       "misty field dawn"
+      ],
+      "footage_query": "foggy grassland morning"
      }
     ]
    },
    {
-    "title": "The Scholar's Description",
-    "facts": [
-     "The Persian scholar Al-Biruni provided an early description in the tenth or eleventh century.",
-     "He described an animal with the build of a buffalo and black, scaly skin.",
-     "It has a dewlap hanging down and three yellow hooves on each foot.",
-     "The eyes are positioned low on the cheek, and a single horn bent upwards sits on the nose.",
-     "The ears protrude like a donkey, and the upper lip forms a finger-shape like an elephant's trunk."
-    ],
+    "title": "The Animal Behind It",
+    "facts": [],
     "scenes": [
      {
-      "narration": "In the tenth or eleventh century, the Persian scholar Al-Biruni recorded a detailed profile of the creature. He noted that the beast carried the heavy build of a buffalo, covered in black scaly skin with a hanging dewlap beneath.",
+      "narration": "It is the Indian rhinoceros. The heavy body, the low eyes, the horn on the nose, that strange gripping lip. Once you know what to look for, the monster on the page turns into something you could photograph.",
       "footage_queries": [
-       "old parchment manuscript ink macro",
-       "ancient desk candlelight scroll",
-       "historical manuscript detail"
+       "indian rhinoceros",
+       "rhino grazing",
+       "rhinoceros walking"
       ],
-      "footage_query": "old parchment manuscript ink macro"
+      "footage_query": "indian rhinoceros"
      },
      {
-      "narration": "Each of its feet rested upon three yellow hooves. Higher on its face, the eyes were positioned uncommonly low, sitting farther down the cheek than is seen on any other animal in the natural world.",
+      "narration": "Even the name gives it away. In Persian and in Arabic, the word for the legendary karkadann is also the ordinary word for a rhinoceros. One name, for an animal you could meet and for one you could not.",
       "footage_queries": [
-       "dry cracked desert earth footprint",
-       "arid soil texture shadow",
-       "barren land detail"
+       "rhinoceros close up",
+       "arabic manuscript",
+       "old book pages"
       ],
-      "footage_query": "dry cracked desert earth footprint"
+      "footage_query": "rhinoceros close up"
      },
      {
-      "narration": "Upon the top of the nose sat a single conical horn, longer than a span in length. Rather than pointing straight ahead, this horn bent upwards and curved back toward the head of the beast.",
+      "narration": "Where the word comes from is less certain. One explanation points to Kurdish, and a phrase that means a donkey with one horn. Another points to an old title said to mean lord of the desert.",
       "footage_queries": [
-       "carved curved horn artifact spotlight",
-       "historical museum relic display",
-       "antique bone object shadow"
+       "rocky mountains dusk",
+       "donkey silhouette",
+       "desert ridge sunset"
       ],
-      "footage_query": "carved curved horn artifact spotlight"
+      "footage_query": "rocky mountains dusk"
      },
      {
-      "narration": "From the sides of its head, ears protruded like those of a donkey. Below them, its upper lip formed a distinct finger shape, matching the tip seen on the end of an elephant's trunk.",
+      "narration": "That title is a little odd, because the creature itself was not said to live among sand dunes. The legend placed it on the grassy plains of India and Iran.",
       "footage_queries": [
-       "elephant trunk tip close up",
-       "wild animal skin macro texture",
-       "savannah wildlife close up"
+       "grassland wind",
+       "open plains sunset",
+       "tall grass wind"
       ],
-      "footage_query": "elephant trunk tip close up"
+      "footage_query": "grassland wind"
+     },
+     {
+      "narration": "So there was a real beast, a careful description, and a single name that covered both fact and fable. And that shared name would help the two grow together.",
+      "footage_queries": [
+       "rhinoceros silhouette",
+       "fog over grassland",
+       "candle old book"
+      ],
+      "footage_query": "rhinoceros silhouette"
      }
     ]
    },
    {
-    "title": "Evolution of the Beast",
-    "facts": [
-     "Later writers who lacked first-hand knowledge created more fanciful versions of the animal.",
-     "Artists shifted the horn from the nose to the brow and changed it from a short, curved shape to a long, straight one.",
-     "The physician Zakariya al-Qazwini claimed in the thirteenth century that the horn acted as an antidote to poison.",
-     "He noted the horn could cure epilepsy and lameness or be used to make knife handles."
-    ],
+    "title": "The Horn Begins to Move",
+    "facts": [],
     "scenes": [
      {
-      "narration": "As years passed, later scholars who lacked first-hand knowledge of the wild creature began reshaping its image. Relying on difficulty reading and interpreting old Arabic script, these writers created far more fanciful accounts of the beast.",
+      "narration": "The Persian scholars who came after Al-Biruni built on his description, but they had no first-hand knowledge of the animal. All they had was the text, and its old Arabic script was hard to read and easy to misunderstand.",
       "footage_queries": [
-       "medieval illuminated manuscript ink desk candle shadow",
-       "parchment manuscript desk warm candle lighting",
-       "old library desk dim light"
+       "arabic calligraphy",
+       "old library candle",
+       "ancient scroll"
       ],
-      "footage_query": "medieval illuminated manuscript ink desk candle shadow"
+      "footage_query": "arabic calligraphy"
      },
      {
-      "narration": "Writers changed the physical appearance of the beast even further, reshaping the horn from a short, curved point into a long, straight horn, which artists moved off the nose, placing it high upon the brow.",
+      "narration": "So the beast began to change. With each new version the accounts grew more fantastic, and nobody was checking them against the real animal.",
       "footage_queries": [
-       "medieval Persian miniature painting parchment closeup",
-       "historical manuscript artwork sketch details",
-       "old paper artwork parchment texture"
+       "ink in water",
+       "candle smoke dark",
+       "shadows on wall"
       ],
-      "footage_query": "medieval Persian miniature painting parchment closeup"
+      "footage_query": "ink in water"
      },
      {
-      "narration": "At the end of the thirteenth century, the Persian physician Zakariya al-Qazwini added new mysterious properties to the animal. He claimed in his writings that the horn acted as an antidote against poison.",
+      "narration": "The horn changed most of all. Al-Biruni had described something short and curved. In the later texts it had become long, and perfectly straight.",
       "footage_queries": [
-       "medieval apothecary potion bottles mortar pestle candle glow",
-       "historical pharmacy glass jars dry herbs table",
-       "antique medical instruments warm light"
+       "horn close up",
+       "quill ink paper",
+       "flickering candle"
       ],
-      "footage_query": "medieval apothecary potion bottles mortar pestle candle glow"
+      "footage_query": "horn close up"
      },
      {
-      "narration": "Al-Qazwini further noted that the horn could cure epilepsy and lameness. He also recorded that people used this prized horn to manufacture handles for knives.",
+      "narration": "Then it moved. In the pictures that artists made, the horn left the nose and climbed the face of the animal, until it stood upon the brow.",
       "footage_queries": [
-       "antique carved ivory knife handle resting on dark wood",
-       "vintage artisan knife bone handle craft workbench",
-       "hand carved antique object dark background"
+       "paint brush ink",
+       "artist drawing candlelight",
+       "old parchment"
       ],
-      "footage_query": "antique carved ivory knife handle resting on dark wood"
+      "footage_query": "paint brush ink"
+     },
+     {
+      "narration": "Page by page, the rhinoceros was disappearing. What looked back at the reader now was something much closer to a unicorn.",
+      "footage_queries": [
+       "white horse fog",
+       "horse silhouette night",
+       "misty forest"
+      ],
+      "footage_query": "white horse fog"
      }
     ]
    },
    {
-    "title": "Ferocity and Confusion",
-    "facts": [
-     "Ibn Battuta described the rhinoceros he saw in India as a ferocious beast that drove away animals as large as elephants.",
-     "This version of the karkadann appears in the Second Voyage of Sinbad the Sailor.",
-     "The karkadann became associated with the European unicorn through medieval bestiaries.",
-     "Like the unicorn, legends claimed the karkadann could be subdued by virgins."
-    ],
+    "title": "A Horn Against Poison",
+    "facts": [],
     "scenes": [
      {
-      "narration": "In the fourteenth century, the traveller Ibn Battuta observed a rhinoceros in India, calling the wild animal a karkadann. He wrote of a ferocious beast that aggressively drove away massive creatures, even chasing off animals as large as elephants.",
+      "narration": "By the end of the twelve hundreds, the horn had also been given powers. One of the writers who recorded them was a Persian physician named Al-Qazwini.",
       "footage_queries": [
-       "indian tall grass riverbank sunset",
-       "dusty grassy plains wild landscape",
-       "misty wilderness evening"
+       "old apothecary bottles",
+       "mortar and pestle",
+       "medicine herbs dark"
       ],
-      "footage_query": "indian tall grass riverbank sunset"
+      "footage_query": "old apothecary bottles"
      },
      {
-      "narration": "This aggressive image of the desert creature echoed through famous storytellers' tales. The ferocious nature of the beast found a place within the legendary adventures recounted in the Second Voyage of Sinbad the Sailor.",
+      "narration": "Some of his notes sound more like a household remedy than a legend. The horn, he wrote, could help against epilepsy and lameness. Simply holding it was supposed to relieve constipation.",
       "footage_queries": [
-       "old parchment manuscript page turning",
-       "ancient leather bound book candle light",
-       "antique desk candlelight darkness"
+       "dried herbs table",
+       "old glass bottles",
+       "candle wooden table"
       ],
-      "footage_query": "old parchment manuscript page turning"
+      "footage_query": "dried herbs table"
      },
      {
-      "narration": "Beyond the East, medieval European writers copied the legend into their bestiaries. Scholars placed the written name karkadann directly inside the captions beneath hand-drawn illustrations depicting the unicorn.",
+      "narration": "But one claim was darker. The horn was said to work against poison. Later authors went further still, and told of a horn that began to sweat whenever poison was near.",
       "footage_queries": [
-       "medieval cathedral scriptorium desk light",
-       "illuminated manuscript artwork detail",
-       "vintage manuscript paper texture"
+       "dark liquid glass",
+       "water droplets dark",
+       "goblet candlelight"
       ],
-      "footage_query": "medieval cathedral scriptorium desk light"
+      "footage_query": "dark liquid glass"
      },
      {
-      "narration": "As the identity of the beast blurred together with the European unicorn, older lore took on new claims. Legends insisted that despite its tremendous fury, the karkadann could be subdued by virgins.",
+      "narration": "Where did that idea come from? The author Chris Lavers suspects a mix-up. There was another puzzling material, called khutu, perhaps ivory or bone, that was also believed to protect against poison.",
       "footage_queries": [
-       "misty forest clearing sunlight rays",
-       "dense woodland meadow morning fog",
-       "quiet forest landscape daylight"
+       "old bone carving",
+       "smoke dark background",
+       "antique objects"
       ],
-      "footage_query": "misty forest clearing sunlight rays"
+      "footage_query": "old bone carving"
+     },
+     {
+      "narration": "Both were used to make cutlery, and Al-Qazwini himself mentions knife handles made from karkadann horn. Two strange materials in the same craft, Lavers argues, and the power of one was passed on to the other.",
+      "footage_queries": [
+       "old knife table",
+       "blacksmith forge",
+       "craftsman workshop dark"
+      ],
+      "footage_query": "old knife table"
      }
     ]
    },
    {
-    "title": "Legacy and Modern Lore",
-    "facts": [
-     "Richard Ettinghausen collected material on the creature for his book The Unicorn published in nineteen fifty.",
-     "Tawfiq Sayigh wrote a poem titled A Few Questions I Pose to the Unicorn about the creature.",
-     "Peter Beagle wrote a story called My Son Heydari and the Karkadann in twenty seventeen."
-    ],
+    "title": "Two Beasts, One Name",
+    "facts": [],
     "scenes": [
      {
-      "narration": "In nineteen fifty, scholar Richard Ettinghausen gathered surviving written records about the creature. He compiled these scattered texts into a reference book titled The Unicorn, preserving how the horned beast was documented over the centuries.",
+      "narration": "Meanwhile, the real animal was still out there. In the thirteen hundreds, the traveler Ibn Battuta saw a rhinoceros in India. And the name he gave it was karkadann.",
       "footage_queries": [
-       "vintage manuscript on desk",
-       "old library book stack",
-       "scholar reading study room"
+       "rhinoceros grass",
+       "jungle river mist",
+       "india landscape morning"
       ],
-      "footage_query": "vintage manuscript on desk"
+      "footage_query": "rhinoceros grass"
      },
      {
-      "narration": "Poets also turned their pens toward the legend. Tawfiq Sayigh composed a long work titled A Few Questions I Pose to the Unicorn, questioning the elusive desert creature through lines of written verse.",
+      "narration": "In his telling it was ferocious, an animal that drove off others as big as an elephant. The same legend is told in One Thousand and One Nights, on the second voyage of Sinbad the Sailor.",
       "footage_queries": [
-       "ink pen on paper",
-       "handwriting on paper close up",
-       "dim study lamp candle"
+       "elephant walking dust",
+       "old sailing ship",
+       "ocean waves night"
       ],
-      "footage_query": "ink pen on paper"
+      "footage_query": "elephant walking dust"
      },
      {
-      "narration": "The legend continued to surface in recent years. In twenty seventeen, author Peter Beagle published a narrative titled My Son Heydari and the Karkadann, carrying the horned animal into modern fiction.",
+      "narration": "The other karkadann, the one made of ink, was traveling too. Its name turned up in Europe, in medieval books of beasts, written in the captions beneath pictures of unicorns.",
       "footage_queries": [
-       "modern paper book open",
-       "book on wooden table",
-       "soft daylight study desk"
+       "medieval castle fog",
+       "old library books",
+       "illuminated manuscript"
       ],
-      "footage_query": "modern paper book open"
+      "footage_query": "medieval castle fog"
      },
      {
-      "narration": "The heavy beast has vanished from the barrens, leaving only ink on yellowed paper and polished red beads in the desert sand. Out beyond the dunes, the cold wind stays still. Did the beast ever truly leave?",
+      "narration": "The two creatures shared a character as well as a horn. Both were said to rage against other animals. And both, according to legend, could be tamed by a virgin.",
       "footage_queries": [
-       "wind blowing desert sand dunes",
-       "twilight desert landscape",
-       "barren sand waste night"
+       "horse running dark",
+       "forest clearing fog",
+       "moonlight forest"
       ],
-      "footage_query": "wind blowing desert sand dunes"
+      "footage_query": "horse running dark"
+     },
+     {
+      "narration": "Much of what we know about this long confusion was collected by one scholar, Richard Ettinghausen. His book appeared in nineteen fifty, and even its title chose a side. He called it The Unicorn.",
+      "footage_queries": [
+       "old book desk lamp",
+       "library shelves dark",
+       "turning book pages"
+      ],
+      "footage_query": "old book desk lamp"
+     }
+    ]
+   },
+   {
+    "title": "The Tears Remain",
+    "facts": [],
+    "scenes": [
+     {
+      "narration": "So the karkadann was never pure invention. At the beginning stood a real animal, heavy and thick-skinned, with a single horn. Centuries of copying, drawing and retelling did the rest.",
+      "footage_queries": [
+       "rhinoceros portrait",
+       "candle old manuscript",
+       "fog field night"
+      ],
+      "footage_query": "rhinoceros portrait"
+     },
+     {
+      "narration": "And in Iraq, the beads are still there. The legend that belongs to them does something curious. It does not speak of a unicorn. In that story, the one who crosses the desert and weeps is a rhinoceros again.",
+      "footage_queries": [
+       "red beads",
+       "desert sunset",
+       "rhino silhouette sunset"
+      ],
+      "footage_query": "red beads"
+     },
+     {
+      "narration": "Perhaps some monsters begin just like this. Not with a lie, but with someone patiently describing an animal that his readers would never see. Which other legend do you think was once a real animal?",
+      "footage_queries": [
+       "lantern in dark",
+       "desert night sky",
+       "night fog"
+      ],
+      "footage_query": "lantern in dark"
      }
     ]
    }
   ],
-  "description": "Explore the shifting history of the karkadann, a creature of Persian and Indian legend. Discover how a real rhinoceros evolved into a mythical beast with medicinal horns and a connection to the unicorn. We examine the scholar accounts, the tales of Sinbad, and the enduring tradition of the prayer beads.",
+  "description": "In Iraq, reddish prayer beads are called the tears of the karkadann, a one-horned beast of Persian legend. This is the story of how a careful description of a real animal turned, over centuries of copying and retelling, into something close to a unicorn. From Al-Biruni and Ibn Battuta to Sinbad the Sailor and the bestiaries of medieval Europe.",
   "thumbnail_text": "THE KARKADANN",
   "tags": [
    "karkadann",
    "karkadan",
    "karkaddan",
    "kargadan",
+   "persian unicorn",
    "persian mythology",
-   "indian legend",
-   "rhinoceros",
-   "unicorn myth",
+   "unicorn legend",
+   "unicorn origin",
+   "indian rhinoceros",
    "al-biruni",
+   "ibn battuta",
    "sinbad the sailor",
    "medieval bestiary",
-   "desert folklore",
-   "ancient creatures"
+   "mythical creatures"
   ]
  }
 }
