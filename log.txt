@@ -1,0 +1,31 @@
+[0;93m2026-12-30 10:01:12.721688574 [W:onnxruntime:Default, device_discovery.cc:95 GetPciBusId] Skipping pci_bus_id for PCI path at "/sys/devices/LNXSYSTM:00/LNXSYBUS:00/ACPI0004:00/MSFT1000:00/5620e0c7-8062-4dce-aeb7-520c7ef76171" because filename "5620e0c7-8062-4dce-aeb7-520c7ef76171" did not match expected pattern of [0-9a-f]+:[0-9a-f]+:[0-9a-f]+[.][0-9a-f]+[m
+[tts] Narration via kokoro: 41.6s
+[render] owl_eyes: 41.6s, 143 words
+[llm] gemini-3.8-flash: ReadTimeout
+[llm] gemini-3.7-flash: HTTP 429, next model
+[llm] gemini-3.7-flash: HTTP 429
+[llm] gemini-3.6-flash: ReadTimeout
+[judge] owl_eyes: {"faults": ["00:05: Internal tube eye structure is not visually demonstrated.", "00:20: Internal neck bone anatomy is not shown visually."], "wrong_animal": false, "scores": {"picture": 7, "match": 6, "story": 7, "voice": 6, "design": 6}, "_model": "gemini-3.5-flash", "score": 6.0}
+[tts] Narration via kokoro: 36.4s
+[render] camel_hump: 36.4s, 124 words
+[llm] gemini-3.8-flash: HTTP 429, next model
+[llm] gemini-3.8-flash: HTTP 429
+[judge] camel_hump: {"faults": ["00:18: Generic camel shot used during explanation of red blood cells instead of a visual graphic."], "wrong_animal": false, "scores": {"picture": 6, "match": 6, "story": 7, "voice": 6, "design": 6}, "_model": "gemini-3.6-flash", "score": 6.0}
+[tts] Narration via kokoro: 35.9s
+[render] sea_turtle: 35.9s, 117 words
+[llm] gemini-3.6-flash: HTTP 429, next model
+[llm] gemini-3.6-flash: HTTP 429
+[llm] gemini-3.5-flash: HTTP 429, next model
+[llm] gemini-3.5-flash: HTTP 429
+[llm] gemini-2.5-flash: HTTP 404, next model
+[llm] gemini-2.5-flash: HTTP 404
+[llm] gemini-flash-latest: HTTP 429, next model
+[llm] gemini-flash-latest: HTTP 429
+[llm] gemini-omni-1.1-flash: HTTP 429, next model
+[llm] gemini-omni-1.1-flash: HTTP 429
+[llm] gemini-omni-1.2-flash: HTTP 429, next model
+[llm] gemini-omni-1.2-flash: HTTP 429
+[judge] sea_turtle: {"faults": ["0:04: Visual shows a turtle swimming while narration mentions beaches and eggs.", "0:09: Visual shows open water while narration discusses sand temperature.", "0:27: Visual shows coral reefs while narration describes cooling nests and palm leaf roofs.", "0:32: Repetitive use of the pool shot from earlier in the video."], "wrong_animal": false, "scores": {"picture": 5, "match": 3, "story": 6, "voice": 6, "design": 5}, "_model": "gemini-3-flash-preview", "score": 3.0}
+[tts] Narration via kokoro: 40.1s
+[render] jellyfish_body: 40.1s, 128 words
+[judge] jellyfish_body: {"faults": ["0:15: Repeated footage of the blue spotted jellyfish", "0:22: Repeated footage of the blue spotted jellyfish", "0:29: Repeated footage of the blue and purple jellyfish", "0:31: Repeated footage of the white jellyfish with pink tentacles", "0:36: Repeated footage of the blue spotted jellyfish"], "wrong_animal": false, "scores": {"picture": 5, "match": 7, "story": 7, "voice": 7, "design": 7}, "_model": "gemini-3-flash-preview", "score": 5.0}
