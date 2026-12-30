@@ -39,7 +39,8 @@ def plan_shots(script, timeline, total):
 
 def _centre_at(clip, share):
     """Crop centre at a moment of the clip (0-1), gliding between the measured well-framed moments."""
-    points = [(p, c) for p, c in zip(SHARES, clip["centres"]) if c is not None]
+    low, high = (s / clip["duration"] for s in clip["span"])
+    points = [(p, c) for p, c in zip(SHARES, clip["centres"]) if c is not None and low - 0.01 <= p <= high + 0.01]
     if share <= points[0][0]:
         return points[0][1]
     for (s0, c0), (s1, c1) in zip(points, points[1:]):
@@ -61,7 +62,7 @@ def _shot(clip, path, start, seconds, out):
     gamma = 1.0 if clip.get("light", 100) > 85 else 1.0 + (85 - clip["light"]) / 150
     look = f"eq=saturation=1.12:contrast=1.04:gamma={gamma:.2f},unsharp=5:5:0.35,setsar=1"
     height = H if clip["layout"] == "full" else 1350
-    main = f"crop={crop_w}:{crop_h}:x='{x}':y=(ih-oh)/2,scale={W}:{height}:flags=lanczos,fps={FPS},{look}"
+    main = f"crop={crop_w}:{crop_h}:x='{x}':y=(ih-oh)/2,fps={FPS},scale=w='trunc({W}*(1+0.05*t/{seconds:.3f})/2)*2':h=-2:flags=bicubic:eval=frame,crop={W}:{height},{look}"
     if clip["layout"] == "full":
         graph = f"[0:v]{main}[v]"
     else:       # animal too wide for a full-screen crop: larger picture part on a blurred copy of itself

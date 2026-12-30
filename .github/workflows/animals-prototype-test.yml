@@ -3,7 +3,7 @@ name: "Animals - Test-Shorts erstellen (kein Upload)"
 on:
   push:
     branches: [animals-prototype]
-    paths: [test_categories.txt]
+    paths: [test_step.txt]
 
 permissions:
   contents: write
@@ -44,7 +44,7 @@ jobs:
           PEXELS_API_KEY: ${{ secrets.PEXELS_API_KEY }}
           KOKORO_MODEL_DIR: models/kokoro
           PYTHONUNBUFFERED: "1"
-        run: python -m animals_bot.make_animal_short --categories "$(cat test_categories.txt)" 2>&1 | tee log.txt
+        run: python -m animals_bot.animal_kits $(cat test_step.txt) 2>&1 | tee log.txt
       - name: Ergebnis auf den Branch animals-preview legen
         if: always()
         run: |

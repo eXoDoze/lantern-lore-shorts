@@ -1,0 +1,8 @@
+[
+ {"name": "owl_eyes", "category": "superpowers", "animal": "owl", "wikipedia_title": "Owl", "angle": "Owls cannot move their eyes, so the neck has to do it", "search_queries": ["owl", "owl head", "eagle owl"]},
+ {"name": "elephant_family", "category": "animal_parents", "animal": "elephant", "wikipedia_title": "Elephant", "angle": "A calf is raised by the whole herd of females", "search_queries": ["elephant calf", "baby elephant", "elephant herd"]},
+ {"name": "jellyfish_body", "category": "deep_sea", "animal": "jellyfish", "wikipedia_title": "Jellyfish", "angle": "No brain, no heart, and still a hunter", "search_queries": ["jellyfish", "jelly fish swimming", "medusa"]},
+ {"name": "camel_hump", "category": "myths_busted", "animal": "camel", "wikipedia_title": "Camel", "angle": "The hump holds no water", "search_queries": ["camel", "dromedary", "camel desert"]},
+ {"name": "sea_turtle", "category": "endangered", "animal": "sea turtle", "wikipedia_title": "Sea turtle", "angle": "Sand temperature decides whether hatchlings become male or female", "search_queries": ["sea turtle", "turtle swimming", "turtle underwater"]},
+ {"name": "squirrel_nuts", "category": "animal_facts", "animal": "squirrel", "wikipedia_title": "Eastern gray squirrel", "angle": "It pretends to bury nuts when watched", "search_queries": ["squirrel", "squirrel eating nut", "gray squirrel"]}
+]

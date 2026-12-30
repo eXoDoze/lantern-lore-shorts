@@ -74,11 +74,11 @@ def _download(url, path):
                 fh.write(chunk)
 
 
-SHARES = (0.12, 0.37, 0.63, 0.88)      # moments of a clip that are looked at
+SHARES = (0.06, 0.23, 0.41, 0.59, 0.77, 0.94)      # moments of a clip that are looked at
 
 
 def _frames(path, duration):
-    """[(jpeg bytes, brightness)] for the four moments."""
+    """[(jpeg bytes, brightness)] for every moment."""
     out = []
     for share in SHARES:
         jpg = subprocess.run(["ffmpeg", "-loglevel", "error", "-ss", f"{duration * share:.2f}", "-i", str(path), "-frames:v", "1",
@@ -97,19 +97,19 @@ def _judge(animal, batch):
             media += [("text", f"Clip {i}, moment {k}:"), ("image/jpeg", jpg)]
     data = ask_json(
         f"""You are a zoologist and the picture editor of a high-quality wildlife channel. The animal we need: {animal}.
-You see four moments (0 to 3) of each of {len(batch)} stock videos (clip 0 to {len(batch) - 1}). Trust only what you see.
+You see six moments (0 to 5) of each of {len(batch)} stock videos (clip 0 to {len(batch) - 1}). Trust only what you see.
 For every clip:
 - "seen": the most precise name of the animal you really see (e.g. "carpenter bee", "garden eel", "none").
-- "is_animal": true only if "seen" is the animal we need (this species, or a species of this group if the name is a group).
+- "is_animal": true only if "seen" is the animal we need. If a species is named, another species of the family is false.
 - "action": 4 to 12 words, what it visibly does and the shot size. Mention young animals.
 - "quality": 1-10. 9-10 = sharp, close, in motion, beautiful. 6 = decent. 4 = soft, tiny, boring.
 - "spoiled": true if there are bars, fences, cages, people, hands, text, logos, a dead or injured animal, prey being
   eaten, or if it is a drawing, computer graphics or AI-made. An aquarium or enclosure that looks natural is fine.
-- "moments": four entries, one per moment, each {{"animal": box, "head": box}} for the main animal, box =
+- "moments": six entries, one per moment, each {{"animal": box, "head": box}} for the main animal, box =
   [ymin, xmin, ymax, xmax] from 0 to 1000 of that picture. head = head/face (for jellyfish and similar: the bell).
   Use null if the head is not visible, blurred, or cut off by the picture edge.
 Return JSON: {{"clips": [{{"clip": 0, "seen": "...", "is_animal": true, "action": "...", "quality": 7, "spoiled": false,
-"moments": [{{"animal": [0,0,1000,1000], "head": [100,400,300,600]}}, null, null, null]}}]}}""",
+"moments": [{{"animal": [0,0,1000,1000], "head": [100,400,300,600]}}, null, null, null, null, null]}}]}}""",
         temperature=0.1, media=media, list_key="clips")
     return {int(c["clip"]): c for c in data.get("clips", []) if isinstance(c, dict) and str(c.get("clip", "")).isdigit()}
 
@@ -142,19 +142,20 @@ def framing(width, height, moments, aspect):
     return centres
 
 
-def good_span(centres, duration):
+def good_span(centres, duration, max_jump=1.0):
     """Longest part of the clip (start, end in seconds) in which every looked-at moment is well framed."""
     best, run = (0.0, 0.0), []
     edges = [0.0] + [(a + b) / 2 for a, b in zip(SHARES, SHARES[1:])] + [1.0]
     for k, c in enumerate(list(centres) + [None]):
-        if c is not None:
+        jump = c is not None and run and abs(c - centres[run[-1]]) > max_jump     # another animal of the group
+        if c is not None and not jump:
             run.append(k)
             continue
         if run:
             span = edges[run[0]] * duration, edges[run[-1] + 1] * duration
             if span[1] - span[0] > best[1] - best[0]:
                 best = span
-        run = []
+        run = [k] if jump else []
     return best
 
 
@@ -183,9 +184,9 @@ def find_verified_clips(animal, pool, work_dir, limit=30):
     work_dir, good = Path(work_dir), []
     pool = pool[:limit]
     print(f"[footage] {animal}: {len(pool)} candidates")
-    for start in range(0, len(pool), 6):
+    for start in range(0, len(pool), 5):
         batch = []
-        for c in pool[start:start + 6]:
+        for c in pool[start:start + 5]:
             try:
                 small = work_dir / f"{c['uid'].replace(':', '_')}_small.mp4"
                 _download(min(c["files"], key=lambda f: abs(f[1] - 400))[2], small)
@@ -207,12 +208,12 @@ def find_verified_clips(animal, pool, work_dir, limit=30):
             except (TypeError, ValueError):
                 quality = 0
             moments = v.get("moments") if isinstance(v.get("moments"), list) else []
-            moments = [m if isinstance(m, dict) else None for m in (moments + [None] * 4)[:4]]
+            moments = [m if isinstance(m, dict) else None for m in (moments + [None] * 6)[:6]]
             width, height = c["files"][0][:2]
             layout, centres, span = None, [], (0, 0)
             for name, aspect in (("full", 9 / 16), ("framed", 4 / 5)):
                 centres = framing(width, height, moments, aspect)
-                span = good_span(centres, c["duration"])
+                span = good_span(centres, c["duration"], 0.55 * min(1.0, height * aspect / width))
                 if span[1] - span[0] >= cfg.MIN_GOOD_SECONDS:
                     layout = name
                     break
