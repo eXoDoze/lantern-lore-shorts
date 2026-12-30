@@ -1,1 +1,1 @@
-prepare
+render owl_eyes camel_hump sea_turtle jellyfish_body

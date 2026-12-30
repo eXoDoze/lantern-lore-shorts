@@ -10,7 +10,7 @@ EDGE_TTS_VOICE = "en-US-AvaNeural"
 PAUSE_BETWEEN_SCENES = 0.16
 
 # ---------------------------------------------------------------- length
-MIN_WORDS, MAX_WORDS = 95, 125
+MIN_WORDS, MAX_WORDS = 95, 135
 MIN_SECONDS, MAX_SECONDS = 32.0, 55.0
 
 # ---------------------------------------------------------------- quality gates
