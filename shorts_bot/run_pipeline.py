@@ -19,6 +19,7 @@ from pathlib import Path
 from . import channel_config as cfg
 from .ambient_music import make_background
 from .channel_stats import performance_hint, refresh_statistics, series_multipliers
+from .history_repair import restore_lost_deep_dives
 from .playlist_manager import add_video as add_to_series_playlist
 from .footage_stock import choose_clips
 from .story_writer import write_script
@@ -215,6 +216,7 @@ def main():
 
     multipliers, hint = None, ""
     if upload_enabled:
+        restore_lost_deep_dives(history)
         refresh_statistics(history)
         multipliers = series_multipliers(history)
         hint = performance_hint(history)

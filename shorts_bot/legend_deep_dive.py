@@ -24,6 +24,7 @@ import requests
 
 from . import channel_config as cfg
 from .channel_stats import _score, refresh_statistics
+from .history_repair import restore_lost_deep_dives
 from .legend_identity import ask_which_are_known, is_known, names_of, unique_legends
 from .llm_gemini_client import generate_json as _generate_json
 from .playlist_manager import DEEP_DIVE_KEY, add_video as add_to_playlist
@@ -385,11 +386,15 @@ def main():
     parser = argparse.ArgumentParser()
     parser.add_argument("--no-upload", action="store_true")
     parser.add_argument("--script-only", action="store_true", help="only write and log the script, no video")
+    parser.add_argument("--repair-only", action="store_true", help="only add deep dives missing in the history")
     args = parser.parse_args()
     if os.environ.get("LL_PAUSED", "").strip().lower() in ("1", "true", "yes", "ja"):
         print("[deepdive] Bot is paused (repository variable LL_PAUSED).")
         return 0
     history = load_history()
+    restore_lost_deep_dives(history)
+    if args.repair_only:
+        return 0
     if not (args.no_upload or args.script_only):
         refresh_statistics(history)
     if args.script_only:
